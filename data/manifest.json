@@ -1,0 +1,20 @@
+{
+  "title": "教檢互動診斷前測（分科模組化）",
+  "version": "1.1.0",
+  "subjects": [
+    {
+      "id": "PSY",
+      "label": "教育心理學",
+      "badge": "PSY 心理",
+      "color": "indigo",
+      "path": "./data/psychology.json"
+    },
+    {
+      "id": "CUR",
+      "label": "教學原理",
+      "badge": "CUR 教原",
+      "color": "amber",
+      "path": "./data/teaching-principles.json"
+    }
+  ]
+}

@@ -1,0 +1,4279 @@
+[
+  {
+    "id": "PSY-01",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "認知負荷三類型（內在／外在／增生）",
+    "twinPair": "外在認知負荷（排版雜訊干擾） vs. 內在認知負荷（教材本身難度）",
+    "v1": {
+      "stem": "林老師製作投影片時，塞滿無關的可愛插圖與閃爍動畫，還搭配背景音樂，結果學生記不住核心概念。這主要增加了哪一種負荷？",
+      "correct": "外在認知負荷（Extraneous Load）",
+      "distractors": [
+        "內在認知負荷（Intrinsic Load）",
+        "增生認知負荷（Germane Load）",
+        "長期記憶負荷（Long-term Load）"
+      ]
+    },
+    "v2": {
+      "stem": "Sweller 的認知負荷理論中，指教材本身元素互動複雜度與學習者先備知識落差所造成的負荷，稱為？",
+      "correct": "內在認知負荷（Intrinsic Load）",
+      "distractors": [
+        "外在認知負荷（Extraneous Load）",
+        "增生認知負荷（Germane Load）",
+        "感覺登錄負荷（Sensory Load）"
+      ]
+    },
+    "explanation": "Sweller 認知負荷：內在（教材難度）、外在（教學呈現與版面雜訊）、增生（用來建構基模的有效思考負荷）。",
+    "twinComparison": "改投影片版面與去雜訊＝降外在負荷；拆解步驟／補先備＝降內在負荷。",
+    "examTrap": "看到「可愛插圖、動畫、背景音樂干擾」直接選外在認知負荷。"
+  },
+  {
+    "id": "PSY-02",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Weiner 三向度歸因論",
+    "twinPair": "努力（內在、不穩定、可控制） vs. 能力（內在、穩定、不可控制）",
+    "v1": {
+      "stem": "學生小哲遇到難題總說「我天生腦袋笨、怎麼讀都學不會」，在 Weiner 歸因論中，「能力」屬於哪一種向度組合？",
+      "correct": "內在、穩定、不可控制",
+      "distractors": [
+        "內在、不穩定、可控制",
+        "外在、穩定、不可控制",
+        "外在、不穩定、可控制"
+      ]
+    },
+    "v2": {
+      "stem": "若教師想引導學生維持較具韌性的學習動機，最適合引導學生將失敗歸因於下列哪一項？",
+      "correct": "努力與學習策略（內在、不穩定、可控制）",
+      "distractors": [
+        "天生智力不足（內在、穩定、不可控制）",
+        "考題太過刁鑽（外在、穩定、不可控制）",
+        "當天運氣不好（外在、不穩定、不可控制）"
+      ]
+    },
+    "explanation": "Weiner 三向度：來源（內／外）、穩定性（穩／不穩）、控制性（可控／不可控）。將失敗歸因「努力與策略」最能保留改變的希望。",
+    "twinComparison": "把失敗歸因於「能力」容易引發習得無助感；歸因於「努力」才能促進下次投入。",
+    "examTrap": "注意「運氣」是外在、不穩定、不可控制，容易與努力混淆。"
+  },
+  {
+    "id": "PSY-03",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Kagan 概念速度（衝動型 vs. 慎思型）",
+    "twinPair": "衝動型（快但易錯） vs. 慎思型（慢但精準）",
+    "v1": {
+      "stem": "小美寫選擇題常快速掃過就立刻作答但容易粗心；小華會仔細比對每個選項才下筆，速度慢但正確率高。兩人分別屬於？",
+      "correct": "衝動型（Impulsive）；慎思／沉思型（Reflective）",
+      "distractors": [
+        "場獨立型；場依賴型",
+        "發散者；同化者",
+        "視覺型；動覺型"
+      ]
+    },
+    "v2": {
+      "stem": "依據 Kagan 的認知風格分類，教師在課堂上提醒「答題速度快的同學，請多花兩分鐘檢查關鍵字」，主要是協助哪一類學生？",
+      "correct": "衝動型（Impulsive）學習者",
+      "distractors": [
+        "慎思型（Reflective）學習者",
+        "場獨立型（Field Independent）學習者",
+        "兩性化（Androgyny）學習者"
+      ]
+    },
+    "explanation": "Kagan 概念速度關注「反應時間 × 正確率」：衝動型反應快、錯誤率高；慎思型反應慢、正確率高。",
+    "twinComparison": "衝動／慎思看的是「決策速度與謹慎度」；場獨立／場依賴看的是「是否受背景脈絡影響」。",
+    "examTrap": "看到「答題快易錯 vs. 慢但準」就是 Kagan。"
+  },
+  {
+    "id": "PSY-04",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "社會期望反應（SDR）與情意評量",
+    "twinPair": "軟心（情感關懷與自主） vs. 硬腦（學科結構與實證成效）",
+    "v1": {
+      "stem": "學校發放情意問卷調查品格表現，結果全班都勾選「我每天主動助人」，與現場實際觀察落差極大。這最可能是哪一種現象？",
+      "correct": "社會期望反應（Social Desirability Response, SDR）",
+      "distractors": [
+        "比馬龍效應（Pygmalion Effect）",
+        "過度辯證效應（Overjustification Effect）",
+        "萊斯托夫效應（Von Restorff Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "人本主義教育在實務推行時，常面臨「軟心與硬腦」的張力。下列何者最貼近「硬腦」的訴求？",
+      "correct": "強調可檢核的學習目標、實證成效與學科基礎",
+      "distractors": [
+        "強調正向無條件接納、氣氛融洽與情感同理",
+        "強調學生完全自由選擇、不設任何評量標準",
+        "強調以教師權威為主導的單向填鴨背誦"
+      ]
+    },
+    "explanation": "自陳式情意問卷容易因學生想呈現好形象而出現 SDR（社會期望反應），可用「強迫選擇法」或「匿名情境兩難日誌」改善。",
+    "twinComparison": "「軟心」重關懷與自主歷程；「硬腦」重學科深度與可驗證成效。",
+    "examTrap": "看到「問卷全都勾正向選項、討好老師」直接鎖定 SDR。"
+  },
+  {
+    "id": "PSY-05",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "Rogers 同理 vs. 同情與三大心理條件",
+    "twinPair": "同理（走進內在參考架構） vs. 同情（站在高處可憐對方）",
+    "v1": {
+      "stem": "羅傑斯（Rogers）主張促進學習的三大心理條件，包含哪三項？",
+      "correct": "真誠一致、無條件積極關注、同理心",
+      "distractors": [
+        "權威控制、條件式關愛、高壓競爭",
+        "嚴格排名、外在獎勵、被動服從",
+        "客觀抽離、同情憐憫、教師自評"
+      ]
+    },
+    "v2": {
+      "stem": "下列哪一句話最能體現羅傑斯所說的「同理（Empathy）」而非「同情（Sympathy）」？",
+      "correct": "走進學生的內在參考架構理解其無助感，並願意陪伴支持",
+      "distractors": [
+        "站在高處對淋雨的學生說：「你怎麼這麼倒楣，好可憐喔」",
+        "要求學生必須考滿分，教師才願意給予關愛與肯定",
+        "替學生包辦所有選擇與評量，不讓學生自行負責"
+      ]
+    },
+    "explanation": "Rogers 三大條件：真誠一致（Congruence）、無條件積極關注（Unconditional Positive Regard）、同理心（Empathy）。",
+    "twinComparison": "同情＝「你好可憐（有上下距離）」；同理＝「我懂你的感受（走進對方視角）」。",
+    "examTrap": "「條件式關愛」（考好才愛你）違反無條件積極關注。"
+  },
+  {
+    "id": "PSY-06",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "人本主義三大學者教室人設（Maslow／Combs／Rogers）",
+    "twinPair": "Combs（知覺濾鏡與個人化） vs. Rogers（同理與自評）",
+    "v1": {
+      "stem": "康布斯（Combs）提出「知覺→信念→行為」的改變路徑，他認為成功的教學關鍵在於什麼？",
+      "correct": "協助學生調整主觀知覺，並將知識「個人化」",
+      "distractors": [
+        "直接矯正外顯行為，不必理會學生的內在感受",
+        "只重視知識灌輸與紙筆測驗，忽略情意發展",
+        "嚴格控制班級排名，以競爭激發學習動機"
+      ]
+    },
+    "v2": {
+      "stem": "一位老師在學生犯錯時，先蹲下來同理他的處境，並引導學生自我評量；另一位老師則先探問「你怎麼看待這件事、對你有什麼意義」。這兩位老師依序最接近哪兩位學者？",
+      "correct": "羅傑斯（Rogers）；康布斯（Combs）",
+      "distractors": [
+        "康布斯（Combs）；馬斯洛（Maslow）",
+        "馬斯洛（Maslow）；史金納（Skinner）",
+        "班杜拉（Bandura）；塞利格曼（Seligman）"
+      ]
+    },
+    "explanation": "人本三學者人設：Maslow（身心安全與內發成長）、Combs（知覺濾鏡與知識個人化）、Rogers（暖心諮商、同理與自評）。",
+    "twinComparison": "看到「知覺→信念→行為／知識個人化」就是 Combs；看到「自我評量／同理心」就是 Rogers。",
+    "examTrap": "Combs 強調人本的「知覺」是感情的、主觀的，是情意教育的依據。"
+  },
+  {
+    "id": "PSY-07",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "價值澄清法三階段（選擇／珍惜／行動）",
+    "twinPair": "間接取向（價值澄清法） vs. 直接取向（道德規範與實踐）",
+    "v1": {
+      "stem": "在道德教育中，「價值澄清法」屬於間接取向，包含哪三個核心階段？",
+      "correct": "選擇、珍惜、行動",
+      "distractors": [
+        "編碼、儲存、提取",
+        "注意、保留、再生",
+        "命名、發聲、培力"
+      ]
+    },
+    "v2": {
+      "stem": "關於人本取向的「價值澄清法」在實務上的限制，下列哪一項批評最貼近筆記重點？",
+      "correct": "即使學生釐清了價值，也未必保證會在真實情境中落實行動",
+      "distractors": [
+        "能百分之百保證所有學生做出合乎道德的行為",
+        "屬於直接取向，只靠老師單向背誦道德條文",
+        "完全禁止學生在課堂上表達個人感受與想法"
+      ]
+    },
+    "explanation": "價值澄清法三階段（選擇、珍惜、行動），屬間接取向；優點是尊重自主，缺點是「知道／重視」不等於真實行動。",
+    "twinComparison": "價值澄清法＝間接取向；民主訂規與服務學習＝直接取向。",
+    "examTrap": "「選擇、珍惜、行動」口訣很好背，別跟 Freire 的「命名、發聲、培力」搞混。"
+  },
+  {
+    "id": "PSY-08",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "演繹推理 vs. 歸納推理",
+    "twinPair": "演繹推理（普遍→特殊，必然性） vs. 歸納推理（特殊→普遍，或然性）",
+    "v1": {
+      "stem": "觀察到十隻天鵝都是白的，就推論「全天下的天鵝都是白的」，這種從特殊事例概括出結論、屬或然推論的方式是？",
+      "correct": "歸納推理（Inductive Reasoning）",
+      "distractors": [
+        "演繹推理（Deductive Reasoning）",
+        "逆向工作法（Working Backward）",
+        "手段－目的分析（Means-Ends Analysis）"
+      ]
+    },
+    "v2": {
+      "stem": "當我們缺乏明確普遍原則時，常以「如果……就……」的假設前提來推演結論，這稱為什麼推理？",
+      "correct": "假設演繹推理（Hypothetico-Deductive Reasoning）",
+      "distractors": [
+        "簡單枚舉歸納",
+        "機能固著（Functional Fixedness）",
+        "心向作用（Mental Set）"
+      ]
+    },
+    "explanation": "演繹（一般→特殊，結論具必然性）；歸納（特殊→一般，結論具或然性）；假設演繹則是「如果……就……」。",
+    "twinComparison": "歸納推理的風險是「反例一出現就被推翻（如黑天鵝）」。",
+    "examTrap": "看清「普遍→特殊」是演繹，「特殊→普遍」是歸納。"
+  },
+  {
+    "id": "PSY-09",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "定程法（演算法） vs. 捷思法（啟發法）",
+    "twinPair": "定程法（必有解但慢） vs. 捷思法（快但不保證正確）",
+    "v1": {
+      "stem": "在缺乏標準公式且時間緊迫的情境下，依靠經驗法則快速做出判斷，雖然省時但不保證一定正確。這是哪一種解題策略？",
+      "correct": "捷思法／啟發法（Heuristics）",
+      "distractors": [
+        "定程法／演算法（Algorithms）",
+        "機械式背誦（Rote Learning）",
+        "古典制約（Classical Conditioning）"
+      ]
+    },
+    "v2": {
+      "stem": "解開密碼鎖時，把 0000 到 9999 每一組數字依序試過一遍，雖然耗時但保證一定能找到答案。這屬於哪一種策略？",
+      "correct": "定程法／演算法（Algorithms）",
+      "distractors": [
+        "捷思法／啟發法（Heuristics）",
+        "倒退法（Working Backward）",
+        "過度辯證效應（Overjustification）"
+      ]
+    },
+    "explanation": "定程法（演算法）步驟明確、保證找到正解但較慢；捷思法（啟發法）快速省力但不保證一定正確。",
+    "twinComparison": "公式一步步算到底＝定程法；憑經驗抄捷徑猜＝捷思法。",
+    "examTrap": "題幹說「快速但不保證正確」直接選捷思法。"
+  },
+  {
+    "id": "PSY-10",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "工作記憶、雙碼理論與順攝／倒攝抑制",
+    "twinPair": "順攝抑制（舊干擾新） vs. 倒攝抑制（新干擾舊）",
+    "v1": {
+      "stem": "小明先背了英文單字，接著背法文單字；隔天考試時，他發現「新背的法文干擾了先背的英文回憶」。這屬於哪一種抑制？",
+      "correct": "倒攝抑制（Retroactive Interference）",
+      "distractors": [
+        "順攝抑制（Proactive Interference）",
+        "認知失調（Cognitive Dissonance）",
+        "習得無助感（Learned Helplessness）"
+      ]
+    },
+    "v2": {
+      "stem": "老師上課時同時使用「口語講解」搭配「結構圖表」，能同時啟動視覺與聽覺通道以提升記憶效果。這符合哪一項理論？",
+      "correct": "雙碼理論（Dual Coding Theory）",
+      "distractors": [
+        "自我價值論（Self-Worth Theory）",
+        "歸因理論（Attribution Theory）",
+        "社會學習論（Social Learning Theory）"
+      ]
+    },
+    "explanation": "順攝抑制＝舊記憶干擾新記憶；倒攝抑制＝新記憶干擾舊記憶。雙碼理論（Paivio）主張圖像＋語言雙通道並用記憶效果更好。",
+    "twinComparison": "記法：「順」＝往後（舊→新）；「倒」＝往前（新→舊）。",
+    "examTrap": "看清楚題目是「誰干擾了誰」。"
+  },
+  {
+    "id": "PSY-11",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "過度辯證效應（Overjustification Effect）",
+    "twinPair": "內在動機（純粹樂趣） vs. 外在酬賞（削弱內在動機）",
+    "v1": {
+      "stem": "原本很喜歡畫畫的學生，自從老師宣布「每交一張畫就給點數換獎品」後，反而只在乎獎品，一旦不給獎品就不再想畫了。這稱為什麼？",
+      "correct": "過度辯證效應（Overjustification Effect）",
+      "distractors": [
+        "比馬龍效應（Pygmalion Effect）",
+        "自我設限（Self-Handicapping）",
+        "月暈效應（Halo Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "依據自我決定論與過度辯證效應，下列哪一種獎勵方式最「不容易」破壞學生的內在動機？",
+      "correct": "針對進步與策略給予具體、非控制性的口頭回饋",
+      "distractors": [
+        "事先約定「只要寫完就給現金或貼紙」的預期性物質獎勵",
+        "每次上課都用扣分威脅學生安靜聽講",
+        "把所有活動改成公開積分排名競賽"
+      ]
+    },
+    "explanation": "對原本就有內在動機的活動，給予外在預期性獎勵，會讓學生以為「我是為了獎品才做」，進而削弱原本的內在動機。",
+    "twinComparison": "「具體讚美努力」屬資訊性回饋；「給獎品才做」屬控制性外在誘因。",
+    "examTrap": "看到「原本喜歡→給獎品後→沒獎品反而不做了」就是過度辯證效應。"
+  },
+  {
+    "id": "PSY-12",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Covington 自我價值論四類型與自我設限",
+    "twinPair": "失敗迴避型（拖延／自我設限） vs. 失敗接受型（放棄／習得無助）",
+    "v1": {
+      "stem": "在 Covington 自我價值論中，某生為了避免「努力了還是考不好被笑笨」，故意拖延不讀書、上課裝不在乎。這屬於哪一型？",
+      "correct": "失敗迴避型（高避敗、低求成）",
+      "distractors": [
+        "成功取向型（高求成、低避敗）",
+        "過度努力型（高求成、高避敗）",
+        "失敗接受型（低求成、低避敗）"
+      ]
+    },
+    "v2": {
+      "stem": "「反正我隨便做做，考差只是因為沒讀書，不是我笨！」這種刻意製造藉口以保護自尊的做法稱為什麼？",
+      "correct": "自我設限（Self-Handicapping）",
+      "distractors": [
+        "自我效能（Self-Efficacy）",
+        "習得無助感（Learned Helplessness）",
+        "自我實現（Self-Actualization）"
+      ]
+    },
+    "explanation": "Covington 四型：成功取向（高低）、過度努力（高高，表面認真內心焦慮）、失敗迴避（低高，拖延設限）、失敗接受（低低，已放棄）。",
+    "twinComparison": "失敗迴避型「還想保住面子（用藉口）」；失敗接受型「已經連面子都放棄了」。",
+    "examTrap": "「過度努力型」是求成高、避敗也高，容易以為是低求成。"
+  },
+  {
+    "id": "PSY-13",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Dweck 思維模式與精熟／表現目標",
+    "twinPair": "精熟目標（重自我進步） vs. 表現目標（重贏過別人／怕丟臉）",
+    "v1": {
+      "stem": "Dweck 的實驗發現，讚美學生的哪一項特質，最能培養「成長型思維」並讓學生願意挑戰難題？",
+      "correct": "讚美努力、策略與投入的過程",
+      "distractors": [
+        "讚美天生聰明與優異的智商",
+        "讚美比全班其他同學考得更好",
+        "讚美不需要讀書就能輕鬆滿分"
+      ]
+    },
+    "v2": {
+      "stem": "抱持「定型思維（Fixed Mindset）」的學生，通常較容易採取下列哪一種目標取向？",
+      "correct": "表現目標（在意分數與他人評價，逃避暴露不足）",
+      "distractors": [
+        "精熟目標（重視自身能力成長與理解）",
+        "利他目標（重視幫助同儕共同成長）",
+        "自我實現目標（重視發揮個人潛能）"
+      ]
+    },
+    "explanation": "Dweck 強調「聰明可塑性」：讚美「聰明」會讓學生怕挑戰失敗（定型思維）；讚美「努力與策略」才能強化成長型思維與精熟目標。",
+    "twinComparison": "精熟目標＝跟昨天的自己比；表現目標＝跟旁邊的同學比。",
+    "examTrap": "教檢常考：為什麼「你好聰明」反而害學生不敢選難題？答案就是強化定型思維。"
+  },
+  {
+    "id": "PSY-14",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Bandura 自我效能四來源與比馬龍效應",
+    "twinPair": "比馬龍效應（高期望帶來高表現） vs. 習得無助感（怎麼做都沒用）",
+    "v1": {
+      "stem": "在 Bandura 的自我效能（Self-Efficacy）理論中，哪一個來源對提升學生的自我效能「影響最強大」？",
+      "correct": "精熟經驗（自己親身成功的經驗）",
+      "distractors": [
+        "替代經驗（看別人成功的榜樣）",
+        "口語勸說（老師或家長的加油打氣）",
+        "情緒激發（放鬆心情不緊張）"
+      ]
+    },
+    "v2": {
+      "stem": "老師因為相信某位學生很有潛力，在課堂上不自覺給予更多等待時間與提問機會，最後學生真的進步神速。這稱為什麼？",
+      "correct": "比馬龍效應（Pygmalion Effect／教師期望效應）",
+      "distractors": [
+        "過度辯證效應（Overjustification Effect）",
+        "旁觀者效應（Bystander Effect）",
+        "霍桑效應（Hawthorne Effect）"
+      ]
+    },
+    "explanation": "自我效能四大來源：精熟經驗（最強）、替代經驗、社會口語勸說、生理與情緒狀態。比馬龍效應即教師期望形成「自我實現預言」。",
+    "twinComparison": "自己成功過＝精熟經驗；看同學成功過＝替代經驗。",
+    "examTrap": "老師要避免對學生抱持低期望或負向標籤，以免造成「負向比馬龍／高倫效應」。"
+  },
+  {
+    "id": "PSY-15",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Cattell & Horn 流體智力 vs. 晶體智力",
+    "twinPair": "流體智力（隨年齡下降） vs. 晶體智力（隨學習累積維持）",
+    "v1": {
+      "stem": "關於 Cattell & Horn 的流體智力與晶體智力，下列哪一項敘述正確？",
+      "correct": "流體智力青年期達高峰後隨年齡漸降；晶體智力可藉學習持續累積維持",
+      "distractors": [
+        "流體智力會隨年齡增長無限上升；晶體智力在童年就停止發展",
+        "晶體智力只與生理神經反射有關，與知識詞彙無關",
+        "兩者皆完全不受遺傳與後天環境影響"
+      ]
+    },
+    "v2": {
+      "stem": "老師要學生背誦歷史年代與詞彙定義，這類依賴過去經驗與文化知識累積的能力，屬於哪一種智力？",
+      "correct": "晶體智力（Crystallized Intelligence）",
+      "distractors": [
+        "流體智力（Fluid Intelligence）",
+        "內省智力（Intrapersonal Intelligence）",
+        "自然觀察智力（Naturalist Intelligence）"
+      ]
+    },
+    "explanation": "流體智力＝抽象推理與適應新情境（偏生理，青年後緩降）；晶體智力＝知識詞彙與文化累積（偏經驗，可終身維持或成長）。",
+    "twinComparison": "臨場解全新幾何題＝流體；運用詞彙與歷史常識＝晶體。",
+    "examTrap": "別把流體與晶體的「年齡變化趨勢」記反了。"
+  },
+  {
+    "id": "PSY-16",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Sternberg 智力三維論與 Guilford 擴散思維",
+    "twinPair": "聚斂思維（找唯一標準解） vs. 擴散思維（發想多元創意）",
+    "v1": {
+      "stem": "依 Guilford 的智力結構論（SOI），傳統學校教學常被批評過度偏重哪一種思維，而忽略創造力？",
+      "correct": "偏重「聚斂思維」，忽略「擴散思維」",
+      "distractors": [
+        "偏重「擴散思維」，忽略「聚斂思維」",
+        "偏重「評價」，忽略「記憶」",
+        "偏重「行動」，忽略「語意」"
+      ]
+    },
+    "v2": {
+      "stem": "在 Sternberg 的智力三維論中，包含「經驗自動化」與「頓悟創新處理新問題」的向度稱為什麼？",
+      "correct": "經驗性智力（Experiential / Creative）",
+      "distractors": [
+        "組合性智力（Componential / Analytical）",
+        "適應性智力（Contextual / Practical）",
+        "內省性智力（Intrapersonal）"
+      ]
+    },
+    "explanation": "Sternberg 三維：組合（分析）、經驗（創造／自動化與新情境）、適應（實務／適應、選擇與改造環境）。Guilford 強調擴散思維是創造力核心。",
+    "twinComparison": "聚斂＝多變一（標準答案）；擴散＝一變多（腦力激盪）。",
+    "examTrap": "Sternberg 的「適應性智力」不只被動適應，也包含「選擇與改造環境」。"
+  },
+  {
+    "id": "PSY-17",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "傑普林計畫（再分組）與比率 IQ 限制",
+    "twinPair": "全天候能力分班（易標籤化） vs. 再分組／傑普林（跨班單科適性）",
+    "v1": {
+      "stem": "某國小數學課打破原班界線，依學生數學程度跨班分組上課，其他科目仍回到原本異質班級。這種做法稱為什麼？",
+      "correct": "再分組（Regrouping／傑普林計畫 Joplin Plan）",
+      "distractors": [
+        "全天候固定能力分班",
+        "完全異質混齡編班",
+        "抽離式資優資源班"
+      ]
+    },
+    "v2": {
+      "stem": "關於「比率智商（MA/CA × 100）」在成人階段的限制，下列敘述何者正確？",
+      "correct": "因實足年齡（CA）持續增加而心理年齡（MA）趨緩，會出現智商隨年齡下降的失真現象",
+      "distractors": [
+        "會讓所有成年人的智商自動上升到 150 以上",
+        "完全等同於魏氏（Wechsler）的離差智商（平均數 100、標準差 15）",
+        "只適用於大學生，不適用於國小學童"
+      ]
+    },
+    "explanation": "傑普林計畫＝單科跨班同質分組＋原班異質，兼顧適性與減少全天候標籤。比率 IQ 因 CA 一直增加不適合測成人，後改用「離差智商」。",
+    "twinComparison": "成就測驗＝測過去學了多少；性向測驗＝預測未來潛力。",
+    "examTrap": "魏氏離差智商平均數是 100，標準差是 **15**（不是 10）。"
+  },
+  {
+    "id": "PSY-18",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Kohlberg 性別恆常性與 Bem 兩性化",
+    "twinPair": "性別穩定（知道長大不變） vs. 性別恆定（知道換造型也不變）",
+    "v1": {
+      "stem": "4 歲阿寶知道自己是男生、長大也會當爸爸，但看到男生穿裙子就以為「他變女生了」。阿寶處於 Kohlberg 性別恆常性的哪一階段？",
+      "correct": "性別穩定（Gender Stability）",
+      "distractors": [
+        "性別認定（Gender Identity）",
+        "性別恆定（Gender Consistency）",
+        "兩性化（Androgyny）"
+      ]
+    },
+    "v2": {
+      "stem": "依 Bem（1974）的研究，同時兼具高男性化（工具性）與高女性化（情感性）特質的「兩性化」個體，在適應上有何特徵？",
+      "correct": "行為更具彈性、自尊較高且社會適應最佳",
+      "distractors": [
+        "容易出現嚴重的性別認同混亂與低自尊",
+        "行為僵化，只能展現單一性別刻板角色",
+        "學業成就必定低於傳統單一性別化者"
+      ]
+    },
+    "explanation": "性別恆常性三階段：性別認定（現在是誰）→ 性別穩定（時間不變，長大一樣）→ 性別恆定（外表打扮改變也不變）。",
+    "twinComparison": "「知道長大不會變」＝穩定；「穿裙子也不會變」＝恆定。",
+    "examTrap": "Bem 的兩性化（Androgyny）強調心理特質彈性，是適應最佳的狀態。"
+  },
+  {
+    "id": "PSY-19",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Kolb 體驗學習風格四類型",
+    "twinPair": "收斂者（抽象概念×主動驗證） vs. 發散者（具體經驗×反思觀察）",
+    "v1": {
+      "stem": "依 Kolb 體驗學習理論，偏好「抽象概念」接收資訊，並透過「主動驗證」解決實際技術問題的學習者，屬於哪一型？",
+      "correct": "收斂者（Converger）",
+      "distractors": [
+        "發散者（Diverger）",
+        "同化者（Assimilator）",
+        "調適者（Accommodator）"
+      ]
+    },
+    "v2": {
+      "stem": "喜歡透過「具體經驗」感受情境，並擅長「反思觀察」與腦力激盪產生多種點子的學習者，在 Kolb 分類中屬於？",
+      "correct": "發散者（Diverger）",
+      "distractors": [
+        "收斂者（Converger）",
+        "同化者（Assimilator）",
+        "調適者（Accommodator）"
+      ]
+    },
+    "explanation": "Kolb 四象限：發散者（具體×反思，點子多）、同化者（抽象×反思，重理論）、收斂者（抽象×主動，解實務）、調適者（具體×主動，做中學）。",
+    "twinComparison": "收斂者擅長「把理論拿去動手驗證解題」；同化者擅長「建構嚴謹的理論模型」。",
+    "examTrap": "記住兩條軸：抽象／具體（怎麼接收）、主動／反思（怎麼處理）。"
+  },
+  {
+    "id": "PSY-20",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "場獨立型 vs. 場依賴型（Witkin）",
+    "twinPair": "場獨立型（重內在分析、數理強） vs. 場依賴型（重外在脈絡、人際強）",
+    "v1": {
+      "stem": "某位學生容易從複雜的背景中抽離出重點資訊，偏好獨立自學與分析性數理任務。他較接近哪一種認知風格？",
+      "correct": "場獨立型（Field Independent）",
+      "distractors": [
+        "場依賴型（Field Dependent）",
+        "衝動型（Impulsive）",
+        "調適者（Accommodator）"
+      ]
+    },
+    "v2": {
+      "stem": "「場依賴型（Field Dependent）」學習者在教室裡通常需要哪一種教學支持？",
+      "correct": "清楚的結構引導、同儕合作與情境脈絡連結",
+      "distractors": [
+        "完全放任不給任何提示與步驟",
+        "禁止所有小組討論與人際互動",
+        "只提供抽象符號，移除所有生活實例"
+      ]
+    },
+    "explanation": "Witkin 認知風格：場獨立型不受背景干擾、擅長分析與獨立作業；場依賴型重視整體脈絡、擅長人際互動與合作學習。",
+    "twinComparison": "場獨立＝看局部細節／靠自己；場依賴＝看整體脈絡／喜互動。",
+    "examTrap": "兩種風格沒有好壞之分，只是擅長的任務與需要的教學鷹架不同。"
+  },
+  {
+    "id": "PSY-21",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "系列位置效應：初始效應 vs. 新近效應",
+    "twinPair": "初始效應（最前面記得牢／進長期記憶） vs. 新近效應（最後面記得牢／還在工作記憶）",
+    "v1": {
+      "stem": "老師一次念出 15 個單字，學生發現「最前面 3 個」和「最後面 3 個」記得最清楚，中間卻模糊。這稱為什麼現象？",
+      "correct": "系列位置效應（初始效應＋新近效應）",
+      "distractors": [
+        "萊斯托夫效應（孤立效應）",
+        "閃光燈效應（情緒深刻記憶）",
+        "過度辯證效應（酬賞削弱動機）"
+      ]
+    },
+    "v2": {
+      "stem": "在教學上，為了避免學生忘記課程「中間段」的重要概念，老師最適合採取下列哪一種做法？",
+      "correct": "把重點拆成多個短段落，或利用不同顏色／圖表突出核心概念",
+      "distractors": [
+        "一口氣連講 50 分鐘不休息且不板書",
+        "把最重要的重點全部藏在課程最中間一句帶過",
+        "減少課堂互動，要求學生只抄筆記不思考"
+      ]
+    },
+    "explanation": "系列位置效應：開頭因反覆複誦進入長期記憶（初始效應）；結尾仍停留在短期／工作記憶（新近效應）；中間段最容易遺忘。",
+    "twinComparison": "「頭尾都記得」＝系列位置效應；「唯一特別突出的異類記得牢」＝萊斯托夫效應。",
+    "examTrap": "記住「中間最容易忘」，所以教學重點要放在開頭或結尾。"
+  },
+  {
+    "id": "PSY-22",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "概念階層：上位／基本／下位概念",
+    "twinPair": "上位概念（最抽象、範圍最廣） vs. 下位概念（最具體、屬性最精細）",
+    "v1": {
+      "stem": "在「汽車」、「轎車」、「豐田轎車」這組概念中，由抽象（範圍廣）到具體（屬性精細）的正確階層順序為何？",
+      "correct": "上位概念（汽車）→ 基本概念（轎車）→ 下位概念（豐田轎車）",
+      "distractors": [
+        "上位概念（轎車）→ 基本概念（汽車）→ 下位概念（豐田轎車）",
+        "上位概念（豐田轎車）→ 基本概念（轎車）→ 下位概念（汽車）",
+        "基本概念（汽車）→ 下位概念（轎車）→ 上位概念（豐田轎車）"
+      ]
+    },
+    "v2": {
+      "stem": "兒童最早學會、且在日常生活中最常使用的概念層級（如：狗、椅子、蘋果），通常屬於哪一層次？",
+      "correct": "基本概念（Basic-level Concept）",
+      "distractors": [
+        "上位概念（Superordinate Concept）",
+        "下位概念（Subordinate Concept）",
+        "抽象概念（Abstract Concept）"
+      ]
+    },
+    "explanation": "上位概念最抽象涵蓋最廣（如動物、汽車）；基本概念最常用最典型（如狗、轎車）；下位概念最具體細節（如柯基、豐田轎車）。",
+    "twinComparison": "不要把「最常講的詞（轎車）」誤以為是範圍最廣的上位概念。",
+    "examTrap": "「範圍最廣」放上位，「最具體／品牌名稱」放下位。"
+  },
+  {
+    "id": "PSY-23",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "陳述性知識、程序性知識與條件性知識",
+    "twinPair": "程序性（怎麼做） vs. 條件性（何時／為何用此策略）",
+    "v1": {
+      "stem": "小明知道「畫心智圖可以整理重點」（方法），也懂得「遇到跨章節比較題時，就該改用表格比較而不是死背」。後者屬於哪一種知識？",
+      "correct": "條件性知識（Conditional Knowledge）",
+      "distractors": [
+        "陳述性知識（Declarative Knowledge）",
+        "程序性知識（Procedural Knowledge）",
+        "語意知識（Semantic Knowledge）"
+      ]
+    },
+    "v2": {
+      "stem": "「台灣首都在台北」與「學會如何騎腳踏車」，依序分別屬於哪兩種知識？",
+      "correct": "陳述性知識；程序性知識",
+      "distractors": [
+        "程序性知識；陳述性知識",
+        "條件性知識；陳述性知識",
+        "後設知識；情節知識"
+      ]
+    },
+    "explanation": "三類知識：陳述性（是什麼／事實概念）、程序性（怎麼做／步驟技能）、條件性（何時用、為何用／策略選擇）。",
+    "twinComparison": "知道步驟＝程序性；知道「這個情境適合用哪一招」＝條件性。",
+    "examTrap": "條件性知識是後設認知中非常核心的策略調控能力。"
+  },
+  {
+    "id": "PSY-24",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "機能固著（Functional Fixedness）與心向作用",
+    "twinPair": "機能固著（物體只想到傳統用途） vs. 心向作用（解法卡在舊經驗套路）",
+    "v1": {
+      "stem": "學生需要把紙箱打開，卻一直找剪刀，沒想到其實手邊的鑰匙或鐵尺也能劃開膠帶。這種「只看到物品既有功能」的限制稱為？",
+      "correct": "機能固著（Functional Fixedness）",
+      "distractors": [
+        "倒退法（Working Backward）",
+        "順攝助長（Proactive Facilitation）",
+        "雙碼效應（Dual Coding Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "前五題數學都用同一套公式算得出來，遇到第六題明明換了簡單問法，學生卻還是盲目套用舊公式而卡住。這稱為什麼？",
+      "correct": "心向作用／心理定勢（Mental Set）",
+      "distractors": [
+        "機能固著（Functional Fixedness）",
+        "擴散思維（Divergent Thinking）",
+        "捷思法（Heuristics）"
+      ]
+    },
+    "explanation": "機能固著＝物品功能僵化（鑰匙只能開門）；心向作用＝解題策略僵化（一直套用上一題的公式）。",
+    "twinComparison": "卡在「東西怎麼用」＝機能固著；卡在「方法怎麼選」＝心向作用。",
+    "examTrap": "兩者都是問題解決中的常見思考障礙。"
+  },
+  {
+    "id": "PSY-25",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "手段－目的分析 vs. 倒退法（Working Backward）",
+    "twinPair": "手段－目的分析（拆分子目標縮短差距） vs. 倒退法（從終點反推回起點）",
+    "v1": {
+      "stem": "在解迷宮或證明數學題時，從「最終答案／終點」往回一步步推敲起點，這種解題策略稱為？",
+      "correct": "倒退法／逆向工作法（Working Backward）",
+      "distractors": [
+        "手段－目的分析（Means-Ends Analysis）",
+        "定程法（Algorithms）",
+        "試誤法（Trial and Error）"
+      ]
+    },
+    "v2": {
+      "stem": "要把一篇 10000 字的專題報告寫完，先拆成「文獻→架構→初稿→潤飾」四個子目標，逐步縮小目前進度與目標的差距。這屬於？",
+      "correct": "手段－目的分析（Means-Ends Analysis）",
+      "distractors": [
+        "倒退法（Working Backward）",
+        "機能固著（Functional Fixedness）",
+        "概念階層（Concept Hierarchy）"
+      ]
+    },
+    "explanation": "手段－目的分析＝把大目標拆成小目標並逐步縮短現狀與目標的差距；倒退法＝從終點反推回起點。",
+    "twinComparison": "拆子目標往前推進＝手段－目的；從答案往回推＝倒退法。",
+    "examTrap": "兩者都屬於常用的「捷思法（啟發法）」。"
+  },
+  {
+    "id": "PSY-26",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "布魯納（Bruner）三種表徵系統與螺旋課程",
+    "twinPair": "動作表徵→映像表徵→符號表徵 vs. 螺旋課程（由淺入深反覆出現）",
+    "v1": {
+      "stem": "依據布魯納（Bruner）的認知表徵發展理論，由低階到高階的三個表徵順序為何？",
+      "correct": "動作表徵 → 映像表徵 → 符號表徵",
+      "distractors": [
+        "符號表徵 → 映像表徵 → 動作表徵",
+        "映像表徵 → 動作表徵 → 符號表徵",
+        "動作表徵 → 符號表徵 → 映像表徵"
+      ]
+    },
+    "v2": {
+      "stem": "「任何學科都能以某種智性上誠實的方式，教給任何發展階段的兒童」，只要教材隨年齡由淺入深、反覆擴展深度。這稱為什麼課程設計？",
+      "correct": "螺旋課程（Spiral Curriculum）",
+      "distractors": [
+        "空白課程（Null Curriculum）",
+        "潛在課程（Hidden Curriculum）",
+        "精熟課程（Mastery Curriculum）"
+      ]
+    },
+    "explanation": "Bruner 三表徵：動作（做中學）、映像（圖像視覺）、符號（語言數學符號）；並主張核心概念隨年級加深加廣的「螺旋課程」。",
+    "twinComparison": "「由具體動作到抽象符號」是三表徵；「同主題在不同年級加深重現」是螺旋課程。",
+    "examTrap": "Bruner 也是「發現學習（Discovery Learning）」的代表人物。"
+  },
+  {
+    "id": "PSY-27",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "開放教室（Open Classroom）與直接／間接道德教學",
+    "twinPair": "開放教室（自主選擇與多元活動） vs. 放任不管（缺乏結構與規範）",
+    "v1": {
+      "stem": "關於人本取向的「開放教室（Open Classroom）」，下列哪一項敘述「錯誤」？",
+      "correct": "老師完全不管學生，不提供任何學習角落或活動結構",
+      "distractors": [
+        "重視學生的個別興趣與自主選擇",
+        "強調多元學習活動與分組彈性",
+        "師生關係偏向溫暖支持與共同參與"
+      ]
+    },
+    "v2": {
+      "stem": "比較道德教育的「直接取向」與「間接取向」，下列配對何者正確？",
+      "correct": "價值澄清法屬間接取向；民主訂規與楷模學習較偏直接示範引導",
+      "distractors": [
+        "價值澄清法屬直接取向，要求學生死背道德標準答案",
+        "間接取向完全禁止學生討論生活兩難問題",
+        "兩者都認為只要老師講一次道德故事就保證產生行為改變"
+      ]
+    },
+    "explanation": "開放教室重視自主與多元角，但仍需教師提供清楚結構與引導，絕不等於放任。",
+    "twinComparison": "開放＝有結構的彈性選擇；放任＝無規範無引導。",
+    "examTrap": "考題常把「開放教室」誤寫成「完全放任自由」。"
+  },
+  {
+    "id": "PSY-28",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "Maslow 需求層次：匱乏需求 vs. 成長需求",
+    "twinPair": "匱乏需求（生理／安全／愛與隸屬／自尊） vs. 成長需求（知／美／自我實現）",
+    "v1": {
+      "stem": "班上一位學生因為家裡沒吃早餐而精神渙散、無法專心聽講。依 Maslow 需求層次，教師當下最應該優先協助滿足哪一層需求？",
+      "correct": "生理需求（最底層的匱乏需求）",
+      "distractors": [
+        "自我實現需求（成長需求）",
+        "美的需求（成長需求）",
+        "知的需求（成長需求）"
+      ]
+    },
+    "v2": {
+      "stem": "依據 Maslow 理論，「愛與隸屬」及「自尊」屬於哪一大類需求？",
+      "correct": "匱乏需求（Deficiency Needs）",
+      "distractors": [
+        "成長需求（Growth Needs）",
+        "認知負荷需求",
+        "社會期望需求"
+      ]
+    },
+    "explanation": "Maslow 將前四層（生理、安全、愛與隸屬、自尊）歸為「匱乏需求」，必須基本滿足後，學生才會穩定追求上層的「成長需求（知、美、自我實現）」。",
+    "twinComparison": "肚子餓／怕被笑／沒朋友都卡在匱乏需求；追求真理與發揮潛能才是成長需求。",
+    "examTrap": "注意「自尊需求」屬於匱乏需求，不是成長需求。"
+  },
+  {
+    "id": "PSY-29",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Seligman 習得無助感（Learned Helplessness）",
+    "twinPair": "習得無助感（認為怎麼努力都沒用） vs. 自我效能（相信自己能做好）",
+    "v1": {
+      "stem": "小明數學連續五次不及格，後來即使考卷變簡單，他也直接趴在桌上放棄不寫，認為「反正我怎麼讀都沒用」。這稱為什麼現象？",
+      "correct": "習得無助感（Learned Helplessness）",
+      "distractors": [
+        "過度辯證效應（Overjustification Effect）",
+        "比馬龍效應（Pygmalion Effect）",
+        "系列位置效應（Serial Position Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "要協助具備「習得無助感」的學生重拾信心，教師第一步最適合採取哪一種做法？",
+      "correct": "設計可達成的小目標讓學生累積成功經驗，並引導改為可控的「努力／策略」歸因",
+      "distractors": [
+        "直接給予最難的競賽題目刺激他的自尊心",
+        "告訴他「這是天生的能力問題，不用勉強」",
+        "公開在全班面前比較他與第一名的分數差距"
+      ]
+    },
+    "explanation": "Seligman 認為長期反覆受挫且無法控制結果時，個體會內化「無能為力」的信念；透過精熟小成功與改變歸因可逐步逆轉。",
+    "twinComparison": "「失敗迴避」還想靠藉口保面子；「習得無助」已放棄掙扎。",
+    "examTrap": "習得無助感的核心歸因組合通常是「內在、穩定、不可控制」。"
+  },
+  {
+    "id": "PSY-30",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "自我決定論（SDT）三大基本心理需求",
+    "twinPair": "自主感（有選擇權） × 勝任感（做得到） × 關係感（被接納）",
+    "v1": {
+      "stem": "Deci & Ryan 的自我決定論（Self-Determination Theory）認為，要點燃學生的內在動機，必須滿足哪三大基本心理需求？",
+      "correct": "自主感（Autonomy）、勝任感（Competence）、關係感（Relatedness）",
+      "distractors": [
+        "生理、安全、自我實現",
+        "權力、金錢、地位",
+        "注意、保留、再生"
+      ]
+    },
+    "v2": {
+      "stem": "老師讓學生在三個專題主題中「自行挑選一個感興趣的來做」，這主要滿足了自我決定論中的哪一項需求？",
+      "correct": "自主感（Autonomy）",
+      "distractors": [
+        "勝任感（Competence）",
+        "關係感（Relatedness）",
+        "歸屬階層（Hierarchy）"
+      ]
+    },
+    "explanation": "SDT 三需求：自主感（自己能做主）、勝任感（覺得自己做得來）、關係感（與師生有溫暖連結）。",
+    "twinComparison": "給選擇＝自主；搭鷹架讓他成功＝勝任；建立溫暖氣氛＝關係。",
+    "examTrap": "口訣：「自、勝、關」（自主、勝任、關係）。"
+  },
+  {
+    "id": "PSY-31",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "Spearman 二因論：G 因素與 S 因素",
+    "twinPair": "G 因素（一般智力／通用能力） vs. S 因素（特殊能力／如音樂繪畫）",
+    "v1": {
+      "stem": "關於 Spearman 智力二因論中「G 因素（一般能力）」與「S 因素（特殊能力）」的關係，下列何者符合「教育君王論」的邏輯？",
+      "correct": "G 因素過低者，S 因素通常也不會高（G 因素是基礎上限）",
+      "distractors": [
+        "S 因素與 G 因素完全獨立，毫無任何關聯",
+        "只要 S 因素夠高，G 因素一定會自動變成滿分",
+        "人類只有單一 G 因素，不存在任何特殊能力"
+      ]
+    },
+    "v2": {
+      "stem": "在 Spearman 的二因論架構裡，哪一種能力會同時參與並影響各種不同學科的認知表現？",
+      "correct": "G 因素（一般因素）",
+      "distractors": [
+        "S 因素（特殊因素）",
+        "外在認知負荷",
+        "場依賴因素"
+      ]
+    },
+    "explanation": "Spearman 主張人類智力由 G（一般共通）與 S（特殊專門）組成；且認為 G 因素是各項特殊能力運作的基礎。",
+    "twinComparison": "G 因素＝通用 CPU；S 因素＝單一任務的顯示卡。",
+    "examTrap": "教檢常考「G 低 S 不會高」這個判斷點。"
+  },
+  {
+    "id": "PSY-32",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "成就測驗 vs. 性向測驗",
+    "twinPair": "成就測驗（測過去學了多少） vs. 性向測驗（預測未來發展潛力）",
+    "v1": {
+      "stem": "期中考數學考卷與入學前用來預測學生未來語言學習潛力的測驗，依序分別屬於哪兩種測驗？",
+      "correct": "成就測驗；性向測驗",
+      "distractors": [
+        "性向測驗；成就測驗",
+        "人格測驗；成就測驗",
+        "投射測驗；智力測驗"
+      ]
+    },
+    "v2": {
+      "stem": "「性向測驗（Aptitude Test）」最核心的功能是什麼？",
+      "correct": "預測個體未來在特定領域的學習潛力與發展可能",
+      "distractors": [
+        "檢核學生昨天有沒有背完指定課文",
+        "測量學生目前的情緒狀態與快樂程度",
+        "替學生貼上固定不變的終身智力標籤"
+      ]
+    },
+    "explanation": "成就測驗＝過去已學結果（如段考）；性向測驗＝未來學習潛力（分一般性向與特殊性向）。",
+    "twinComparison": "看「往回測（過去）」＝成就；看「往前猜（未來）」＝性向。",
+    "examTrap": "題目若問「預測未來表現」，直接選性向測驗。"
+  },
+  {
+    "id": "PSY-33",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Gardner 多元智力論（MI）",
+    "twinPair": "人際智力（讀懂他人） vs. 內省智力（了解自己）",
+    "v1": {
+      "stem": "小明很清楚自己的情緒起伏、優缺點，也能客觀規劃適合自己的讀書方法。依 Gardner 多元智力論，他展現了突出的哪一種智力？",
+      "correct": "內省智力（Intrapersonal Intelligence）",
+      "distractors": [
+        "人際智力（Interpersonal Intelligence）",
+        "空間智力（Spatial Intelligence）",
+        "邏輯數學智力（Logical-Mathematical Intelligence）"
+      ]
+    },
+    "v2": {
+      "stem": "某位學生很能察覺同學的表情變化，擅長協調團體衝突並帶動氣氛。這屬於 Gardner 多元智力中的哪一項？",
+      "correct": "人際智力（Interpersonal Intelligence）",
+      "distractors": [
+        "內省智力（Intrapersonal Intelligence）",
+        "自然觀察智力（Naturalist Intelligence）",
+        "肢體動覺智力（Bodily-Kinesthetic Intelligence）"
+      ]
+    },
+    "explanation": "Gardner 強調智力是多元且相對獨立的（語文、邏輯數學、空間、音樂、肢體動覺、人際、內省、自然觀察）。",
+    "twinComparison": "看懂自己＝內省；看懂別人＝人際。",
+    "examTrap": "多元智力反對只用單一紙筆 IQ 分數決定孩子的價值。"
+  },
+  {
+    "id": "PSY-34",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "性別基模理論（Gender Schema Theory）",
+    "twinPair": "性別基模（用性別眼鏡過濾資訊） vs. 兩性化（兼備工具與情感特質）",
+    "v1": {
+      "stem": "小女孩看到繪本裡的消防員都是男生，就默默覺得「女生不能當消防員」，並對消防玩具失去興趣。這可用哪一種理論解釋？",
+      "correct": "性別基模理論（Gender Schema Theory）",
+      "distractors": [
+        "認知負荷理論（Cognitive Load Theory）",
+        "二因論（Two-Factor Theory）",
+        "過度辯證效應（Overjustification Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "依 Sandra Bem 的性別基模理論，教師在班級裡應如何減少刻板印象對學生的限制？",
+      "correct": "提供多元職業與角色榜樣，減少不必要以性別區分任務或顏色",
+      "distractors": [
+        "強調男生只能搬重物、女生只能掃地拖地",
+        "所有學習角都嚴格規定只能讓單一性別進入",
+        "只稱讚女生的外表乖巧、只稱讚男生的勇敢聰明"
+      ]
+    },
+    "explanation": "性別基模是指個體透過社會文化建構的「性別認知眼鏡」來組織資訊並調整自身行為。",
+    "twinComparison": "性別基模會讓我們自動忽略不符合刻板印象的範例，因此需要教師刻意提供多元典範。",
+    "examTrap": "性別基模與兩性化都是 Sandra Bem 的代表貢獻。"
+  },
+  {
+    "id": "PSY-35",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "增生認知負荷（Germane Load）",
+    "twinPair": "外在負荷（無關干擾／應降低） vs. 增生負荷（深度建構基模／應保留提升）",
+    "v1": {
+      "stem": "在 Sweller 認知負荷理論中，教師設計「比較兩張圖表異同並自己畫出概念圖」的任務，讓學生動腦建構長期基模。這增加的是哪一種負荷？",
+      "correct": "增生認知負荷（Germane Load）",
+      "distractors": [
+        "外在認知負荷（Extraneous Load）",
+        "內在認知負荷（Intrinsic Load）",
+        "視覺干擾負荷（Visual Distraction）"
+      ]
+    },
+    "v2": {
+      "stem": "為了讓學生學習效果最好，教師對三種認知負荷的理想調控方向為何？",
+      "correct": "管理內在負荷、降低外在負荷、促進增生負荷",
+      "distractors": [
+        "把外在負荷拉到最高、完全移除增生負荷",
+        "盡可能讓三種負荷都歸零",
+        "讓教材難度遠超學生負荷，同時加滿背景音樂"
+      ]
+    },
+    "explanation": "增生負荷是「有益的思考努力」，能幫助工作記憶中的新資訊整併進長期記憶的基模中。",
+    "twinComparison": "刪動畫雜訊＝降外在；搭鷹架拆步驟＝管內在；引導整理比較＝增增生。",
+    "examTrap": "並非所有認知負荷都是壞事，「增生負荷」是有助學習的好負荷。"
+  },
+  {
+    "id": "PSY-36",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "頓悟學習（Insight Learning）",
+    "twinPair": "試誤學習（盲目嘗試慢慢變快） vs. 頓悟學習（突然看清整體關係）",
+    "v1": {
+      "stem": "苛勒（Köhler）的猩猩疊箱子實驗發現，猩猩在沉思片刻後突然把箱子疊起來拿到香蕉。這代表哪一種學習？",
+      "correct": "頓悟學習（Insight Learning）",
+      "distractors": [
+        "古典制約（Classical Conditioning）",
+        "操作制約（Operant Conditioning）",
+        "機械式背誦（Rote Learning）"
+      ]
+    },
+    "v2": {
+      "stem": "下列哪一項特徵最符合完形學派所描述的「頓悟（Insight）」？",
+      "correct": "突然理解問題各元素間的整體關係，且學會後容易遷移到新情境",
+      "distractors": [
+        "純粹靠盲目亂按與時間累積慢慢減少錯誤",
+        "完全不需要任何視覺或知覺重組",
+        "一旦換個新情境就完全不知道怎麼用"
+      ]
+    },
+    "explanation": "頓悟學習重視「知覺重組」與理解整體結構關係，不同於行為學派的盲目試誤。",
+    "twinComparison": "慢慢試出來的＝Thorndike 試誤學習；啊哈！突然想通了＝Köhler 頓悟學習。",
+    "examTrap": "頓悟學習的靈魂關鍵字是「知覺重組、啊哈經驗」。"
+  },
+  {
+    "id": "PSY-37",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "自我概念 vs. 自我效能 vs. 自我價值",
+    "twinPair": "自我效能（我能不能完成這項任務） vs. 自我概念（我整體是個怎樣的人）",
+    "v1": {
+      "stem": "「我覺得自己英文聽力不好，但這次的短對話選擇題我有把握答對 8 題以上。」這句話後半段展現的是哪一種心理概念？",
+      "correct": "自我效能（Self-Efficacy）",
+      "distractors": [
+        "整體自我概念（Self-Concept）",
+        "社會期望反應（SDR）",
+        "習得無助感（Learned Helplessness）"
+      ]
+    },
+    "v2": {
+      "stem": "關於「自我效能」與「自我概念」的比較，下列敘述何者正確？",
+      "correct": "自我效能聚焦「特定任務的能力判斷」；自我概念是「對自我整體的綜合評價」",
+      "distractors": [
+        "兩者完全同義，沒有任何差異",
+        "自我效能只包含情緒感受，不包含任務評估",
+        "自我概念只指單一數學題能不能算出來"
+      ]
+    },
+    "explanation": "自我效能（Bandura）＝針對「具體任務」能否做到的信心；自我概念＝整體性的自我認識與評價。",
+    "twinComparison": "具體任務（我能跑完 800 公尺）＝自我效能；整體標籤（我是個運動型的人）＝自我概念。",
+    "examTrap": "考題常把這兩個名詞故意對調。"
+  },
+  {
+    "id": "PSY-38",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "情意評量：強迫選擇法與匿名反思日誌",
+    "twinPair": "自陳量表（易出現 SDR 偏誤） vs. 強迫選擇法／匿名兩難日誌（降低失真）",
+    "v1": {
+      "stem": "為了減少學生填寫情意問卷時的「社會期望反應（SDR）」，老師將選項設計成「兩個同樣正向但取向不同的行為」，請學生擇一。這稱為什麼？",
+      "correct": "強迫選擇法（Forced-Choice）",
+      "distractors": [
+        "比馬龍測驗法",
+        "系列位置排列法",
+        "順攝抑制法"
+      ]
+    },
+    "v2": {
+      "stem": "相較於傳統記名勾選「我每天都很誠實」，下列哪一種方式更能提高情意評量的真實性？",
+      "correct": "結合「匿名情境兩難日誌」與教師日常觀察紀錄做多元檢核",
+      "distractors": [
+        "把問卷成績直接列入學期總平均佔 50%",
+        "要求家長當場盯著學生勾選最高分",
+        "只發一次是非題問卷，全班勾「是」就給滿分"
+      ]
+    },
+    "explanation": "強迫選擇法讓兩個選項社會贊許度相近，使學生無法單靠猜「哪個聽起來比較乖」來討好老師。",
+    "twinComparison": "記名自陳＋算成績＝最易失真；強迫選擇＋匿名兩難＋日常觀察＝較真實。",
+    "examTrap": "情意評量切忌單靠一次紙筆自陳問卷就下定論。"
+  },
+  {
+    "id": "PSY-39",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "後設認知（Metacognition）與自我調整學習",
+    "twinPair": "認知策略（直接讀書／劃重點） vs. 後設認知（監控自己懂了沒並調整策略）",
+    "v1": {
+      "stem": "小明讀歷史時發現「我剛剛那段好像沒看懂」，於是決定停下來重讀並畫時間軸幫助理解。他展現了哪一種能力？",
+      "correct": "後設認知監控與調整（Metacognitive Monitoring & Regulation）",
+      "distractors": [
+        "機械式精熟（Rote Mastery）",
+        "古典制約反射（Classical Reflex）",
+        "機能固著（Functional Fixedness）"
+      ]
+    },
+    "v2": {
+      "stem": "下列哪一項行為最能代表「後設認知」而非單純的「認知活動」？",
+      "correct": "在考前評估自己哪一章最弱，並決定先刷錯題再看解析",
+      "distractors": [
+        "照著老師規定把課本從第 1 頁抄到第 10 頁",
+        "一口氣背下 20 個英文單字",
+        "把所有參考書都買齊擺在書桌上"
+      ]
+    },
+    "explanation": "後設認知就是「對認知的認知」：包含計畫、監控理解度、評估成效並動態調整策略。",
+    "twinComparison": "「畫重點／背單字」是認知活動；「檢查自己到底懂了沒」才是後設認知。",
+    "examTrap": "「以測代讀、看錯題調整讀法」就是非常典型的後設認知學習。"
+  },
+  {
+    "id": "PSY-40",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Collab / Kolb 學習風格：同化者 vs. 調適者",
+    "twinPair": "同化者（抽象概念×反思觀察／重理論） vs. 調適者（具體經驗×主動驗證／做中學）",
+    "v1": {
+      "stem": "依 Kolb 體驗學習風格，喜歡先聽系統化的理論架構，再慢慢「反思觀察」並整理成邏輯模型，但比較不急著動手做。這屬於？",
+      "correct": "同化者（Assimilator）",
+      "distractors": [
+        "調適者（Accommodator）",
+        "發散者（Diverger）",
+        "收斂者（Converger）"
+      ]
+    },
+    "v2": {
+      "stem": "偏好直接投入「具體經驗」，喜歡動手「做中學、主動嘗試」而不愛枯燥理論講義的學生，在 Kolb 風格中屬於？",
+      "correct": "調適者（Accommodator）",
+      "distractors": [
+        "同化者（Assimilator）",
+        "收斂者（Converger）",
+        "慎思型（Reflective）"
+      ]
+    },
+    "explanation": "Kolb 四型全複習：發散（具體×反思）、同化（抽象×反思）、收斂（抽象×主動）、調適（具體×主動）。",
+    "twinComparison": "愛理論邏輯＝同化者；愛動手試做＝調適者。",
+    "examTrap": "考試前把 Kolb 十字象限畫出來，保證不會選錯。"
+  },
+  {
+    "id": "PSY-41",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "古典制約核心要素與自然恢復",
+    "twinPair": "消弱（CR 減弱） vs. 自然恢復（休息後短暫微弱再現）",
+    "v1": {
+      "stem": "在古典制約中，原本聽到鈴聲會流口水的狗，經過反覆只放鈴聲不給食物後停止流口水；隔天休息後再放鈴聲，又短暫微弱地流了口水。這稱為？",
+      "correct": "自然恢復（Spontaneous Recovery）",
+      "distractors": [
+        "二級制約作用",
+        "刺激辨別（Discrimination）",
+        "負強化（Negative Reinforcement）"
+      ]
+    },
+    "v2": {
+      "stem": "古典制約中，原本不引起特殊反應、經與非制約刺激（UCS）配對後能引發反應的刺激，稱為？",
+      "correct": "制約刺激（CS / 中性刺激 NS）",
+      "distractors": [
+        "非制約反應（UCR）",
+        "操作行為（Operant Behavior）",
+        "負懲罰物"
+      ]
+    },
+    "explanation": "消弱後經休息不需重新配對，CR 可能短暫微弱再現，即自然恢復；若仍無強化最終會徹底消失。",
+    "twinComparison": "消弱＝配對中斷後反應退去；自然恢復＝休息後短暫回彈。",
+    "examTrap": "自然恢復不等於制約已永久重建，若不再配對仍會消弱。"
+  },
+  {
+    "id": "PSY-42",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "古典制約 vs. 操作制約本質差異",
+    "twinPair": "古典制約（S→R 被動配對） vs. 操作制約（R→後果 主動探索）",
+    "v1": {
+      "stem": "古典制約與操作制約在本質上的最大差異為何？",
+      "correct": "古典制約重刺激配對且多為被動反應；操作制約重反應與後果連結且為主動操作",
+      "distractors": [
+        "古典制約只用於人類；操作制約只用於動物",
+        "古典制約著重懲罰；操作制約完全沒有強化物",
+        "兩者皆是行為在前、刺激在後的歷程"
+      ]
+    },
+    "v2": {
+      "stem": "華生（Watson）主張「給我一打健全的嬰兒，我可以任意把他們培育成律師或強盜」，這反映哪一種立場？",
+      "correct": "環境決定論與教育萬能論",
+      "distractors": [
+        "成熟論與發展先於學習",
+        "內在參考架構與自我實現",
+        "道德直覺主義"
+      ]
+    },
+    "explanation": "帕夫洛夫／華生強調刺激在先、反應在後的被動制約；桑代克／史金納強調行為先出現、再由環境後果決定頻率。",
+    "twinComparison": "情緒恐懼制約多用古典制約；習慣養成與代幣制度多用操作制約。",
+    "examTrap": "別把負強化（移除厭惡使行為增加）誤判成懲罰。"
+  },
+  {
+    "id": "PSY-43",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "操作制約四象限與普力馬原則",
+    "twinPair": "負強化（移除厭惡、行為增加） vs. 負懲罰（移除喜歡、行為減少）",
+    "v1": {
+      "stem": "學生只要準時交作業，老師就免除他原本的額外抄寫罰單，結果準時交作業的頻率上升。這屬於哪一種操作？",
+      "correct": "負強化（Negative Reinforcement）",
+      "distractors": [
+        "正強化（Positive Reinforcement）",
+        "正懲罰（呈現型懲罰）",
+        "負懲罰（移除型懲罰）"
+      ]
+    },
+    "v2": {
+      "stem": "老師規定「先完成 10 題數學練習（低頻率活動），才能去玩桌遊（高頻率活動）」。這是運用哪一項原則？",
+      "correct": "普力馬原則（Premack Principle／老奶奶法則）",
+      "distractors": [
+        "自然恢復原則",
+        "懸置原則（Epoche）",
+        "加一原則（N+1）"
+      ]
+    },
+    "explanation": "「強化」使行為增加，「懲罰」使行為減少；「正」是給予／呈現，「負」是取消／移除。",
+    "twinComparison": "負強化＝拿走討厭的東西讓行為變多；負懲罰＝拿走喜歡的東西讓行為變少。",
+    "examTrap": "「負」字不代表壞或懲罰，關鍵看行為頻率是增加還是減少。"
+  },
+  {
+    "id": "PSY-44",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "行為主義與制約作用",
+    "concept": "四大間歇強化時制與抗消弱能力",
+    "twinPair": "變動比率 VR（抗消弱最佳） vs. 固定時距 FI（考前抱佛腳效應）",
+    "v1": {
+      "stem": "在四種間歇強化時制中，哪一種通常具有最高的反應速度與最佳的抗消弱能力（如手遊抽卡或隨機抽點加分）？",
+      "correct": "變動比率（Variable Ratio, VR）",
+      "distractors": [
+        "固定時距（Fixed Interval, FI）",
+        "變動時距（Variable Interval, VI）",
+        "固定比率（Fixed Ratio, FR）"
+      ]
+    },
+    "v2": {
+      "stem": "學生平時不太念書，直到每個月固定月考前幾天才拼命趕進度，考完又鬆懈。這最符合哪一種時制特徵？",
+      "correct": "固定時距（Fixed Interval, FI）",
+      "distractors": [
+        "變動比率（Variable Ratio, VR）",
+        "連續立即強化",
+        "消弱程序"
+      ]
+    },
+    "explanation": "消弱過程若中途心軟妥協，反而會變成間歇性強化，使不當行為更難根除。",
+    "twinComparison": "VR 看「不定次數」；FI 看「固定時間」。",
+    "examTrap": "「突擊小考」屬變動時距（VI），「集滿 10 點換獎品」屬固定比率（FR）。"
+  },
+  {
+    "id": "PSY-45",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "皮亞傑適應機制：同化、調適與平衡",
+    "twinPair": "同化（套用既有基模） vs. 調適（修改既有基模）",
+    "v1": {
+      "stem": "幼兒原本把四隻腳、有毛的動物都叫「狗」，第一次看到馬也叫「狗」；後來大人告訴他那是「馬」，他調整了分類架構。這歷程依序為？",
+      "correct": "同化 → 失衡 → 調適（順應）",
+      "distractors": [
+        "調適 → 同化 → 消弱",
+        "序列化 → 類包含 → 假設演繹",
+        "自然恢復 → 泛化 → 辨別"
+      ]
+    },
+    "v2": {
+      "stem": "下列關於皮亞傑（Piaget）與維高斯基（Vygotsky）的比較，何者正確？",
+      "correct": "皮亞傑主張發展先於學習、個體主動建構；維高斯基主張學習走在發展前面、社會互動與鷹架",
+      "distractors": [
+        "兩者都主張「基模」是社會文化論的核心術語",
+        "皮亞傑強調外→內內化；維高斯基強調生物成熟階段論",
+        "兩者皆認為發展是純粹連續無質變的"
+      ]
+    },
+    "explanation": "皮亞傑屬發展不連續（階段質變）論，強調同化、調適與平衡；維高斯基強調 ZPD 與鷹架。",
+    "twinComparison": "同化＝新瓶裝舊基模；調適＝改基模以容納新經驗。",
+    "examTrap": "維高斯基的社會文化論不使用皮亞傑的「基模」作為核心術語。"
+  },
+  {
+    "id": "PSY-46",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "皮亞傑四時期特徵與守恆順序",
+    "twinPair": "前運思期（中心化、不可逆） vs. 具體運思期（去中心化、守恆）",
+    "v1": {
+      "stem": "依皮亞傑的守恆概念獲得順序（水平移轉），下列哪一項排列最符合筆記說明？",
+      "correct": "數／長度／重量 → 體積（水位守恆多在 9–12 歲左右成熟）",
+      "distractors": [
+        "體積 → 重量 → 長度 → 數",
+        "前運思期 3 歲即普遍具備體積守恆",
+        "形式運思期前完全無法理解任何排序"
+      ]
+    },
+    "v2": {
+      "stem": "兒童能一次只改變一個變項做實驗、理解隱喻與組合推理，這屬於皮亞傑哪一時期？",
+      "correct": "形式運思期（11 歲以上）",
+      "distractors": [
+        "感覺動作期（0–2 歲）",
+        "前運思期（2–7 歲）",
+        "具體運思期（7–11 歲）"
+      ]
+    },
+    "explanation": "感覺動作期末發展出物體永存性；前運思期受限於中心化、不可逆與自我中心；具體運思期具備去中心化、序列化、遞移性與類包含。",
+    "twinComparison": "前運思期「由所見而信」；具體運思期「由所知而知」。",
+    "examTrap": "新皮亞傑主義補充了能接受矛盾與脈絡的「後形式思維」。"
+  },
+  {
+    "id": "PSY-47",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人格與心理社會發展",
+    "concept": "艾瑞克森心理社會發展八階段",
+    "twinPair": "學齡期（勤奮 vs. 自卑） vs. 青少年期（自我認同 vs. 角色混亂）",
+    "v1": {
+      "stem": "國小中低年級學生若長期在學業上受挫、缺乏成功經驗，最容易在艾瑞克森哪一階段陷入負向危機？",
+      "correct": "學齡期（6–12 歲）：勤奮 vs. 自卑",
+      "distractors": [
+        "嬰兒期（0–1 歲）：信任 vs. 不信任",
+        "學前期（3–6 歲）：主動 vs. 罪惡感",
+        "成年初期（18–35 歲）：親密 vs. 孤立"
+      ]
+    },
+    "v2": {
+      "stem": "艾瑞克森相較於佛洛伊德，在理論定位上的主要擴展為何？",
+      "correct": "打破泛性論本能決定論，轉而強調自我與社會文化互動的終身發展",
+      "distractors": [
+        "否定人生各階段存在任何常性危機",
+        "將人格發展限縮在 6 歲以前即完全定型",
+        "以純粹操作制約取代所有心理社會因素"
+      ]
+    },
+    "explanation": "艾瑞克森八階段對應美德依序為：希望、意志、目的、能力、忠誠、愛、關懷、智慧。",
+    "twinComparison": "3–6 歲重「主動 vs. 罪惡感」；6–12 歲重「勤奮 vs. 自卑」。",
+    "examTrap": "危機不是病態，而是常性危機；正向化解可培養對應美德。"
+  },
+  {
+    "id": "PSY-48",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人格與心理社會發展",
+    "concept": "馬西亞（James Marcia）青少年自我統合四類",
+    "twinPair": "早閉型（未探索、已承諾） vs. 未定型／延緩型（已探索、未承諾）",
+    "v1": {
+      "stem": "高中生沒有經過自我探索，直接照父母安排填志願與選擇未來職業。依馬西亞的分類，這屬於哪一型？",
+      "correct": "早閉型（Foreclosure）",
+      "distractors": [
+        "定向型（Identity Achieved）",
+        "未定型／延緩型（Moratorium）",
+        "迷失型（Diffusion）"
+      ]
+    },
+    "v2": {
+      "stem": "正在積極嘗試社團、閱讀與反思，但尚未對未來方向做出最終承諾的青少年，屬於哪一類？",
+      "correct": "未定型／延緩型（Moratorium）",
+      "distractors": [
+        "早閉型（Foreclosure）",
+        "定向型（Identity Achieved）",
+        "迷失型（Diffusion）"
+      ]
+    },
+    "explanation": "馬西亞以「探索」與「承諾」劃分四類：定向型（有有）、早閉型（無有）、未定型（有無）、迷失型（無無）。",
+    "twinComparison": "早閉型＝聽話照做未探索；未定型＝正在摸索尚未拍板。",
+    "examTrap": "「早閉型」雖然有明確方向，但缺少自主探索危機。"
+  },
+  {
+    "id": "PSY-49",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "道德發展理論",
+    "concept": "柯爾伯格三期六段與加一原則（N+1）",
+    "twinPair": "階段 3 尋求認可（乖孩子取向） vs. 階段 4 遵守法規（社會秩序取向）",
+    "v1": {
+      "stem": "學生認為「不能偷東西，因為被抓到會被記過處罰」。這最接近柯爾伯格道德發展哪一階段？",
+      "correct": "前習俗道德期：階段 1 避罰服從取向",
+      "distractors": [
+        "習俗道德期：階段 4 遵守法規取向",
+        "後習俗道德期：階段 5 社會法制取向",
+        "後習俗道德期：階段 6 普遍倫理取向"
+      ]
+    },
+    "v2": {
+      "stem": "柯爾伯格道德教育中的「加一原則（N+1）」主張為何？",
+      "correct": "在討論中提供高出學生現有道德判斷水準一個階段的觀點，引發適度認知衝突",
+      "distractors": [
+        "直接跳過中間階段，用抽象哲學灌輸第六階段",
+        "要求學生背誦法條並禁止討論兩難情境",
+        "只用物質獎勵強化單一正確答案"
+      ]
+    },
+    "explanation": "皮亞傑道德發展由無律、他律（重後果）走向自律（重意圖）；柯爾伯格則分三期六段，且強調知行合一與身教。",
+    "twinComparison": "階段 3 在乎「別人喜不喜歡我」；階段 4 在乎「制度與法律是否維持秩序」。",
+    "examTrap": "道德階段無法跳躍，N+1 強調的是「高一階」而非跳級灌輸。"
+  },
+  {
+    "id": "PSY-50",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "道德發展理論",
+    "concept": "吉利根關懷倫理與海德特社會直覺者模式",
+    "twinPair": "柯爾伯格（正義與權利推理） vs. 吉利根（關懷、連結與責任）",
+    "v1": {
+      "stem": "海德特（Haidt）的「社會直覺者模式」對傳統道德推理研究提出哪一項核心挑戰？",
+      "correct": "道德判斷常由直覺與情緒先行，理性論述多為事後合理化",
+      "distractors": [
+        "人類道德完全由抽象邏輯推導，毫無直覺與群體影響",
+        "道德發展只存在於 6 歲以前，成人不再受文化影響",
+        "懲罰與獎賞是唯一有效的道德教育方式"
+      ]
+    },
+    "v2": {
+      "stem": "吉利根（Gilligan）《不同的聲音》所指出的女性關懷道德發展三階段順序為何？",
+      "correct": "個人生存 → 自我犧牲與社會責任 → 道德的非暴力（整合自我與他人）",
+      "distractors": [
+        "避罰服從 → 尋求認可 → 普遍倫理",
+        "自我犧牲 → 個人生存 → 社會法制",
+        "同化 → 調適 → 平衡"
+      ]
+    },
+    "explanation": "海德特提出六大道德基礎（關懷／傷害、公平／欺騙、忠誠／背叛、權威／顛覆、聖潔／墮落、自由／壓迫），教學上宜先處理情緒再說理。",
+    "twinComparison": "海德特重「直覺優先、事後合理化」；柯爾伯格重「認知兩難思辨」。",
+    "examTrap": "現代青少年生理提早、心理成熟延後，SEL 與同儕氛圍格外重要。"
+  },
+  {
+    "id": "PSY-51",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "Bronfenbrenner 生態系統理論",
+    "twinPair": "微系統（直接互動環境） vs. 外系統（未直接參與但間接影響）",
+    "v1": {
+      "stem": "學生家長因公司裁員而情緒低落，進而影響親子互動與孩子在校表現。依 Bronfenbrenner 生態系統理論，父母的工作場所屬於？",
+      "correct": "外系統（Exosystem）",
+      "distractors": [
+        "微系統（Microsystem）",
+        "大系統（Macrosystem）",
+        "時系統（Chronosystem）"
+      ]
+    },
+    "v2": {
+      "stem": "親師合作、家長會與學校之間的互動連結，在生態系統中屬於哪一層？",
+      "correct": "中層系統（Mesosystem）",
+      "distractors": [
+        "外系統（Exosystem）",
+        "大系統（Macrosystem）",
+        "時系統（Chronosystem）"
+      ]
+    },
+    "explanation": "生態系統由內而外包含微系統、中層系統、外系統、大系統（文化與法律），並納入時間維度的時系統。",
+    "twinComparison": "家庭／班級＝微系統；家校互動＝中層系統；爸媽上班的公司＝外系統。",
+    "examTrap": "「親師合作」是系統間的連結，屬中層系統而非單純微系統。"
+  },
+  {
+    "id": "PSY-52",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "Baumrind 父母教養風格四類型",
+    "twinPair": "開明專制／民主型（高要求、高溫暖） vs. 專制權威型（高要求、低溫暖）",
+    "v1": {
+      "stem": "兼具明確規範與尊重溝通、能培養高自尊與良好社交能力的教養風格是哪一種？",
+      "correct": "開明專制型／民主型（Authoritative：高要求、高溫暖）",
+      "distractors": [
+        "專制權威型（Authoritarian：高要求、低溫暖）",
+        "過度放任型（Permissive：低要求、高溫暖）",
+        "忽略型（Neglectful：低要求、低溫暖）"
+      ]
+    },
+    "v2": {
+      "stem": "對孩子漠不關心、既無規範也缺乏回應的教養風格，最容易導致下列哪種結果？",
+      "correct": "忽略型（Uninvolved／低要求、低溫暖），較易出現行為偏差",
+      "distractors": [
+        "民主型，社交能力最佳",
+        "過度放任型，僅表現高度自律",
+        "專制權威型，安全感最高"
+      ]
+    },
+    "explanation": "Baumrind 教養風格依「要求／控制」與「溫暖／回應」交叉劃分，教師班級經營亦可參照此向度。",
+    "twinComparison": "民主型＝有底線又講理；專制權威型＝只講服從少溝通。",
+    "examTrap": "中譯常把 Authoritative 翻成「開明專制型」或「民主型」，本質是高要求＋高溫暖。"
+  },
+  {
+    "id": "PSY-53",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "依附類型與 Selman 角色取替階段",
+    "twinPair": "抗拒型依附（分離抗議、重聚矛盾） vs. 逃避型依附（分離重聚皆冷漠）",
+    "v1": {
+      "stem": "幼兒在與照顧者分離時強烈抗議，重聚時卻又推開、表現矛盾與憤怒。這最符合哪一種依附類型？",
+      "correct": "抗拒型依附（Resistant／矛盾型）",
+      "distractors": [
+        "安全型依附（Secure）",
+        "逃避型依附（Avoidant）",
+        "紊亂型依附（Disorganized）"
+      ]
+    },
+    "v2": {
+      "stem": "兒童能像公正的旁觀者一樣，同時客觀俯瞰雙方彼此的互動與立場。這屬於 Selman 角色取替的哪一階段？",
+      "correct": "第 3 階段：第三者角色取替期（約 10–12 歲）",
+      "distractors": [
+        "第 0 階段：自我中心期（約 3–6 歲）",
+        "第 1 階段：主觀角色取替期（約 6–8 歲）",
+        "第 2 階段：相互角色取替期（約 8–10 歲）"
+      ]
+    },
+    "explanation": "安全型依附將照顧者視為探索的安全堡壘；心智理論則指理解自己與他人的意圖、信念與慾望。",
+    "twinComparison": "第 2 階段＝站在對方角度看自己；第 3 階段＝跳出雙方做客觀旁觀者。",
+    "examTrap": "重聚時表現茫然、驚恐或忽然逃避，多屬紊亂型依附。"
+  },
+  {
+    "id": "PSY-54",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "人本主義消退成因與情意評量防弊",
+    "twinPair": "強迫選擇法（配對同級正向選項） vs. 測謊量表（極端不可能題項）",
+    "v1": {
+      "stem": "為了篩除情意問卷中「這輩子從未生過氣」這類不實作答，測驗設計者常加入哪一種防範機制？",
+      "correct": "測謊量表／效度量尺（Lie Scale）",
+      "distractors": [
+        "系列位置排列法",
+        "自然恢復指標",
+        "順攝抑制量表"
+      ]
+    },
+    "v2": {
+      "stem": "依 Beane（1986）分析，情意教育未能見效的四項因素中，不包含下列何者？",
+      "correct": "過度強調標準化紙筆測驗排名",
+      "distractors": [
+        "缺乏明確目標",
+        "缺乏周詳設計",
+        "缺乏評量依據與共識"
+      ]
+    },
+    "explanation": "人本主義在 1980 年代後消退，與概念不夠明確、缺乏操作性定義、SDR 干擾及「軟心與硬腦」張力有關。",
+    "twinComparison": "強迫選擇法防「挑好聽的猜」；測謊量表抓「極端誇大作答」。",
+    "examTrap": "匿名填寫與保密原則可降低成績與師長評價威脅。"
+  },
+  {
+    "id": "PSY-55",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "三大心理學派教室分工與進取／防衛力量",
+    "twinPair": "進取力量（趨向自我實現） vs. 防衛力量（因恐懼退縮逃避）",
+    "v1": {
+      "stem": "依據筆記中的三大心理學派教室分工對照，下列哪一項配對最貼近？",
+      "correct": "行為→班級經營；認知→學科教學；人本→情意目標",
+      "distractors": [
+        "行為→情意目標；認知→班級經營；人本→學科教學",
+        "行為→學科教學；認知→情意目標；人本→班級經營",
+        "三者完全相同，無任何功能分工"
+      ]
+    },
+    "v2": {
+      "stem": "馬斯洛認為學生在追求成長時，會同時受到「進取力量」與「防衛力量」拉鋸；教師應如何協助？",
+      "correct": "降低環境威脅、提供安全支持，協助克服防衛力量並釋放進取力量",
+      "distractors": [
+        "提高公開羞辱與懲罰，強迫學生激發潛能",
+        "完全取消結構與規範，讓學生自由放任",
+        "只重視外爍灌輸，否定內在成長傾向"
+      ]
+    },
+    "explanation": "人本主義雖重視內發成長，但實務上仍需搭配結構性引導與規範，避免盲目全盤放任。",
+    "twinComparison": "外爍＝外部強加灌輸；內發＝內在動機與潛力開展。",
+    "examTrap": "康布斯強調「知覺→信念→行為」，改行為前先看學生如何解讀情境。"
+  },
+  {
+    "id": "PSY-56",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "問題索解四步驟與結構不良問題",
+    "twinPair": "結構良好問題（有明確解法與答案） vs. 結構不良問題（目標與路徑開放）",
+    "v1": {
+      "stem": "代課老師進教室才發現原本準備的教具失效，於是盤點教室現有物品與學生特質，現場重組替代方案。這最符合問題索解哪一步？",
+      "correct": "釐清問題性質（檢視目的、失效原因、可用條件與重組方式）",
+      "distractors": [
+        "直接套用定程法忽略現場限制",
+        "啟動順攝抑制避免提取舊經驗",
+        "以測謊量表篩除學生反應"
+      ]
+    },
+    "v2": {
+      "stem": "問題索解的第四步「檢討解決結果」中，下列哪一項最符合筆記提醒？",
+      "correct": "評估是否為最佳解，有時最省力、省事、省時者才是最好的答案",
+      "distractors": [
+        "只要能算出答案就絕不檢討效率與適用性",
+        "一律要求使用最複雜的演算法才算成功",
+        "只在考試前做一次，平時教學不需檢討"
+      ]
+    },
+    "explanation": "問題索解四步驟：釐清問題性質 → 擬定解決方案 → 執行既定方案 → 檢討解決結果。",
+    "twinComparison": "定程法適合結構良好問題；捷思法在無現成定程法或時間緊迫時特別關鍵。",
+    "examTrap": "「概念」由辨認事物的共同「屬性」抽象化而來，是邏輯推理的基礎。"
+  },
+  {
+    "id": "PSY-ADAPT-024",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異與學習風格",
+    "concept": "Kolb：發散者 vs. 調適者",
+    "twinPair": "發散者（具體經驗＋省思觀察，重創意與人際連結）vs. 調適者（具體經驗＋主動驗證，重實作與冒險嘗試）",
+    "v1": {
+      "stem": "期末考改編｜在社區走讀專題中，小柔擅長傾聽組員感受、從多元視角發想故事腳本，但較少急著動手做原型；小宇則喜歡直接扛器材實測、邊做邊改。依 Kolb 體驗學習理論，兩人分別屬於哪一類型？",
+      "correct": "發散者（Diverger）；調適者（Accommodator）",
+      "distractors": [
+        "同化者（Assimilator）；收斂者（Converger）",
+        "調適者（Accommodator）；發散者（Diverger）",
+        "收斂者（Converger）；同化者（Assimilator）"
+      ]
+    },
+    "v2": {
+      "stem": "若將走讀專題改為跨領域繪本企劃，偏向「具體經驗＋省思觀察」且重視情感共鳴的學習者，最符合 Kolb 的哪一種類型？",
+      "correct": "發散者（Diverger）",
+      "distractors": [
+        "調適者（Accommodator）",
+        "同化者（Assimilator）",
+        "收斂者（Converger）"
+      ]
+    },
+    "explanation": "發散者結合具體經驗與省思觀察，擅長創意發想與人際連結；調適者結合具體經驗與主動驗證，偏好動手實作與靈活應變。",
+    "twinComparison": "發散者重創意與人際連結；調適者重實作與臨場應變。",
+    "examTrap": "兩者都屬具體經驗起點，差在「省思觀察」與「主動驗證」。"
+  },
+  {
+    "id": "PSY-ADAPT-026",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與推理",
+    "concept": "歸納推理與或然性",
+    "twinPair": "歸納推理（特殊→普遍，結論具或然性）vs. 演繹推理（前提為真則結論具必然性）",
+    "v1": {
+      "stem": "期末考改編｜教務處統計近十年段考資料發現，凡是考前兩週進行低風險提取練習的班級，平均成績多半高於僅重讀筆記的班級，因此推論本學期新班級若採用提取練習也較可能提升表現。此推論歷程與結論性質為何？",
+      "correct": "歸納推理，結論屬於或然性的推論",
+      "distractors": [
+        "假設演繹推理，結論具有邏輯必然性",
+        "三段論法演繹，結論不受樣本數影響",
+        "概念階層分類，屬於確定性事實陳述"
+      ]
+    },
+    "v2": {
+      "stem": "小明觀察到班上三次使用小組競賽後，大家都特別投入，因此推測「下次用小組競賽應該也會提升參與度」。這種由有限經驗推論一般結論的作法，屬於何種推理？",
+      "correct": "歸納推理（結論具或然性）",
+      "distractors": [
+        "演繹推理（結論具必然性）",
+        "三段論法（必得確定真理）",
+        "逆向推理（由果推因定論）"
+      ]
+    },
+    "explanation": "從多個觀察實例推導出一般性預期屬於歸納推理，其結論為或然性而非絕對必然。",
+    "twinComparison": "歸納推理為或然推論；演繹推理在前提成立下具必然性。",
+    "examTrap": "統計趨勢推論不等於邏輯必然。"
+  },
+  {
+    "id": "PSY-ADAPT-032",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "智力測驗與評量",
+    "concept": "離差智商與常態分布",
+    "twinPair": "離差智商（同齡常態分布、平均100／SD 15）vs. 比率智商（MA/CA×100，成人易出現隨年齡下降謬誤）",
+    "v1": {
+      "stem": "期末考改編｜學校心理師向家長說明魏氏智力量表分數時，提到「85 到 115 約涵蓋同齡 68% 的人口」。下列關於離差智商的敘述，何者最正確？",
+      "correct": "以同一年齡層常態分布為基準，依標準差距離換算分數",
+      "distractors": [
+        "以心理年齡除以實足年齡再乘以 100，適用於全齡段",
+        "透過感官反應速度與線條判斷直接換算為智商",
+        "假設成人心理年齡隨實足年齡等幅線性上升"
+      ]
+    },
+    "v2": {
+      "stem": "魏氏智力測驗採離差智商（平均數 100、標準差 15），某生得分 115 代表其在同年齡常模中的位置為何？",
+      "correct": "高於平均數 1 個標準差，約勝過 84% 同齡者",
+      "distractors": [
+        "表示其心理年齡正好是實際年齡的 1.15 倍",
+        "高於平均數 2 個標準差，位於前 2.5% 區間",
+        "代表其絕對學習潛能已達終生固定上限"
+      ]
+    },
+    "explanation": "離差智商假設同年齡組智力呈常態分布（平均數 100、標準差 15），以標準差位置換算標準分數。",
+    "twinComparison": "離差智商看同齡標準差定位；比率智商受成人 MA 趨緩影響易失真。",
+    "examTrap": "正負一標準差（85–115）約涵蓋 68% 人口。"
+  },
+  {
+    "id": "PSY-ADAPT-002",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "訊息處理與認知負荷",
+    "concept": "認知負荷調控",
+    "twinPair": "外在負荷（干擾排版／無關動畫，宜降低）vs. 增生負荷（建構基模，宜促進）",
+    "v1": {
+      "stem": "期末考改編｜教師將冗長動畫移除，並把解題步驟與示意圖整合在同一張講義上，學生解題錯誤率下降。此設計主要符合下列何者？",
+      "correct": "降低外在認知負荷並妥善管理內在負荷",
+      "distractors": [
+        "刻意提高外在認知負荷以訓練抗干擾力",
+        "完全消除長期記憶中的先備知識提取",
+        "以感官記憶取代運作記憶進行邏輯推演"
+      ]
+    },
+    "v2": {
+      "stem": "教師將一段 20 分鐘的複雜演講拆解成三段 5 分鐘重點並搭配結構化學習單，這在認知負荷理論中最直接的雙重效益為何？",
+      "correct": "透過分段管理內在負荷，並增加建構基模的增生負荷",
+      "distractors": [
+        "完全消除內在負荷並壓縮工作記憶容量",
+        "僅增加外在視覺刺激以提升短期記憶長度",
+        "直接跳過工作記憶將資訊寫入小腦程序區"
+      ]
+    },
+    "explanation": "剔除無關干擾可降低外在認知負荷，整合圖文則有助於管理內在負荷並釋放資源給增生建構。",
+    "twinComparison": "降外在＝去雜訊；管內在＝拆步驟與圖文整合。",
+    "examTrap": "多媒體整合原則旨在釋放運作記憶給增生建構。"
+  },
+  {
+    "id": "PSY-NEW-001",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "道德發展論",
+    "concept": "加一原則（N+1）與社會直覺者模式",
+    "twinPair": "Kohlberg 階段不可跳躍（需 N+1 引導）vs. Haidt 社會直覺者模式（直覺優先、事後合理化）",
+    "v1": {
+      "stem": "班上學生多數停留在「避罰服從」或「尋求認可」階段，教師在道德兩難討論中適度引入高出一個階段的觀點引發思辨，並先安撫情緒再談規範。這分別呼應了哪些概念？",
+      "correct": "加一原則（N+1）與社會直覺者模式的情緒優先啟示",
+      "distractors": [
+        "比率智商原則與他律道德不可逆退化",
+        "倒攝抑制原則與操作制約消弱",
+        "場依賴原則與自我設限防衛"
+      ]
+    },
+    "v2": {
+      "stem": "依 Haidt 社會直覺者模式（Social Intuitionist Model），當學生對道德兩難情境做出判斷時，通常最先啟動的是下列哪一歷程？",
+      "correct": "快速的道德直覺與情緒反應，隨後才進行事後合理化",
+      "distractors": [
+        "嚴謹的邏輯演繹，確認普遍倫理原則後才產生情緒",
+        "依獎懲頻率計算行為期望值，完全排除直覺影響",
+        "先進行團體表決並建立外在規範，再形成個人信念"
+      ]
+    },
+    "explanation": "Kohlberg 主張道德階段須循序漸進並採 N+1 引導；Haidt 則指出道德判斷常是直覺優先、事後合理化，教學需重視情緒與氛圍。",
+    "twinComparison": "N+1 引導適度認知衝突；Haidt 提醒先處理情緒再說理。",
+    "examTrap": "道德階段不可跳級灌輸。"
+  },
+  {
+    "id": "PSY-NEW-002",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會文化論",
+    "concept": "最近發展區（ZPD）與鷹架作用",
+    "twinPair": "Piaget 私語隨年齡消失 vs. Vygotsky 私語內化為內部語言調控思維",
+    "v1": {
+      "stem": "小傑在解應用題時常邊唸出步驟邊畫圖，在老師提供提示卡後能獨立完成；但對遠超目前能力的微積分題目即使有人提示仍無法理解。提示卡最符合下列何者？",
+      "correct": "鷹架作用（Scaffolding），作用於最近發展區（ZPD）",
+      "distractors": [
+        "過度辯證效應，作用於過度困難區",
+        "順攝助長，作用於獨立學習區",
+        "象徵暴力，作用於感官登錄層"
+      ]
+    },
+    "v2": {
+      "stem": "教師示範解題步驟後，隨著學生熟練度提升，逐步撤除提示線索並交由學生獨立完成，此過程稱為何？",
+      "correct": "鷹架作用的逐步撤除（Fading）",
+      "distractors": [
+        "古典制約中的消弱歷程（Extinction）",
+        "操作制約中的連續漸近法（Shaping）",
+        "皮亞傑理論中的基模失衡（Disequilibrium）"
+      ]
+    },
+    "explanation": "ZPD 是有適當協助即可完成的黃金區帶，鷹架作用則是在關鍵時刻提供結構化支持並逐步撤除。",
+    "twinComparison": "ZPD 內有鷹架可達；超出上限則無效。",
+    "examTrap": "鷹架需隨能力提升逐步撤除。"
+  },
+  {
+    "id": "PSY-NEW-003",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會認知論",
+    "concept": "觀察學習動機階段",
+    "twinPair": "知道不等於做到（再生與動機分離）vs. 自我觀察→自訂標準→自我評價→自我強化",
+    "v1": {
+      "stem": "學生看完示範影片後能清楚說出實驗步驟（已保留），但因害怕被嘲笑而不願上台操作。依 Bandura 觀察學習歷程，卡關最主要落在哪一階段？",
+      "correct": "動機（Motivation）階段",
+      "distractors": [
+        "注意（Attention）階段",
+        "知覺登錄階段",
+        "後設認知監控階段"
+      ]
+    },
+    "v2": {
+      "stem": "學生雖然完全看懂也記得同學示範的實驗步驟，卻因認為自己做了也不會被稱讚而不願嘗試，這卡在 Bandura 觀察學習的哪一歷程？",
+      "correct": "動機階段（Motivation）",
+      "distractors": [
+        "注意階段（Attention）",
+        "保留階段（Retention）",
+        "再生階段（Reproduction）"
+      ]
+    },
+    "explanation": "觀察學習包含注意、保持、再生與動機四階段；具備表徵與能力後，仍需預期獎賞、認可或內在動機才會表現出來。",
+    "twinComparison": "保持／再生代表「會做」；動機代表「願意做」。",
+    "examTrap": "會說步驟不等於會表現行為。"
+  },
+  {
+    "id": "PSY-NEW-004",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "訊息處理與記憶",
+    "concept": "條件性知識與提取練習",
+    "twinPair": "程序性知識（怎麼做）vs. 條件性知識（何時用／為何不用）",
+    "v1": {
+      "stem": "學生不僅會算二元一次方程式，還能依題意判斷「這題適合用代數列式而非窮舉法」，並在考前用自問自答複習。這涵蓋了哪些學習機制？",
+      "correct": "條件性知識與提取練習（測驗效果）",
+      "distractors": [
+        "感官記憶與倒攝抑制",
+        "閃光燈效應與被動重讀",
+        "外在認知負荷與機械模仿"
+      ]
+    },
+    "v2": {
+      "stem": "學生知道「畫概念圖」的方法，也清楚自己在「背誦專有名詞」時不該死記而應改用精緻化提問，這種「知道何時及為何使用某策略」的能力稱為？",
+      "correct": "條件性知識（Conditional Knowledge）",
+      "distractors": [
+        "陳述性知識（Declarative Knowledge）",
+        "程序性知識（Procedural Knowledge）",
+        "感覺登錄知識（Sensory Knowledge）"
+      ]
+    },
+    "explanation": "條件性知識強調策略選擇的時機與限制（If-then）；主動提取練習比單純重讀更利於長期保留。",
+    "twinComparison": "程序性＝步驟；條件性＝時機與取捨。",
+    "examTrap": "自問自答屬主動提取練習。"
+  },
+  {
+    "id": "PSY-NEW-005",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Weiner 歸因與 Dweck 成長思維",
+    "twinPair": "自我效能（特定任務能否做到）vs. 自我概念（整體自我評價）",
+    "v1": {
+      "stem": "學生考差後若引導其歸因為「複習策略與投入時間不足」，而非「天生笨」，最符合 Weiner 與 Dweck 的哪一項核心主張？",
+      "correct": "不穩定且可控制，有助維持希望與成長思維",
+      "distractors": [
+        "穩定且不可控制，有助降低自我設限",
+        "外在且穩定，有助避免過度辯證效應",
+        "內在且不可控制，有助提升表現目標"
+      ]
+    },
+    "v2": {
+      "stem": "陳老師引導月考失利的學生將失敗歸因於「這次準備策略不當且複習時間不足」，此種歸因在 Weiner 三向度中屬於哪一組合？",
+      "correct": "內在、不穩定、可控制",
+      "distractors": [
+        "內在、穩定、不可控制",
+        "外在、不穩定、不可控制",
+        "外在、穩定、可控制"
+      ]
+    },
+    "explanation": "努力屬於內在、不穩定、可控制的歸因；失敗時導向可調整的策略與努力，能避免習得無助並支持成長思維。",
+    "twinComparison": "可控制歸因支撐成長思維；不可控制歸因易導向無助。",
+    "examTrap": "「不穩定＋可控制」是介入關鍵。"
+  },
+  {
+    "id": "PSY-19-V3",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "Kolb 體驗學習風格：發散者 vs. 收斂者",
+    "twinPair": "發散者（具體經驗×反思觀察） vs. 調適者（具體經驗×主動驗證）",
+    "v1": {
+      "stem": "社區走讀專題中，小柔擅長傾聽組員感受並發想多元腳本，較少急著動手做原型；依 Kolb 理論她最接近哪一型？",
+      "correct": "發散者（Diverger）",
+      "distractors": [
+        "收斂者（Converger）",
+        "同化者（Assimilator）",
+        "調適者（Accommodator）"
+      ]
+    },
+    "v2": {
+      "stem": "在專題分組中，擅長「抽象概念化＋主動驗證」、偏好將理論快速應用於解決單一正確答案技術問題的學習者，最接近 Kolb 的哪一類型？",
+      "correct": "收斂者（Converger）",
+      "distractors": [
+        "發散者（Diverger）",
+        "同化者（Assimilator）",
+        "調適者（Accommodator）"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）組員在田野訪談後能提出三種敘事角度，但需要他人協助拆解執行步驟，最適合指派哪一類任務？",
+      "correct": "發散者（Diverger）主導創意發想與故事構思",
+      "distractors": [
+        "調適者（Accommodator）只做文獻摘要",
+        "同化者（Assimilator）負責現場器材搬運",
+        "收斂者（Converger）負責情緒安撫"
+      ]
+    },
+    "explanation": "發散者＝具體經驗×反思觀察；調適者＝具體經驗×主動驗證。",
+    "twinComparison": "發散者重創意發想；調適者重實作試錯。",
+    "examTrap": "注意與基礎庫 `PSY-19` 並存時建議改為 `PSY-19-CTX` 避免同號覆蓋。"
+  },
+  {
+    "id": "PSY-40-V3",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "Kolb 體驗學習風格：同化者 vs. 調適者",
+    "twinPair": "同化者（抽象概念×反思觀察） vs. 調適者（具體經驗×主動驗證）",
+    "v1": {
+      "stem": "小宇喜歡直接扛器材實測、邊做邊改，不愛聽長篇理論；依 Kolb 分類他屬於？",
+      "correct": "調適者（Accommodator）",
+      "distractors": [
+        "同化者（Assimilator）",
+        "發散者（Diverger）",
+        "收斂者（Converger）"
+      ]
+    },
+    "v2": {
+      "stem": "偏好先建立嚴謹理論架構再做邏輯推演，較不急著實作驗證的學習者屬於？",
+      "correct": "同化者（Assimilator）",
+      "distractors": [
+        "調適者（Accommodator）",
+        "發散者（Diverger）",
+        "收斂者（Converger）"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）專題進入原型試作階段時，最能快速承擔「現場試錯與臨場調整」角色的是？",
+      "correct": "調適者（Accommodator）",
+      "distractors": [
+        "同化者（Assimilator）",
+        "發散者（Diverger）",
+        "慎思型（Reflective）"
+      ]
+    },
+    "explanation": "調適者重實作與彈性試錯；同化者重抽象模型與系統化推理。",
+    "twinComparison": "同化者重理論模型；調適者重做中學。",
+    "examTrap": "注意與基礎庫 `PSY-40` 並存時建議改為 `PSY-40-CTX` 避免同號覆蓋。"
+  },
+  {
+    "id": "PSY-08-V3",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "思維與問題索解",
+    "concept": "歸納推理與或然性 vs. 演繹推理必然性",
+    "twinPair": "歸納推理（特殊→普遍，或然性） vs. 演繹推理（普遍→特殊，必然性）",
+    "v1": {
+      "stem": "教務處統計近十年段考發現，考前做提取練習的班級多數分數較高，遂推論新班級也可能受惠。此推論屬於？",
+      "correct": "歸納推理（結論具或然性）",
+      "distractors": [
+        "三段論演繹（結論具必然性）",
+        "概念階層分類",
+        "操作制約泛化"
+      ]
+    },
+    "v2": {
+      "stem": "依據多位學生的錯題紀錄歸納出常見迷思，並預測下一屆可能出現相同錯誤，屬於何種推理？",
+      "correct": "歸納推理（Inductive Reasoning）",
+      "distractors": [
+        "假設演繹必然推論",
+        "定程法檢核",
+        "自然恢復歷程"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）研究者在未做隨機分派前，僅以歷年觀察推論「新班必高分」，最容易忽略哪項方法論限制？",
+      "correct": "歸納結論僅具或然性，反例或干擾變項可能推翻預期",
+      "distractors": [
+        "演繹前提只要為真就一定有反例",
+        "樣本數愈大或然性愈低",
+        "概念階層無法承載觀察資料"
+      ]
+    },
+    "explanation": "歸納推理從特殊實例推導一般預期，屬或然推論，不等同於邏輯必然。",
+    "twinComparison": "歸納需防干擾變項與反例；演繹重前提有效。",
+    "examTrap": "注意與基礎庫 `PSY-08` 並存時建議改為 `PSY-08-CTX` 避免同號覆蓋。"
+  },
+  {
+    "id": "PSY-17-V3",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "離差智商常態分布 vs. 比率智商限制",
+    "twinPair": "離差智商（同齡常態分布、SD 15） vs. 比率智商（MA/CA×100）",
+    "v1": {
+      "stem": "魏氏智力量表說明「85 到 115 約涵蓋同齡 68% 人口」，其計分依據為？",
+      "correct": "以同齡常態分布為基準，依標準差距離換算離差智商",
+      "distractors": [
+        "以 MA/CA×100 計算全齡比率智商",
+        "以反應時間直接線性換算",
+        "假設成人 MA 隨年齡等幅上升"
+      ]
+    },
+    "v2": {
+      "stem": "比率智商在成人階段出現「隨年齡下降」失真的主因為何？",
+      "correct": "CA 持續增加而 MA 趨緩",
+      "distractors": [
+        "SD 改為 10",
+        "常態分布偏態反轉",
+        "晶體智力完全歸零"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）家長誤把 115 當成「比同齡多 15% 知識量」，心理師應如何正確轉譯？",
+      "correct": "說明其位於同齡常態分布正一標準差位置，代表相對排序而非絕對百分比",
+      "distractors": [
+        "改用比率智商重新乘以 100",
+        "直接換算為學科段考百分等級 99",
+        "視為終身不變的固定上限"
+      ]
+    },
+    "explanation": "離差智商採同齡標準差定位（平均 100、SD 15），避免比率智商在成人的年齡失真。",
+    "twinComparison": "離差智商看相對位置；比率智商易受成人年齡失真影響。",
+    "examTrap": "注意與基礎庫 `PSY-17` 並存時建議改為 `PSY-17-CTX` 避免同號覆蓋。"
+  },
+  {
+    "id": "PSY-CTX-01",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "跨題組診斷：Kolb 分工 × 認知負荷調控",
+    "twinPair": "角色適配（發散／調適分工） vs. 錯誤指派（外在負荷飆升）",
+    "v1": {
+      "stem": "專題組裡把「發散者」硬塞進繁瑣表格校對，把「調適者」關在純文字文獻室，最可能同時引發？",
+      "correct": "外在認知負荷上升與任務投入低落",
+      "distractors": [
+        "自然恢復與消弱",
+        "比率智商上升",
+        "性別恆定提前"
+      ]
+    },
+    "v2": {
+      "stem": "若要降低跨組協作的內在與外在負荷，教師最適合先做哪一項調整？",
+      "correct": "依學習風格拆分里程碑，並提供清楚的檢核表與範例",
+      "distractors": [
+        "取消所有分工改採盲抽",
+        "提高背景音效與時間壓力",
+        "只用單一筆試分數排名"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）期末發表前兩天組員互推責任，最適合以哪種介入恢復推進？",
+      "correct": "將大目標拆成短週期子任務（手段－目的分析）並重配強項",
+      "distractors": [
+        "改用測謊量表篩除組員",
+        "啟動倒攝抑制清除草稿",
+        "強制改採固定時距評量"
+      ]
+    },
+    "explanation": "將個別差異（Kolb）與認知負荷／解題策略結合，才能兼顧效率與參與。",
+    "twinComparison": "適配分工降負荷；錯配任務增阻力。",
+    "examTrap": "跨領域情境題常考風格與負荷的連動。"
+  },
+  {
+    "id": "PSY-CTX-02",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "思維與問題索解",
+    "concept": "推理謬誤辨識：歸納誤判為演繹定律",
+    "twinPair": "或然性警覺（保留反例空間） vs. 過度概括（把相關當必然）",
+    "v1": {
+      "stem": "教師看到某班導入翻轉教室後段考進步，便宣告「所有班級只要翻轉就必然滿分」。此錯誤最接近？",
+      "correct": "將歸納或然結論誤當成必然法則，且忽略干擾變項",
+      "distractors": [
+        "正確使用假設演繹驗證",
+        "符合雙碼理論最佳實踐",
+        "屬於正強化消弱"
+      ]
+    },
+    "v2": {
+      "stem": "在教學研究中，要降低「第 26 題型」歸納誤判，最關鍵的檢核問題是？",
+      "correct": "樣本是否具代表性，以及是否存在尚未控制的替代解釋",
+      "distractors": [
+        "字數是否超過 600 字",
+        "是否使用 SDR 效度量尺",
+        "是否採用固定比率強化"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）備課社群討論時，哪句話最能避免歸納偏誤？",
+      "correct": "「這批資料支持此趨勢，但換到不同先備班級仍需先做小規模驗證」",
+      "distractors": [
+        "「既然有兩個例子成功，就不用再看其他數據」",
+        "「只要有標準差就等於因果證明」",
+        "「演繹推理不需要任何前提」"
+      ]
+    },
+    "explanation": "歸納推理需搭配反例檢核與脈絡條件，不可直接等同於必然結論。",
+    "twinComparison": "保留條件與反例；避免單一案例升格為通則。",
+    "examTrap": "觀察到趨勢不等於確立因果。"
+  },
+  {
+    "id": "PSY-CTX-03",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "測驗詮釋陷阱：常模參照 vs. 能力定論",
+    "twinPair": "相對位置（離差智商／PR） vs. 固定標籤（宿命論）",
+    "v1": {
+      "stem": "導師看到學生離差智商為 112 便認定「他不用複習也能考好」，這違反了哪兩項核心原則？",
+      "correct": "常模參照不等於學科精熟，且忽略努力與策略的建構作用",
+      "distractors": [
+        "比率智商 MA/CA 計算錯誤",
+        "外在認知負荷過低",
+        "價值澄清法三階段倒置"
+      ]
+    },
+    "v2": {
+      "stem": "當測驗分數與實際課堂表現出現落差時，較穩健的做法是？",
+      "correct": "結合形成性評量、作答歷程與語文／情境干擾排查",
+      "distractors": [
+        "直接覆寫為較高智商",
+        "刪除低分學生紀錄",
+        "改用單一選擇題重測"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）親師座談中，最能避免標籤化效應的說法是？",
+      "correct": "「這份量表反映目前特定任務的相對表現，我們會搭配日常觀察調整鷹架」",
+      "distractors": [
+        "「分數已經證明他上限就在這裡」",
+        "「不需要再做任何差異化」",
+        "「只要改用外部獎勵就能解決」"
+      ]
+    },
+    "explanation": "離差智商是相對位置指標，教學決策仍需依賴多元證據與可控策略。",
+    "twinComparison": "常模位置≠學科精熟；需結合形成性證據。",
+    "examTrap": "避免把智商分數當成固定終身標籤。"
+  },
+  {
+    "id": "PSY-CTX-04",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "學習動機理論",
+    "concept": "弱點加權複習 × 自我效能與歸因重塑",
+    "twinPair": "精熟小步（可控歸因） vs. 盲目刷題（習得無助）",
+    "v1": {
+      "stem": "學生連錯同類題後改採「先拆雙胞胎差異、再做變體重練」，最能同步強化哪兩者？",
+      "correct": "條件性知識辨析與可控努力歸因（自我效能）",
+      "distractors": [
+        "倒攝抑制與 SDR",
+        "早閉型承諾與消弱",
+        "外在負荷與定程法"
+      ]
+    },
+    "v2": {
+      "stem": "在弱點加權模擬中，針對答對但「靠猜測」的題目，最適合的處理是？",
+      "correct": "提高其下一輪變體權重，要求說出排除干擾項的理由",
+      "distractors": [
+        "直接移出弱點庫",
+        "視為精熟不再複習",
+        "改列為申論題扣分"
+      ]
+    },
+    "v3": {
+      "stem": "（情境變體）考前 48 小時若時間有限，弱點加權排程應優先安排？",
+      "correct": "高權重雙胞胎易混題（v2/v3 變體）與對應 1 頁對照表",
+      "distractors": [
+        "全卷從第 1 題重抄到最後一題",
+        "重新背誦所有歷史年表",
+        "只看未錯的基礎題"
+      ]
+    },
+    "explanation": "以測代讀的關鍵在於把「猜對／錯題」轉化為變體重測與歸因調整。",
+    "twinComparison": "拆差異＋變體重練＝建構條件性知識與效能；盲目刷題＝放大無助。",
+    "examTrap": "「猜對」題目仍應留在弱點追蹤清單。"
+  },
+  {
+    "id": "PSY-57",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "結構主義（Wundt）與實驗心理學誕生",
+    "twinPair": "結構主義（內省法分析意識元素） vs. 功能主義（意識適應環境的功能）",
+    "v1": {
+      "stem": "1879 年於德國萊比錫大學設立世界第一座心理學實驗室，主張以內省法分解意識結構的學者為何？",
+      "correct": "馮特（Wilhelm Wundt）",
+      "distractors": [
+        "詹姆斯（William James）",
+        "艾賓浩斯（Hermann Ebbinghaus）",
+        "惠特海默（Max Wertheimer）"
+      ]
+    },
+    "v2": {
+      "stem": "某學派強調心理學不應只拆分意識元素，而應研究心智如何協助人類適應環境變化，此觀點最符合下列何者？",
+      "correct": "功能主義（Functionalism）",
+      "distractors": [
+        "結構主義（Structuralism）",
+        "行為主義（Behaviorism）",
+        "精神分析（Psychoanalysis）"
+      ]
+    },
+    "explanation": "Wundt（1879）在萊比錫創立實驗室，開啟科學心理學與結構主義（內省法分析感覺、意象等元素）；William James 則倡導功能主義，重視意識的適應功能。",
+    "twinComparison": "結構主義問「意識由什麼組成？」；功能主義問「意識有什麼用途與適應價值？」。",
+    "examTrap": "看到「1879 萊比錫／實驗心理學之父／內省法」秒選馮特與結構主義。"
+  },
+  {
+    "id": "PSY-58",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "艾賓浩斯遺忘曲線",
+    "twinPair": "遺忘曲線（先快後慢） vs. 練習曲線（隨次數提升表現）",
+    "v1": {
+      "stem": "艾賓浩斯（Ebbinghaus）以無意義音節研究記憶後，發現人類遺忘速度呈現何種規律？",
+      "correct": "學習後初期遺忘最快，隨時間推移趨於平緩",
+      "distractors": [
+        "學習後初期遺忘最慢，一週後才急速下滑",
+        "隨時間呈完全固定的等速直線下降",
+        "只在睡眠階段發生，清醒期間不會遺忘"
+      ]
+    },
+    "v2": {
+      "stem": "根據遺忘曲線的實證發現，教師若想協助學生大幅減緩剛學完新單元的遺忘，最有效的安排為何？",
+      "correct": "課後儘速進行第一次短暫複習，並拉開間隔重複",
+      "distractors": [
+        "完全等到段考前一晚再集中長時間背誦",
+        "只在學期初一次講完所有細節不再提起",
+        "避免進行任何測驗提取以免增加疲勞"
+      ]
+    },
+    "explanation": "Ebbinghaus 發現遺忘速率是「先快後慢」的曲線；因此在記憶流失最劇烈的課後初期即時複習，配合分散間隔練習，能最有效鞏固記憶。",
+    "twinComparison": "課後即時複習＝攔截最陡峭的遺忘坡度；考前臨時抱佛腳＝忽略間隔強化效果。",
+    "examTrap": "誤以為遺忘是等速下降或要等到考前才會大量遺忘。"
+  },
+  {
+    "id": "PSY-59",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "完形心理學（Gestalt Psychology）",
+    "twinPair": "完形心理學（整體大於部分之和） vs. 結構主義（拆解意識元素）",
+    "v1": {
+      "stem": "惠特海默（Wertheimer）於 1912 年提出的完形心理學，最核心的知覺主張為何？",
+      "correct": "整體大於部分之和，知覺傾向主動組織成有意義的型態",
+      "distractors": [
+        "人類心智可透過條件反射完整還原為刺激與反應",
+        "意識必須分解至最小感覺元素才能被客觀測量",
+        "潛意識衝突是決定所有視覺錯覺的唯一來源"
+      ]
+    },
+    "v2": {
+      "stem": "看電影時一連串靜止影格快速切換，人腦卻知覺到流暢的連續動作（似動現象），這最能支持下列哪一學派的觀點？",
+      "correct": "完形心理學（Gestalt Psychology）",
+      "distractors": [
+        "操作制約理論（Operant Conditioning）",
+        "結構主義（Structuralism）",
+        "社會學習論（Social Learning Theory）"
+      ]
+    },
+    "explanation": "Wertheimer 透過似動現象創立完形心理學，主張心理現象不能機械拆分，學習與知覺仰賴整體組織與結構關係。",
+    "twinComparison": "完形重整體組織與頓悟；結構重元素拆解；行為重外顯 S-R 聯結。",
+    "examTrap": "看到「整體大於部分之和／似動現象／頓悟」即聯想到完形學派。"
+  },
+  {
+    "id": "PSY-60",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "心理學三大勢力",
+    "twinPair": "心理學三大勢力（精神分析／行為／人本） vs. 認知革命（訊息處理）",
+    "v1": {
+      "stem": "在現代心理學發展史中，被稱為「第三勢力」（Third Force），反對將人簡化為本能衝動或刺激反應機器的學派為何？",
+      "correct": "人本主義心理學（Humanistic Psychology）",
+      "distractors": [
+        "行為主義心理學（Behaviorism）",
+        "精神分析心理學（Psychoanalysis）",
+        "神經科學學派（Neuroscience）"
+      ]
+    },
+    "v2": {
+      "stem": "下列哪一選項正確對應心理學傳統「三大勢力」的順序？",
+      "correct": "第一勢力精神分析、第二勢力行為主義、第三勢力人本主義",
+      "distractors": [
+        "第一勢力行為主義、第二勢力認知心理、第三勢力社會文化",
+        "第一勢力結構主義、第二勢力完形心理、第三勢力精神分析",
+        "第一勢力人本主義、第二勢力功能主義、第三勢力認知心理"
+      ]
+    },
+    "explanation": "傳統三大勢力依序為精神分析（強調潛意識）、行為主義（強調外顯行為與環境制約）、人本主義（強調自由意志與自我實現）。",
+    "twinComparison": "精神分析看潛意識防衛；行為看外顯環境刺激；人本看內在潛能與價值。",
+    "examTrap": "常考將「認知心理學」誤填為第三勢力（正確為人本主義）。"
+  },
+  {
+    "id": "PSY-61",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "神經可塑性、髓鞘化與突觸修剪",
+    "twinPair": "突觸修剪（汰弱留強提升效率） vs. 髓鞘化（包覆軸突加速傳導）",
+    "v1": {
+      "stem": "兒童與青少年大腦中，神經膠細胞在軸突外層形成絕緣層以大幅提升神經訊號傳導速度的過程，稱為何？",
+      "correct": "髓鞘化（Myelination）",
+      "distractors": [
+        "突觸修剪（Synaptic Pruning）",
+        "神經細胞凋亡（Apoptosis）",
+        "大腦側化（Lateralization）"
+      ]
+    },
+    "v2": {
+      "stem": "成長過程中，大腦將長期未使用的神經連結逐步移除，保留並強化常使用的迴路，使資訊處理更有效率，此歷程稱為？",
+      "correct": "突觸修剪（Synaptic Pruning）",
+      "distractors": [
+        "突觸發生（Synaptogenesis）",
+        "髓鞘化（Myelination）",
+        "腦室擴張（Ventricular Expansion）"
+      ]
+    },
+    "explanation": "髓鞘化提升訊息傳導速度；突觸發生是早期大量建立連結；突觸修剪則是依經驗「用進廢退」，保留高頻使用迴路。",
+    "twinComparison": "髓鞘化＝給電線包絕緣皮（加速）；突觸修剪＝修剪多餘枝葉（精簡高效）。",
+    "examTrap": "別把「修剪」誤認為發展退化，反而是神經系統邁向精緻與專業化的表徵。"
+  },
+  {
+    "id": "PSY-62",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "大腦語言區（Broca vs. Wernicke）與側化",
+    "twinPair": "布洛卡區（語言表達產出） vs. 威尼克區（語言理解）",
+    "v1": {
+      "stem": "某患者在腦傷後仍能清楚聽懂他人問話並理解文意，但開口說話時語句斷斷續續、極度費力。最可能受損的是大腦左半球的哪一區域？",
+      "correct": "布洛卡區（Broca's area）",
+      "distractors": [
+        "威尼克區（Wernicke's area）",
+        "小腦（Cerebellum）",
+        "海馬迴（Hippocampus）"
+      ]
+    },
+    "v2": {
+      "stem": "連結左右大腦半球、負責雙側訊息快速交換與協同運作的主要神經纖維束為何？",
+      "correct": "胼胝體（Corpus Callosum）",
+      "distractors": [
+        "腦幹（Brainstem）",
+        "視丘（Thalamus）",
+        "杏仁核（Amygdala）"
+      ]
+    },
+    "explanation": "左半球布洛卡區負責語言產出（表達），威尼克區負責語言理解；左右半球則透過胼胝體溝通整合。",
+    "twinComparison": "布洛卡＝說不出來（表達性失語）；威尼克＝聽不懂意思（接收性失語）。",
+    "examTrap": "考題常將「語言表達」與「語言理解」對調混淆。"
+  },
+  {
+    "id": "PSY-63",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "緒論與融合教育",
+    "concept": "融合教育法規基礎（特殊教育法與 CRPD）",
+    "twinPair": "融合教育（CRPD 第 24 條／最少限制環境） vs. 隔離教育（分離式特教班為主）",
+    "v1": {
+      "stem": "臺灣推動身心障礙學生在普通教育環境中與同儕共同學習、獲致合理調整，在國際人權公約上主要依據何者？",
+      "correct": "《身心障礙者權利公約》（CRPD）第 24 條教育權",
+      "distractors": [
+        "《世界智慧財產權公約》第 9 條",
+        "《巴黎氣候協定》第 12 條",
+        "《日內瓦戰俘公約》第 4 條"
+      ]
+    },
+    "v2": {
+      "stem": "依我國《特殊教育法》精神，規劃特殊教育學生安置與支持服務時，應優先遵循下列哪一項原則？",
+      "correct": "在最少限制環境中接受適切教育並落實個別化支持",
+      "distractors": [
+        "一律將特教學生集中至遠離社區的專責學校",
+        "要求所有特教學生達成與普通生完全相同的紙筆測驗",
+        "免除普通班教師參與個別化教育計畫（IEP）的義務"
+      ]
+    },
+    "explanation": "我國《特殊教育法》與聯合國《CRPD》第 24 條均強調融合教育、最少限制環境（LRE）及合理調整，保障特教學生平等受教權。",
+    "twinComparison": "融合教育＝調整環境與教學支持以接納每位學生；隔離教育＝依障別分離安置。",
+    "examTrap": "融合教育並非「把孩子放進普通班不管」，而是強調課程、環境與協同支持。"
+  },
+  {
+    "id": "PSY-64",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "緒論與融合教育",
+    "concept": "個別化教育計畫（IEP）跨專業合作與策略",
+    "twinPair": "合理調整（消除學習障礙提供同等機會） vs. 降低目標期待（忽略學生潛能）",
+    "v1": {
+      "stem": "普通班與資源班教師共同執行某聽覺障礙學生的 IEP，下列何種作法最符合融合教育與跨專業合作精神？",
+      "correct": "座位靠前搭配視覺圖卡、教師配戴 FM 系統並定期與家長評估調整",
+      "distractors": [
+        "因擔心跟不上進度，直接請學生於國語課時離班自習",
+        "僅由資源班教師單獨撰寫 IEP，普通班導師不需知情",
+        "為維持公平性，禁止學生於課堂及評量中使用助聽輔具"
+      ]
+    },
+    "v2": {
+      "stem": "在融合教育班級推動通用設計學習（UDL）時，教師最應重視下列何項原則？",
+      "correct": "提供多元表徵、多元表達與多元參與途徑以減少學習障礙",
+      "distractors": [
+        "統一使用單一講義與單一紙筆測驗確保標準一致",
+        "只在學生不及格後才臨時設計補救教材",
+        "讓高成就學生全權代做特教學生的實作任務"
+      ]
+    },
+    "explanation": "有效融合教育仰賴 IEP 團隊（普教、特教、行政、家長、相關專業人員）協作，搭配合理調整與 UDL 多元呈現/表達管道。",
+    "twinComparison": "合理調整是提供公平參與的鷹架（如輔具、延長時間）；並非降低對學生核心潛能的尊重。",
+    "examTrap": "以為「禁用輔具／統一考卷」才算公平，實則忽略差異化的實質公平。"
+  },
+  {
+    "id": "PSY-65",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "發展心理學核心爭論：連續性 vs. 不連續性",
+    "twinPair": "連續性發展（量的漸進累積） vs. 不連續性發展（質的階段躍遷）",
+    "v1": {
+      "stem": "皮亞傑的認知發展階段論主張兒童跨階段後思維結構會產生根本轉變，這最符合發展心理學中的哪一觀點？",
+      "correct": "不連續性（質的階段躍遷）",
+      "distractors": [
+        "純粹連續性（量的平滑累加）",
+        "純粹環境決定論（完全無內在結構）",
+        "隨機波動論（無可預測方向）"
+      ]
+    },
+    "v2": {
+      "stem": "訊息處理論學者認為，兒童與成人的差異主要在於記憶容量與策略使用熟練度隨年齡逐步增加，此立場偏向何種發展觀？",
+      "correct": "連續性（量的漸進變化）",
+      "distractors": [
+        "不連續性（質的階段斷裂）",
+        "關鍵期不可逆論",
+        "遺傳宿命論"
+      ]
+    },
+    "explanation": "階段論（如 Piaget、Erikson）偏向不連續的「質變」；行為主義與訊息處理論較偏向連續的「量變」。",
+    "twinComparison": "連續性＝坡道緩步上升（量增）；不連續性＝階梯一階一階跳升（質變）。",
+    "examTrap": "注意不要將「連續／不連續」與「遺傳／環境」兩對爭論軸線混淆。"
+  },
+  {
+    "id": "PSY-66",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "皮亞傑「三山實驗」與自我中心",
+    "twinPair": "前運思期自我中心（無法轉換視角） vs. 具體運思期去集中化（多維思考）",
+    "v1": {
+      "stem": "皮亞傑以「三山實驗」（Three-Mountain Task）發現，前運思期幼兒會選取自己眼中所見的畫面作為對面玩偶的視角，此現象稱為？",
+      "correct": "自我中心主義（Egocentrism）",
+      "distractors": [
+        "物體恆存性（Object Permanence）",
+        "可逆性（Reversibility）",
+        "自我設限（Self-handicapping）"
+      ]
+    },
+    "v2": {
+      "stem": "一位四歲幼兒在電話那頭不斷點頭說「我要這個！」，以為對方看得到自己手上的玩具。這種現象反映哪一認知限制？",
+      "correct": "認知視角上的自我中心，尚未理解他人所見與自己不同",
+      "distractors": [
+        "道德上的極端自私與拒絕分享",
+        "無法辨識物體顏色與形狀",
+        "已進入形式運思期的抽象假設推理"
+      ]
+    },
+    "explanation": "皮亞傑的自我中心並非人格「自私」，而是前運思期兒童在空間與觀點取替上，暫時難以從他人角度思考。",
+    "twinComparison": "皮亞傑認知自我中心＝不知道別人看到的不同；道德自私＝只顧自己利益不顧他人。",
+    "examTrap": "題目若誘答「幼兒非常自私、不顧他人感受」，應選「觀點取替的認知限制」。"
+  },
+  {
+    "id": "PSY-67",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "形式運思期：假設演繹推理（鐘擺實驗）",
+    "twinPair": "假設演繹推理（控制變因系統測試） vs. 嘗試錯誤法（缺乏系統規劃）",
+    "v1": {
+      "stem": "在皮亞傑「鐘擺實驗」中，能事先提出繩長、重量等假設，並每次只改變一個變因進行系統檢驗的學生，最可能處於哪一發展階段？",
+      "correct": "形式運思期（Formal Operational Stage）",
+      "distractors": [
+        "感覺動作期（Sensorimotor Stage）",
+        "前運思期（Preoperational Stage）",
+        "具體運思期（Concrete Operational Stage）"
+      ]
+    },
+    "v2": {
+      "stem": "教師要培養國中生的假設演繹推理能力，在自然實驗課中最合適的引導方式為何？",
+      "correct": "引導學生自行列出可能變因、控制其他條件並逐一驗證預測",
+      "distractors": [
+        "直接公布標準答案並請學生背誦實驗表格",
+        "讓學生同時隨意改變所有變因觀察結果",
+        "完全禁止學生提出錯誤假設以免挫折"
+      ]
+    },
+    "explanation": "假設演繹推理是形式運思期的核心指標，學習者能從抽象命題出發，控制變因並系統檢驗可能結果。",
+    "twinComparison": "具體運思期仰賴眼見實物試誤；形式運思期能先在腦中設計假設與控制變因實驗。",
+    "examTrap": "看到「控制變因／提出假設系統檢驗／鐘擺實驗」即選形式運思期。"
+  },
+  {
+    "id": "PSY-68",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "認知發展理論",
+    "concept": "形式運思期：命題推理與組合推理",
+    "twinPair": "命題推理（評估邏輯形式真偽） vs. 具體經驗判斷（依事實直覺判定）",
+    "v1": {
+      "stem": "面對「如果所有的蘋果都是藍色，且我手中有一顆蘋果，那麼它是藍色的」這句敘述，形式運思期學生能接受其邏輯有效，展現何種能力？",
+      "correct": "命題推理（Propositional Reasoning）",
+      "distractors": [
+        "單向守恆（Conservation）",
+        "類別包含（Class Inclusion）",
+        "物體恆存（Object Permanence）"
+      ]
+    },
+    "v2": {
+      "stem": "在分析兩項條件 A 與 B 時，學生能系統性窮舉「A且B、A且非B、非A且B、非A且非B」等所有可能組合，這屬於皮亞傑所稱的？",
+      "correct": "組合推理（Combinatorial Reasoning）",
+      "distractors": [
+        "序列排列（Seriation）",
+        "心理表象（Mental Imagery）",
+        "直覺思維（Intuitive Thought）"
+      ]
+    },
+    "explanation": "形式運思包含三大高層推理：假設演繹推理、命題推理（不受現實內容限制評估邏輯關係）及組合推理（窮舉所有條件組合）。",
+    "twinComparison": "命題推理重「若P則Q」形式邏輯；組合推理重「系統窮舉不遺漏」的可能性空間。",
+    "examTrap": "具體運思期學生常因「蘋果本來就不是藍色的」而拒絕該邏輯推論。"
+  },
+  {
+    "id": "PSY-69",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "認知發展理論",
+    "concept": "新皮亞傑主義批判與後形式思維",
+    "twinPair": "後形式／辯證思維（容忍矛盾與脈絡彈性） vs. 形式運思（單一絕對邏輯解答）",
+    "v1": {
+      "stem": "當代發展心理學對皮亞傑理論的主要修正與批判，下列何者最為適切？",
+      "correct": "皮亞傑低估了幼兒的早期能力，卻高估了所有青少年達成形式運思的普遍性",
+      "distractors": [
+        "皮亞傑完全忽略了生物成熟因素在認知發展中的角色",
+        "研究顯示嬰兒出生即具備完整的假設演繹推理能力",
+        "成人完全不會出現超越純邏輯演繹的彈性思考方式"
+      ]
+    },
+    "v2": {
+      "stem": "大學生面對社會議題時，能理解不同立場皆有合理依據，並在矛盾資訊中整合脈絡做出權衡判斷，這種思維稱為何？",
+      "correct": "後形式思維／辯證思維（Postformal / Dialectical Thought）",
+      "distractors": [
+        "直覺思考（Intuitive Thought）",
+        "前運思集中化（Centration）",
+        "感覺動作循環反應（Circular Reaction）"
+      ]
+    },
+    "explanation": "後續研究指出皮亞傑低估了幼兒在簡化任務下的能力，且多數成人僅在熟悉領域使用形式運思；後形式思維更強調現實脈絡與矛盾整合。",
+    "twinComparison": "低估幼兒（如物體恆存與觀點取替出現更早）；高估青少年（未必人人皆達純形式運思）。",
+    "examTrap": "考題常把「低估幼兒、高估青少年」寫反。"
+  },
+  {
+    "id": "PSY-70",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "維高斯基私語 vs. 皮亞傑自我中心語言",
+    "twinPair": "維高斯基私語（自我引導思考並內化） vs. 皮亞傑自我中心語言（不成熟將消失）",
+    "v1": {
+      "stem": "國小低年級學生解數學應用題時常邊唸邊寫：「先算蘋果有幾個，再扣掉吃掉的……」維高斯基對此現象的看法為何？",
+      "correct": "屬於私語（Private Speech），有助於自我調節與引導問題解決",
+      "distractors": [
+        "反映語言發展遲緩，教師應立即要求學生閉嘴",
+        "屬於無溝通功能的自我中心表現，應儘快根除",
+        "代表學生已完全喪失內在語言能力"
+      ]
+    },
+    "v2": {
+      "stem": "隨著年齡增長，兒童出聲的私語（Private Speech）在維高斯基看來最終會轉變為何者？",
+      "correct": "內化為無聲的內在語言（Inner Speech），成為高層思考工具",
+      "distractors": [
+        "完全消失，對成人思考不再有任何貢獻",
+        "退化為單純模仿成人的外顯回音",
+        "取代視覺記憶成為唯一的記憶編碼"
+      ]
+    },
+    "explanation": "皮亞傑視兒童自言自語為認知不成熟的副產品；維高斯基則認為私語是外在對話轉化為內在思考的重要橋樑，任務越難出現越頻繁。",
+    "twinComparison": "皮亞傑＝自我中心語言（不成熟、會消退）；維高斯基＝私語（自我調節、內化為思考）。",
+    "examTrap": "看到「難度越高自言自語越多／幫助專注調節」必選維高斯基私語觀點。"
+  },
+  {
+    "id": "PSY-71",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知發展理論",
+    "concept": "動態評量（Dynamic Assessment）與 MKO",
+    "twinPair": "動態評量（測驗—介入—再測，評估潛能） vs. 靜態評量（單次標準化測驗現況）",
+    "v1": {
+      "stem": "根據維高斯基的最近發展區（ZPD）概念，教師在評量中提供適度提示並觀察學生能學會多少新內容，此方式稱為？",
+      "correct": "動態評量（Dynamic Assessment）",
+      "distractors": [
+        "常模參照靜態測驗（Static Norm-referenced Testing）",
+        "高風險總結性評量（Summative Assessment）",
+        "生理計量測驗（Psychophysical Testing）"
+      ]
+    },
+    "v2": {
+      "stem": "在維高斯基社會文化理論中，能在 ZPD 內提供示範與提示協助學習者提升能力的教師、家長或能力較佳同儕，統稱為何？",
+      "correct": "較具知識的他人（More Knowledgeable Other, MKO）",
+      "distractors": [
+        "制約刺激提供者（Conditioned Stimulus Agent）",
+        "被動增強物（Passive Reinforcer）",
+        "自我實現者（Self-Actualizer）"
+      ]
+    },
+    "explanation": "動態評量關注「學生在支持下能學到哪裡」（ZPD），而非僅看孤立作答的現有分數；MKO 可以是師長，也可以是同儕或數位工具。",
+    "twinComparison": "靜態評量看「現在會什麼」；動態評量看「給提示後能進步多少」。",
+    "examTrap": "誤以為 MKO 只能是年齡較大的教師，其實能力較佳的同儕亦可擔任。"
+  },
+  {
+    "id": "PSY-72",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "Ainsworth 依附類型比例與行為特徵",
+    "twinPair": "安全型（約 65%，探索且可安撫） vs. 抗拒型（約 10%，焦慮黏人又排斥安撫）",
+    "v1": {
+      "stem": "依據 Ainsworth「陌生情境實驗」的研究分布，嬰兒中占比最高與最低的依附類型分別為何？",
+      "correct": "安全型（約 65%）最高；紊亂型（約 5%）最低",
+      "distractors": [
+        "逃避型（約 60%）最高；安全型（約 10%）最低",
+        "抗拒型（約 50%）最高；逃避型（約 10%）最低",
+        "四種依附類型在自然族群中各占 25%"
+      ]
+    },
+    "v2": {
+      "stem": "在陌生情境中，當照顧者離開時嬰兒表現強烈不安，但照顧者回來後嬰兒一邊要求抱抱、一邊又生氣推開難以安撫，這屬於哪一依附類型？",
+      "correct": "焦慮／抗拒型（Resistant / Ambivalent Attachment）",
+      "distractors": [
+        "安全型（Secure Attachment）",
+        "逃避型（Avoidant Attachment）",
+        "獨立成熟型（Autonomous Attachment）"
+      ]
+    },
+    "explanation": "Ainsworth 研究顯示比例約為：安全型 65%、逃避型 20%、抗拒（矛盾）型 10%、紊亂型 5%。",
+    "twinComparison": "逃避型＝對分離重聚冷漠不尋求安撫；抗拒型＝黏著焦慮但重聚時又矛盾排斥。",
+    "examTrap": "別把「回來後又抱又推」誤判為逃避型，應是抗拒（矛盾）型。"
+  },
+  {
+    "id": "PSY-73",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "心智理論（Theory of Mind）與錯誤信念作業",
+    "twinPair": "錯誤信念理解（約 4 歲成熟，能推知他人想法不同） vs. 自我中心（誤認他人所知同己）",
+    "v1": {
+      "stem": "在經典「錯誤信念作業」（如巧克力被移位實驗）中，多數兒童大約在幾歲開始能正確預測「離開房間的人會去舊位置找巧克力」？",
+      "correct": "約 4 歲左右",
+      "distractors": [
+        "約 1 歲左右",
+        "約 8 歲左右",
+        "約 12 歲左右"
+      ]
+    },
+    "v2": {
+      "stem": "三歲幼兒在錯誤信念任務中回答「他會去新櫃子找巧克力，因為巧克力現在在那裡」，這反映其尚缺乏哪一項社會認知能力？",
+      "correct": "心智理論（Theory of Mind），未能區分他人信念與客觀現實",
+      "distractors": [
+        "基本色彩與形狀辨識能力",
+        "長期情節記憶儲存能力",
+        "物體恆存性（Object Permanence）"
+      ]
+    },
+    "explanation": "心智理論指理解他人擁有不同於自己的信念、欲望與意圖；經典錯誤信念任務與策略性抑制遊戲（如壞猴子作業）通常在 4 歲左右出現突破。",
+    "twinComparison": "3 歲＝易受自身已知現實干擾；4 歲以上＝能暫停己見，推估他人的錯誤信念。",
+    "examTrap": "不要誤選物體恆存（約 1 歲前後發展完成）或要到小學中高年級才發展。"
+  },
+  {
+    "id": "PSY-74",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "社會發展與依附",
+    "concept": "Selman 角色取替五階段（0–4）",
+    "twinPair": "階段 2 自我反省（知道他人能推測自己想法） vs. 階段 3 相互角色取替（第三者旁觀視角）",
+    "v1": {
+      "stem": "一位 11 歲學生在處理朋友吵架時，能跳脫雙方當事人立場，像「公平的旁觀第三者」同時評估彼此的互動與感受。依 Selman 理論，這處於哪一階段？",
+      "correct": "階段 3：相互角色取替（約 10–12 歲）",
+      "distractors": [
+        "階段 0：自我中心無分化視角（約 3–6 歲）",
+        "階段 1：主觀資訊視角（約 6–8 歲）",
+        "階段 4：社會系統視角（約 12 歲以上）"
+      ]
+    },
+    "v2": {
+      "stem": "Selman 角色取替發展中，「兒童明白別人可能擁有不同資訊，但尚未能反過來站在別人的角度檢視自己的想法」，這是哪一階段？",
+      "correct": "階段 1：主觀／社會資訊角色取替（約 6–8 歲）",
+      "distractors": [
+        "階段 2：自我反省角色取替（約 8–10 歲）",
+        "階段 3：相互角色取替（約 10–12 歲）",
+        "階段 4：社會系統角色取替（約 12 歲以上）"
+      ]
+    },
+    "explanation": "Selman 五階段：0 自我中心（3-6）、1 主觀資訊（6-8）、2 自我反省（8-10）、3 相互/第三者（10-12）、4 社會/深入系統（12+）。",
+    "twinComparison": "階段 2＝「我知道你怎麼想我」；階段 3＝「我用第三者眼光同時看你和我」。",
+    "examTrap": "題目出現「第三者客觀角度看雙方」鎖定階段 3（相互角色取替）。"
+  },
+  {
+    "id": "PSY-75",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人格與心理社會發展",
+    "concept": "Freud 人格結構（本我／自我／超我）",
+    "twinPair": "自我（現實原則協調衝突） vs. 超我（道德完美理想原則）",
+    "v1": {
+      "stem": "在佛洛伊德（Freud）的人格結構理論中，負責遵循「現實原則」、在衝動欲望與道德良心之間進行協調的是哪一部分？",
+      "correct": "自我（Ego）",
+      "distractors": [
+        "本我（Id）",
+        "超我（Superego）",
+        "前意識（Preconscious）"
+      ]
+    },
+    "v2": {
+      "stem": "小華看到桌上沒人看的錢包，內心浮現「想直接拿走」的念頭，隨即有個聲音嚴厲指責「偷竊可恥、太不道德」。這兩個聲音分別代表？",
+      "correct": "本我（享樂原則）與超我（道德原則）",
+      "distractors": [
+        "自我（現實原則）與潛意識",
+        "集體潛意識與原型",
+        "內控歸因與外控歸因"
+      ]
+    },
+    "explanation": "Freud 三結構：本我（Id，享樂原則、立即滿足）、自我（Ego，現實原則、協調仲介）、超我（Superego，道德理想與良心）。",
+    "twinComparison": "本我喊「我現在就要」；超我喊「絕對不行」；自我說「找合適合法的方式」。",
+    "examTrap": "別把「現實原則」誤歸給本我或超我。"
+  },
+  {
+    "id": "PSY-76",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人格與心理社會發展",
+    "concept": "Freud vs. Erikson 發展理論比較",
+    "twinPair": "Erikson（終生發展、健康樣本、重社會與自我） vs. Freud（聚焦童年、臨床個案、重性本能）",
+    "v1": {
+      "stem": "與佛洛伊德（Freud）相比，艾瑞克森（Erikson）心理社會發展理論最重要的差異為何？",
+      "correct": "涵蓋終生八階段，重視社會文化互動與健康個體的自我認同",
+      "distractors": [
+        "認為人格發展在六歲性蕾期結束後即完全定型",
+        "僅以精神病患者為研究對象建立防禦機制理論",
+        "主張心理發展完全由潛意識性驅力唯一決定"
+      ]
+    },
+    "v2": {
+      "stem": "國小教師讓 9 歲學生透過可勝任的任務獲得成就感，避免因反覆挫敗而懷疑自己能力，這是在協助學生通過 Erikson 哪一階段危機？",
+      "correct": "勤奮對自卑（Industry vs. Inferiority）",
+      "distractors": [
+        "信任對不信任（Trust vs. Mistrust）",
+        "主動對罪惡感（Initiative vs. Guilt）",
+        "自我統合對角色混淆（Identity vs. Role Confusion）"
+      ]
+    },
+    "explanation": "Erikson 為新佛洛伊德學派代表，將發展延伸至終生（8 階段），並從性心理轉向自我心理與社會文化脈絡。",
+    "twinComparison": "Freud＝性本能、到青春期大致定型；Erikson＝社會互動、終生發展且具正向解決空間。",
+    "examTrap": "看到「6–12 歲／國小階段／做任務獲得勝任感」必選「勤奮對自卑」。"
+  },
+  {
+    "id": "PSY-77",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "道德發展理論",
+    "concept": "皮亞傑道德發展：他律期 vs. 自律期與懲罰觀",
+    "twinPair": "贖罪性懲罰（嚴厲苦痛無須關聯行為） vs. 報應／回饋性懲罰（與過錯性質邏輯相稱）",
+    "v1": {
+      "stem": "皮亞傑發現幼兒認為「打破 15 個杯子但出於好心幫忙，比偷吃果醬打破 1 個杯子更壞」，這反映幼兒處於何種道德判斷？",
+      "correct": "他律道德／道德現實主義（依結果嚴重度判斷）",
+      "distractors": [
+        "自律道德／道德相對主義（依動機意圖判斷）",
+        "後習俗道德普遍倫理原則",
+        "海德特六大道德基礎的權威面向"
+      ]
+    },
+    "v2": {
+      "stem": "孩子不整理房間時，媽媽要求「弄亂的玩具由你自己收拾好」，而非「禁足一週不准看電視」。依皮亞傑分類，前者屬於何種懲罰？",
+      "correct": "回饋性／邏輯相關懲罰（Reciprocal Punishment）",
+      "distractors": [
+        "贖罪性懲罰（Expiatory Punishment）",
+        "內在正義懲罰（Immanent Justice）",
+        "古典制約嫌惡消除"
+      ]
+    },
+    "explanation": "皮亞傑他律期（約 5–10 歲）重視行為後果、相信規則不變與「內在正義」（做壞事必遭天譴），並偏好嚴厲的贖罪性懲罰；自律期則重視意圖與邏輯相稱的回饋性懲罰。",
+    "twinComparison": "贖罪性懲罰＝與過錯無關的痛苦處罰（如關禁閉）；回饋性懲罰＝讓行為人承擔自然邏輯後果。",
+    "examTrap": "看故事題時要抓準「重結果 vs. 重動機」的轉折。"
+  },
+  {
+    "id": "PSY-78",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "道德發展理論",
+    "concept": "皮亞傑「內在正義」（Immanent Justice）",
+    "twinPair": "內在正義（違規必遭自然或超自然報應） vs. 因果理性（區分偶然意外與道德過錯）",
+    "v1": {
+      "stem": "一名幼兒偷拿餅乾後在路上不小心跌倒擦傷，卻堅信「那是因為我剛剛偷拿餅乾，所以地板故意絆倒我」。這在皮亞傑理論中稱為？",
+      "correct": "內在正義（Immanent Justice）",
+      "distractors": [
+        "報應性公平（Reciprocal Justice）",
+        "後習俗契約取向（Social Contract）",
+        "自我設限策略（Self-handicapping）"
+      ]
+    },
+    "v2": {
+      "stem": "隨著年齡增長進入自律道德期，兒童對「偷拿東西後剛好過橋斷掉」這類事件會產生何種判斷？",
+      "correct": "明白橋斷掉只是結構老化等偶然巧合，並非行為的自動報應",
+      "distractors": [
+        "更加深信自然界具有懲罰壞小孩的意識",
+        "認為應該對橋樑施予贖罪性懲罰",
+        "放棄區分故意犯錯與無心之過"
+      ]
+    },
+    "explanation": "內在正義是他律道德期的典型信念，幼兒誤以為違反規則必然伴隨立即的自然懲罰（如摔倒、橋斷）。",
+    "twinComparison": "他律期＝違規必遭天譴；自律期＝區分偶然物理事件與道德責任。",
+    "examTrap": "別將「內在正義」誤以為是成熟的良心自律。"
+  },
+  {
+    "id": "PSY-79",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "道德發展理論",
+    "concept": "吉利根（Gilligan）女性關懷倫理三階段",
+    "twinPair": "關懷倫理（重視人際連結、責任與不傷害） vs. 正義倫理（重視抽象權利與公平法則）",
+    "v1": {
+      "stem": "吉利根（Carol Gilligan）批判柯爾伯格道德發展理論過度偏重男性視角，她主張女性關懷倫理發展的三個層次依序為何？",
+      "correct": "個人生存取向 → 自我犧牲與善意責任 → 非暴力與平等關懷",
+      "distractors": [
+        "避罰服從 → 尋求認可 → 普遍倫理原則",
+        "享樂主義 → 現實協調 → 道德完美",
+        "前運思期 → 具體運思期 → 形式運思期"
+      ]
+    },
+    "v2": {
+      "stem": "在吉利根的關懷倫理最高階段，個體進行道德抉擇時最重視下列哪一原則？",
+      "correct": "同時兼顧對他人的關懷與對自我的尊重，追求不傷害的平等連結",
+      "distractors": [
+        "無條件犧牲自我一切需求以換取他人認可",
+        "僅遵循成文法律條文而不考量任何情感關係",
+        "只計算自身最大利益並排除人際後果"
+      ]
+    },
+    "explanation": "Gilligan 認為 Kohlberg 的正義倫理易低估女性的道德成熟度，因而提出「關懷倫理」三階段：從關心自己生存，轉向過度自我犧牲照顧他人，最後邁向尊重自我與他人的平衡非暴力關懷。",
+    "twinComparison": "第二階段＝只顧別人犧牲自己；第三階段＝兼顧自己與他人的互惠關懷。",
+    "examTrap": "別誤以為關懷倫理的最高階段是「完全自我犧牲」。"
+  },
+  {
+    "id": "PSY-80",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "道德發展理論",
+    "concept": "海德特（Haidt）六大道德基礎",
+    "twinPair": "個體化基礎（關懷／公平） vs. 團體凝聚基礎（忠誠／權威／神聖）",
+    "v1": {
+      "stem": "依據海德特（Jonathan Haidt）的道德基礎理論（Moral Foundations Theory），下列哪一組完全屬於他所提出的六大道德基礎？",
+      "correct": "關懷／傷害、公平／欺騙、忠誠／背叛、權威／顛覆、神聖／墮落、自由／壓迫",
+      "distractors": [
+        "注意／分心、保留／遺忘、再生／模仿、動機／放棄",
+        "內在／外在、穩定／不穩定、可控／不可控",
+        "感覺／知覺、同化／調適、平衡／失衡"
+      ]
+    },
+    "v2": {
+      "stem": "教師處理學生嘲笑國旗與校園傳統引發的爭執時，若能理解部分學生特別看重「忠誠與權威」，而非僅用「有沒有傷害別人」來評判，這是應用了哪一理論的洞察？",
+      "correct": "海德特（Haidt）的道德基礎理論",
+      "distractors": [
+        "史金納（Skinner）的增強時制論",
+        "維高斯基（Vygotsky）的鷹架理論",
+        "艾賓浩斯（Ebbinghaus）的遺忘曲線"
+      ]
+    },
+    "explanation": "Haidt 指出人類的道德不限於「關懷」與「公平」，還包含維繫群體秩序與文化認同的「忠誠、權威、神聖」及「自由／壓迫」基礎。",
+    "twinComparison": "傳統自由主義重「關懷、公平、自由」；跨文化與群體道德亦看重「忠誠、權威、神聖」。",
+    "examTrap": "注意不要把 Weiner 歸因向度或 Bandura 學習階段混入 Haidt 道德基礎。"
+  },
+  {
+    "id": "PSY-81",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "青少年百年趨勢（Secular Trend）與生理／心理落差",
+    "twinPair": "生理成熟提前（約 12 歲） vs. 社會心理獨立延後（約 22 歲以上）",
+    "v1": {
+      "stem": "近百年來，因營養與醫療進步，青少年出現「青春期生理成熟年齡顯著提前，但經濟與社會心理獨立年齡延後」的現象，在發展心理學中稱為？",
+      "correct": "百年趨勢（Secular Trend）與成年過渡期拉長",
+      "distractors": [
+        "性別恆常性提前完成",
+        "習得性無助感蔓延",
+        "雙重編碼理論效應"
+      ]
+    },
+    "v2": {
+      "stem": "考量青少年「生理發育已接近成人、但大腦前額葉執行控制與社會責任仍在成熟中」的特性，教師設計班級自治時最適合採取何種作法？",
+      "correct": "給予逐步擴大的選擇與自主權，同時保留清晰的界線與反思支持",
+      "distractors": [
+        "將其視為完全無行為能力兒童，所有決定由師長代勞",
+        "完全撤除所有規範與安全底線以尊重其成人身分",
+        "僅關注學業考試分數，避免任何生涯或情緒對話"
+      ]
+    },
+    "explanation": "百年趨勢使生理青春期提前（如女性初經由過去約 17 歲提前至約 12 歲），而社會教育年限延長使心理獨立延後，形成較長的青春期適應挑戰。",
+    "twinComparison": "生理油門踩得早（邊緣系統活躍）；理性煞車裝得晚（前額葉約 20 多歲才成熟）。",
+    "examTrap": "切勿誤認「生理成熟＝情緒控制與風險判斷已完全成熟」。"
+  },
+  {
+    "id": "PSY-82",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "社會情緒學習（SEL）五大核心能力",
+    "twinPair": "自我覺察／管理（內在情緒調節） vs. 社會覺察／人際技巧（外在互動合作）",
+    "v1": {
+      "stem": "依據 CASEL 推動的社會情緒學習（SEL）架構，下列哪一項「不屬於」其五大核心能力？",
+      "correct": "學科應試速度（Academic Testing Speed）",
+      "distractors": [
+        "自我覺察（Self-Awareness）",
+        "自我管理（Self-Management）",
+        "負責任的決定（Responsible Decision-Making）"
+      ]
+    },
+    "v2": {
+      "stem": "在分組專題出現衝突時，老師引導學生「先辨識自己生氣的原因，再深呼吸冷靜後聽取對方立場」。這分別對應 SEL 的哪兩項能力？",
+      "correct": "自我覺察、自我管理與社會覺察",
+      "distractors": [
+        "流體智力、晶體智力與空間能力",
+        "感覺登錄、短期記憶與程序記憶",
+        "負增強、懲罰與自然恢復"
+      ]
+    },
+    "explanation": "CASEL SEL 五大核心能力為：自我覺察、自我管理、社會覺察、人際技巧（關係管理）、負責任的決定。",
+    "twinComparison": "自我覺察＝知道自己正在生氣；自我管理＝控制衝動不拍桌；社會覺察＝同理同學感受。",
+    "examTrap": "「學業成績／記憶容量／測驗技巧」並非 SEL 五大核心能力之一。"
+  },
+  {
+    "id": "PSY-83",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "Bronfenbrenner 時間系統與外系統進階辨析",
+    "twinPair": "外系統（間接影響：父母職場政策） vs. 時間系統（隨時代或生命事件變遷）",
+    "v1": {
+      "stem": "一位國小學生從未到過爸爸任職的公司，但該公司突然實施常態加班制度，導致爸爸無法陪伴寫作業，進而影響孩子學習。依 Bronfenbrenner 生態系統論，爸爸公司屬於？",
+      "correct": "外系統（Exosystem）",
+      "distractors": [
+        "微系統（Microsystem）",
+        "中介系統（Mesosystem）",
+        "大系統（Macrosystem）"
+      ]
+    },
+    "v2": {
+      "stem": "「COVID-19 疫情期間的長期遠距教學」以及「父母在孩子小學三年級時離異」這類隨歷史年代或人生時序發生的環境變化，在生態系統論中屬於？",
+      "correct": "時間系統（Chronosystem）",
+      "distractors": [
+        "微系統（Microsystem）",
+        "外系統（Exosystem）",
+        "中介系統（Mesosystem）"
+      ]
+    },
+    "explanation": "Bronfenbrenner 五層次：微系統（直接面對面互動）、中介系統（微系統間連結，如親師聯繫）、外系統（孩子未直接參與但間接影響，如家長職場）、大系統（文化價值與法規）、時間系統（生命事件與時代變遷）。",
+    "twinComparison": "親師通訊聯絡簿＝中介系統；家長公司加班政策＝外系統；疫情或轉學時間點＝時間系統。",
+    "examTrap": "看到「孩子沒親自去過的地方但間接影響他」秒選外系統。"
+  },
+  {
+    "id": "PSY-84",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "社會發展與依附",
+    "concept": "Baumrind 四種教養風格對子女發展影響",
+    "twinPair": "權威民主型（高要求＋高回應） vs. 專制獨裁型（高要求＋低回應）",
+    "v1": {
+      "stem": "依 Baumrind 父母教養風格研究，在高要求與高關懷回應（Authoritative）環境下成長的孩子，最常展現何種特質？",
+      "correct": "獨立自主、情緒穩定且具備良好人際與學業適應",
+      "distractors": [
+        "極度順從但缺乏主見與內在信心",
+        "衝動任性且常難以遵守團體規範",
+        "嚴重畏縮並普遍出現反社會行為"
+      ]
+    },
+    "v2": {
+      "stem": "某家長對孩子訂下嚴格家規卻完全不解釋原因，只要孩子發問就喝斥「照做就對了」，平時也很少給予溫暖回應。此教養風格為？",
+      "correct": "專制／獨裁型（Authoritarian）",
+      "distractors": [
+        "權威／民主型（Authoritative）",
+        "寬容／放任型（Permissive）",
+        "忽略／冷漠型（Uninvolved）"
+      ]
+    },
+    "explanation": "Authoritative（權威民主）結合「高標準要求＋高情感回應與雙向溝通」，效果最正向；Authoritarian（專制獨裁）則只有高控制要求而缺乏溫暖溝通。",
+    "twinComparison": "Authoritative＝民主溫柔但有原則；Authoritarian＝鐵腕控制不講道理。",
+    "examTrap": "英文詞與中文翻譯常搞混，務必記住 Authoritative 才是最佳的「民主權威型」。"
+  },
+  {
+    "id": "PSY-85",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人格與心理社會發展",
+    "concept": "Marcia 自我統合四類型辨析",
+    "twinPair": "認同早閉（低探索＋高承諾） vs. 認同未定／延宕（高探索＋低承諾）",
+    "v1": {
+      "stem": "高中生阿翔從未真正思考過自己的興趣或科系選擇，但因為父親是醫生，他理所當然表示「我以後就是念醫學系」。依 Marcia 理論，他屬於何種狀態？",
+      "correct": "認同早閉（Identity Foreclosure）",
+      "distractors": [
+        "認同達成（Identity Achievement）",
+        "認同延宕／未定（Identity Moratorium）",
+        "認同混淆／擴散（Identity Diffusion）"
+      ]
+    },
+    "v2": {
+      "stem": "大一學生小敏目前積極旁聽不同系所課程、參加多種社團並與學長姐晤談，雖然尚未決定最終主修，但正主動探索方向。這屬於 Marcia 哪一類型？",
+      "correct": "認同延宕／未定（Identity Moratorium）",
+      "distractors": [
+        "認同早閉（Identity Foreclosure）",
+        "認同擴散（Identity Diffusion）",
+        "認同達成（Identity Achievement）"
+      ]
+    },
+    "explanation": "Marcia 依「探索（危機）」與「承諾（投入）」區分：達成（高探高諾）、延宕（高探低諾）、早閉（低探高諾）、擴散（低探低諾）。",
+    "twinComparison": "沒想過就照父母決定＝早閉；正在積極試探未決定＝延宕；既不想也不決定＝擴散。",
+    "examTrap": "別因學生「說得很確定要念醫學系」就誤選為「認同達成」，關鍵在於是否經歷自主探索。"
+  },
+  {
+    "id": "PSY-86",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "古典制約：類化（Generalization）vs. 辨別（Discrimination）",
+    "twinPair": "刺激類化（對相似刺激產生相同反應） vs. 刺激辨別（只對特定刺激產生反應）",
+    "v1": {
+      "stem": "小華曾經在牙醫診所聽見鑽牙機的嗡嗡聲感到極度疼痛，後來只要在家裡聽到電動刮鬍刀或果汁機類似的嗡嗡聲就會嚇到發抖。這屬於？",
+      "correct": "刺激類化（Stimulus Generalization）",
+      "distractors": [
+        "刺激辨別（Stimulus Discrimination）",
+        "消弱作用（Extinction）",
+        "負強化（Negative Reinforcement）"
+      ]
+    },
+    "v2": {
+      "stem": "經過幾次經驗後，小華發現只有牙醫診所的機器聲音會伴隨疼痛，而果汁機聲音不會，於是聽到果汁機聲不再害怕。這顯示發生了？",
+      "correct": "刺激辨別（Stimulus Discrimination）",
+      "distractors": [
+        "刺激類化（Stimulus Generalization）",
+        "自然恢復（Spontaneous Recovery）",
+        "高階制約（Higher-order Conditioning）"
+      ]
+    },
+    "explanation": "類化是將制約反應擴散至與 CS 相似的新刺激；辨別則是在區分後，僅對真正會伴隨 UCS 的 CS 產生反應。",
+    "twinComparison": "一朝被蛇咬十年怕草繩＝類化；分得清真蛇與草繩＝辨別。",
+    "examTrap": "看清題幹是「連相似的也怕」還是「只有原本的會怕」。"
+  },
+  {
+    "id": "PSY-87",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "行為主義與制約作用",
+    "concept": "二級制約（高階制約）與次級增強物",
+    "twinPair": "原級增強物（滿足生理基本需求） vs. 次級增強物（經制約習得價值的代幣／讚美）",
+    "v1": {
+      "stem": "在巴夫洛夫實驗中，狗已對「鈴聲」產生唾液分泌；若接著反覆在鈴聲前出現「藍光」卻不給食物，最後狗看到藍光也會流口水。這種現象稱為？",
+      "correct": "高階制約／二級制約（Higher-order / Second-order Conditioning）",
+      "distractors": [
+        "自然恢復（Spontaneous Recovery）",
+        "連續漸近法（Shaping）",
+        "普力馬原則（Premack Principle）"
+      ]
+    },
+    "v2": {
+      "stem": "班級經營中廣泛使用的「貼紙集點卡、分數與榮譽獎狀」，本身不具生理滿足功能，卻因與後續獎勵或社會肯定連結而能維持好行為，這屬於？",
+      "correct": "次級／制約增強物（Secondary / Conditioned Reinforcer）",
+      "distractors": [
+        "原級／非制約增強物（Primary Reinforcer）",
+        "非制約刺激（Unconditioned Stimulus）",
+        "消弱刺激（Extinction Stimulus）"
+      ]
+    },
+    "explanation": "二級制約是利用已建立的 CS 去制約另一個新中性刺激；教育上常見的代幣、金錢、點數與讚美皆屬次級增強物。",
+    "twinComparison": "食物與水＝原級增強物；點數與獎狀＝次級增強物（可跨情境延遲兌換）。",
+    "examTrap": "代幣本身不能吃，所以一定是次級增強物而非原級增強物。"
+  },
+  {
+    "id": "PSY-88",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "Watson 小阿爾伯特實驗與恐懼習得",
+    "twinPair": "恐懼制約（中性刺激配對強刺激產生恐懼） vs. 系統減敏（放鬆配對逐步消除恐懼）",
+    "v1": {
+      "stem": "華生（John Watson）以「小阿爾伯特」（Little Albert）實驗，將白鼠與突如其來的巨響反覆配對，最終使嬰兒害怕白鼠與其他毛茸茸物體。此實驗證實？",
+      "correct": "人類的情緒恐懼反應可經由古典制約歷程習得並產生類化",
+      "distractors": [
+        "恐懼情緒完全是先天遺傳，無法受環境經驗影響",
+        "幼兒對白色物體有先天的生物排斥反應",
+        "負懲罰比古典制約更能快速消除害怕"
+      ]
+    },
+    "v2": {
+      "stem": "輔導教師協助害怕上台報告的學生，先教導深呼吸放鬆技巧，再由「對空教室練習 → 對好友練習 → 對全班報告」逐步適應。此技術稱為何？",
+      "correct": "系統減敏法（Systematic Desensitization）",
+      "distractors": [
+        "洪水猛獸法（Flooding）",
+        "連續漸近法（Shaping）",
+        "過度辯證法（Overjustification）"
+      ]
+    },
+    "explanation": "Watson 以古典制約說明恐懼習得；而臨床與輔導上的系統減敏法（Wolpe）則是利用「放鬆與焦慮拮抗」原則反向消除制約恐懼。",
+    "twinComparison": "小阿爾伯特＝制約出恐懼；系統減敏法＝循序漸進解除恐懼。",
+    "examTrap": "該實驗在現代研究倫理上已不符合規範，但考點仍在於「恐懼制約＋刺激類化」。"
+  },
+  {
+    "id": "PSY-89",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "Thorndike 聯結主義三大學習定律",
+    "twinPair": "效果律（結果滿意強化聯結） vs. 練習律（單純重複強化程度有限）",
+    "v1": {
+      "stem": "被譽為「教育心理學之父」的桑代克（Thorndike），在貓咪迷箱實驗後提出三大學習定律，其中他認為最核心且影響最強的是？",
+      "correct": "效果律（Law of Effect）",
+      "distractors": [
+        "準備律（Law of Readiness）",
+        "練習律（Law of Exercise）",
+        "接近律（Law of Contiguity）"
+      ]
+    },
+    "v2": {
+      "stem": "如果學生在準備好且想參與討論時獲得發言機會會感到愉快；但若剛下課精疲力竭卻被強迫做測驗則會煩躁抗拒。這最符合桑代克的哪一定律？",
+      "correct": "準備律（Law of Readiness）",
+      "distractors": [
+        "效果律（Law of Effect）",
+        "練習律（Law of Exercise）",
+        "消弱律（Law of Extinction）"
+      ]
+    },
+    "explanation": "Thorndike 三定律：準備律（身心準備狀態決定傳導滿足與否）、練習律（用進廢退，但後來修正為沒有回饋的盲目重複效果有限）、效果律（行為後伴隨滿意結果則聯結加強）。",
+    "twinComparison": "準備律＝狀態是否準備好；練習律＝是否重複操作；效果律＝結果是否令人滿意。",
+    "examTrap": "看到「桑代克／教育心理學之父／迷箱／嘗試錯誤學習／效果律」即為核心關鍵字組。"
+  },
+  {
+    "id": "PSY-90",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "Skinner 塑造（Shaping／連續漸近法）",
+    "twinPair": "塑造（行為前不存在，分段強化漸近目標） vs. 連鎖（串接多個已學會的單一動作）",
+    "v1": {
+      "stem": "某特教學生原本完全不敢開口參與課堂討論，老師先在學生點頭時稱讚，接著在發出短音時稱讚，最後才在完整回答一句話時稱讚。此策略稱為何？",
+      "correct": "塑造／連續漸近法（Shaping / Successive Approximation）",
+      "distractors": [
+        "負強化（Negative Reinforcement）",
+        "間歇性消弱（Intermittent Extinction）",
+        "過度學習（Overlearning）"
+      ]
+    },
+    "v2": {
+      "stem": "在實施塑造（Shaping）策略時，教師最重要的操作原則為何？",
+      "correct": "逐步提高增強標準，每次只強化更接近最終目標行為的進步表現",
+      "distractors": [
+        "一定要等到學生一次完美做出最終行為才給予第一次回饋",
+        "對所有微小進步永遠給予相同標準的獎勵而不必進階",
+        "搭配高強度處罰消除學生所有的嘗試行為"
+      ]
+    },
+    "explanation": "當目標行為在學習者行為庫中原本「從未出現」時，應使用塑造（Shaping），以連續漸近法一步步拉近目標。",
+    "twinComparison": "行為從無到有逐階獎勵＝塑造；已有動作組合成流程＝連鎖（Chaining）。",
+    "examTrap": "誤以為塑造可以一直停留在最初階的標準不推進。"
+  },
+  {
+    "id": "PSY-91",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "區別增強（Differential Reinforcement）",
+    "twinPair": "區別增強（增強正向行為＋消弱不良行為） vs. 單純懲罰（僅壓抑不良行為未教替代行為）",
+    "v1": {
+      "stem": "針對愛大聲插嘴的小明，老師約定「只要他舉手等待就立刻請他發言並讚美，但大聲插嘴時則完全忽略不回應」。這屬於哪一行為改變技術？",
+      "correct": "區別增強（Differential Reinforcement）",
+      "distractors": [
+        "反應代價（Response Cost）",
+        "飽和法（Satiation）",
+        "正懲罰（Positive Punishment）"
+      ]
+    },
+    "v2": {
+      "stem": "為何教育心理學普遍建議以「區別增強」取代單純「斥責插嘴」？",
+      "correct": "能在削弱不良行為的同時，明確建立並維持可接受的替代行為",
+      "distractors": [
+        "因為斥責一定會立即造成不可逆的神經損傷",
+        "因為區別增強不需要教師觀察任何學生行為",
+        "因為學生只要被忽略一次就會立刻愛上學習"
+      ]
+    },
+    "explanation": "區別增強結合了「正增強目標行為」與「消弱不當行為」，優點在於教會學生「該做什麼」，而不只是禁止「不該做什麼」。",
+    "twinComparison": "單純處罰＝只告知錯在哪；區別增強＝無視錯誤同時強化正確替代行為。",
+    "examTrap": "使用消弱時初期常會出現「消弱暴衝（Extinction Burst）」，教師需保持一致性。"
+  },
+  {
+    "id": "PSY-92",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "行為主義與制約作用",
+    "concept": "立即增強 vs. 延宕增強與時制轉換",
+    "twinPair": "建立期用立即且連續增強 vs. 維持期改用延宕或變動比率間歇增強",
+    "v1": {
+      "stem": "在剛開始教導低年級學生一項全新複雜行為時，最有效的增強安排原則為何？",
+      "correct": "採立即且連續的增強，幫助學生迅速建立行為與結果的聯結",
+      "distractors": [
+        "採延宕兩週的變動時距增強以節省獎品",
+        "完全不給予任何回饋直到學期末統一結算",
+        "只有偶爾隨機給予處罰"
+      ]
+    },
+    "v2": {
+      "stem": "當學生已熟練維持準時繳交作業的習慣後，教師若希望該行為最不容易在獎勵減少時迅速消弱，應逐步轉換為何種時制？",
+      "correct": "變動比率增強時制（Variable-Ratio, VR）",
+      "distractors": [
+        "持續增強時制（Continuous Reinforcement, CRF）",
+        "固定時距增強時制（Fixed-Interval, FI）",
+        "完全取消行為規範"
+      ]
+    },
+    "explanation": "行為塑造初期應使用「立即＋連續增強」確保習得；一旦行為穩定，轉為「間歇增強」（尤其是變動比率 VR）能大幅提高抗消弱能力。",
+    "twinComparison": "學新行為＝連續＋立即增強（快學）；保舊行為＝間歇增強（難忘）。",
+    "examTrap": "連續增強雖然學得最快，但停止增強後也消弱得最快。"
+  },
+  {
+    "id": "PSY-93",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "社會認知論",
+    "concept": "Bandura 觀察學習的四種模仿形式",
+    "twinPair": "直接模仿（照單全收具體動作） vs. 抽象模仿（掌握原則應用於新情境）",
+    "v1": {
+      "stem": "學生看完老師在黑板示範「如何用結構式摘要抓重點」的方法後，自己改用同樣邏輯去整理歷史課的新章節，而非逐字照抄老師寫的句子。這屬於哪一種模仿？",
+      "correct": "抽象模仿（Abstract Modeling）",
+      "distractors": [
+        "直接模仿（Direct Modeling）",
+        "單純反射（Simple Reflex）",
+        "古典制約（Classical Conditioning）"
+      ]
+    },
+    "v2": {
+      "stem": "學童閱讀童話故事書裡的勇敢主角後，開始學主角面對挫折時鼓勵自己。依 Bandura 分類，這屬於哪一種模仿形式？",
+      "correct": "象徵模仿（Symbolic Modeling）",
+      "distractors": [
+        "直接模仿（Direct Modeling）",
+        "綜合模仿（Synthesized Modeling）",
+        "無意識模仿（Unconscious Modeling）"
+      ]
+    },
+    "explanation": "Bandura 區分四種模仿：直接模仿（複製具體動作）、綜合模仿（整合多個楷模優點）、象徵模仿（向書本影視虛擬人物學習）、抽象模仿（擷取背後規則或原則）。",
+    "twinComparison": "照抄老師畫線位置＝直接模仿；學懂抓重點的方法應用在新文章＝抽象模仿。",
+    "examTrap": "看影片／書本故事人物＝象徵模仿；融合多位老師優點＝綜合模仿。"
+  },
+  {
+    "id": "PSY-94",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "社會認知論",
+    "concept": "Bandura 自我調節（自律）四步驟",
+    "twinPair": "自我觀察／標準／評鑑／自我強化",
+    "v1": {
+      "stem": "Bandura 認為高層次的自我調節學習（Self-Regulation）包含哪四個連續核心步驟？",
+      "correct": "自我觀察 → 建立自我標準 → 自我評鑑 → 自我強化",
+      "distractors": [
+        "外部監控 → 他人懲罰 → 被動服從 → 盲目重複",
+        "注意 → 記憶 → 再生 → 消弱",
+        "感覺登錄 → 短期記憶 → 長期記憶 → 遺忘"
+      ]
+    },
+    "v2": {
+      "stem": "準備教檢的學生每天記錄自己的讀書時數，對照原本訂下的「每週讀兩章」目標並檢視差距，達標後才獎勵自己喝杯手搖飲。這展現了 Bandura 所稱的？",
+      "correct": "完整的自我調節與自我強化歷程",
+      "distractors": [
+        "外控式習得性無助感",
+        "普力馬原則的外部強制罰則",
+        "過度的外在認知負荷"
+      ]
+    },
+    "explanation": "Bandura 自律歷程為：1. 自我觀察（監控記錄表現）、2. 訂立標準（內在參照基準）、3. 自我評鑑（比對現況與標準）、4. 自我強化（給予自我肯定或獎勵）。",
+    "twinComparison": "觀察學習四歷程（注意／保留／再生／動機） vs. 自我調節四步驟（觀察／標準／評鑑／強化）。",
+    "examTrap": "切勿把「觀察學習歷程」與「自律四步驟」混為一談。"
+  },
+  {
+    "id": "PSY-95",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "Atkinson & Shiffrin 訊息處理三階段模式",
+    "twinPair": "感覺登錄（~3 秒、容量大） vs. 短期／工作記憶（~20 秒、7±2 組塊）",
+    "v1": {
+      "stem": "依據 Atkinson & Shiffrin（1968）的訊息處理模式，資訊若未經過「注意」（Attention）篩選，大約會在多少時間內從感覺登錄中流失？",
+      "correct": "約 0.5 至 3 秒內",
+      "distractors": [
+        "約 20 至 30 秒內",
+        "約 5 至 10 分鐘內",
+        "永久保留不會流失"
+      ]
+    },
+    "v2": {
+      "stem": "學生記電話號碼「0912345678」覺得太長記不住，於是改記成「0912-345-678」三組數字便輕鬆記得。這種突破工作記憶 7±2 限制的策略稱為？",
+      "correct": "組塊作用（Chunking）",
+      "distractors": [
+        "倒攝抑制（Retroactive Interference）",
+        "突觸修剪（Synaptic Pruning）",
+        "感覺適應（Sensory Adaptation）"
+      ]
+    },
+    "explanation": "Atkinson & Shiffrin 模式：感覺記憶（容量大、保存極短約 3 秒，靠注意進入工作記憶）→ 短期／工作記憶（約 20 秒、容量 7±2，可藉組塊擴充）→ 長期記憶（容量幾乎無限）。",
+    "twinComparison": "感覺登錄靠「注意」過濾；短期進入長期靠「精緻化複誦與編碼」。",
+    "examTrap": "別將「~20 秒（短期記憶）」誤填為感覺記憶的保存時間。"
+  },
+  {
+    "id": "PSY-96",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "處理層次論（Levels of Processing）",
+    "twinPair": "淺層物理處理（字體／發音） vs. 深層語意處理（意義聯結／舉例）",
+    "v1": {
+      "stem": "依據 Craik 與 Lockhart 的處理層次論（Levels of Processing），下列哪一種背誦新詞彙的方式記憶維持效果最佳？",
+      "correct": "用新詞彙造一個與自己生活經驗相關的句子並解釋意義",
+      "distractors": [
+        "不斷默唸單字的英文字母拼寫五十次",
+        "數算這個單字裡面總共包含幾個母音",
+        "觀察單字印在課本上是黑色還是紅色"
+      ]
+    },
+    "v2": {
+      "stem": "記憶研究顯示「深層處理」優於「淺層處理」的主要認知機制為何？",
+      "correct": "深層語意處理建立更多與既有基模的提取線索與聯結網",
+      "distractors": [
+        "深層處理可以讓大腦跳過所有工作記憶運作",
+        "淺層視覺處理會直接將文字儲存在小腦中",
+        "深層處理不需要消耗任何注意力資源"
+      ]
+    },
+    "explanation": "處理層次論主張記憶痕跡強度取決於編碼深度：物理外觀（淺）＜ 聲音韻律（中）＜ 語意與個人聯結（深）。",
+    "twinComparison": "維持性複誦（機械反覆念）＝淺層；精緻性複誦（連結意義與舊經驗）＝深層。",
+    "examTrap": "花再多時間死背字形或發音，效果仍遠遜於理解意義並產生聯結。"
+  },
+  {
+    "id": "PSY-97",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "長期記憶分類與大腦儲存位置",
+    "twinPair": "陳述性記憶（語意＋情節，大腦皮質） vs. 程序性記憶（動作技能，小腦等）",
+    "v1": {
+      "stem": "「知道臺灣首都是臺北」與「記得去年畢業旅行在墾丁的畫面」，這兩項知識分別屬於長期記憶中的哪一類？",
+      "correct": "前者為語意記憶；後者為情節記憶（皆屬陳述性記憶）",
+      "distractors": [
+        "前者為程序性記憶；後者為語意記憶",
+        "前者為情節記憶；後者為感覺登錄",
+        "兩者皆屬於自動化動作技能記憶"
+      ]
+    },
+    "v2": {
+      "stem": "即使多年沒騎腳踏車，一跨上車仍能自然保持平衡往前騎，這種「知道如何做」的內隱自動化技能主要由哪一腦區高度參與儲存？",
+      "correct": "小腦（Cerebellum）與基底核",
+      "distractors": [
+        "威尼克區（Wernicke's area）",
+        "杏仁核（Amygdala）",
+        "胼胝體（Corpus Callosum）"
+      ]
+    },
+    "explanation": "長期記憶分為陳述性／外顯（語意＝事實概念、情節＝個人事件，主要與大腦皮質及海馬迴整合有關）與程序性／內隱（技能習慣，與小腦及基底核高度相關）。",
+    "twinComparison": "說得出來的知識＝陳述性（大腦皮質）；做得出來難以言傳的技能＝程序性（小腦）。",
+    "examTrap": "情節記憶帶有「時間與地點標籤」，語意記憶則是去脈絡的一般知識。"
+  },
+  {
+    "id": "PSY-98",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "順攝抑制 vs. 倒攝抑制與促進",
+    "twinPair": "順攝抑制（舊學干擾新學） vs. 倒攝抑制（新學干擾舊學）",
+    "v1": {
+      "stem": "小美先學了英文單字，接著立刻背西班牙文單字，結果考試時不斷把剛學的西班牙文拼法套用到原本早已會的英文單字上。這屬於？",
+      "correct": "倒攝抑制（Retroactive Interference）",
+      "distractors": [
+        "順攝抑制（Proactive Interference）",
+        "初始效應（Primacy Effect）",
+        "增生負荷（Germane Load）"
+      ]
+    },
+    "v2": {
+      "stem": "老李換了新手機密碼後，每次解鎖都還是下意識按出舊密碼而失敗。這種「舊記憶干擾新記憶」的現象稱為？",
+      "correct": "順攝抑制（Proactive Interference）",
+      "distractors": [
+        "倒攝抑制（Retroactive Interference）",
+        "新近效應（Recency Effect）",
+        "閃光燈記憶（Flashbulb Memory）"
+      ]
+    },
+    "explanation": "判斷抑制方向的口訣是看「干擾來源」與「被忘對象」：舊干擾新＝順攝（往前干擾）；新干擾舊＝倒攝（往回干擾）。",
+    "twinComparison": "想不起新學的（被舊影響）＝順攝抑制；想不起舊學的（被新影響）＝倒攝抑制。",
+    "examTrap": "題目若考「怎麼降低抑制」，答案通常是：間隔學習時間、區別相似教材內容、先深層理解再切換。"
+  },
+  {
+    "id": "PSY-99",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "馮・雷斯托夫效應（孤立效應）與閃光燈記憶",
+    "twinPair": "孤立效應（突出異質項目易記） vs. 閃光燈記憶（強烈情緒事件鮮明記憶）",
+    "v1": {
+      "stem": "在一長串黑色字體的專有名詞列表中，教師將其中一個最關鍵的概念改用粗體紅字加框標示，學生特別容易記住它。此心理現象稱為？",
+      "correct": "馮・雷斯托夫效應／孤立效應（Von Restorff Effect）",
+      "distractors": [
+        "系列位置效應（Serial Position Effect）",
+        "倒攝促進（Retroactive Facilitation）",
+        "心向作用（Mental Set）"
+      ]
+    },
+    "v2": {
+      "stem": "許多人清楚記得 921 大地震發生的那一刻自己正在哪裡、做什麼事，這種與重大情緒事件相連的生動記憶稱為何？",
+      "correct": "閃光燈記憶（Flashbulb Memory）",
+      "distractors": [
+        "程序性記憶（Procedural Memory）",
+        "感覺登錄（Sensory Register）",
+        "工作記憶（Working Memory）"
+      ]
+    },
+    "explanation": "馮・雷斯托夫效應指與周遭顯著不同的孤立項目更容易被編碼提取（但過度標紅反會失去效果）；閃光燈記憶則是重大情緒衝擊下留下的鮮明情境記憶（雖鮮明但仍可能隨時間出現細節失真）。",
+    "twinComparison": "整頁都劃螢光筆＝失去孤立效應；只標出核心差異點＝善用孤立效應。",
+    "examTrap": "別誤以為閃光燈記憶「100% 完全精確永不失真」。"
+  },
+  {
+    "id": "PSY-100",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "認知與訊息處理",
+    "concept": "SQ3R 與 OK4R 閱讀學習策略",
+    "twinPair": "SQ3R（瀏覽/提問/閱讀/背誦/複習） vs. OK4R（加總覽/關鍵概念/反思）",
+    "v1": {
+      "stem": "在經典的 SQ3R 讀書法中，閱讀完一個小節後「闔上書本用自己的話試著說出重點」是對應哪一個步驟？",
+      "correct": "背誦／複述（Recite）",
+      "distractors": [
+        "瀏覽（Survey）",
+        "提問（Question）",
+        "複習（Review）"
+      ]
+    },
+    "v2": {
+      "stem": "下列關於 SQ3R 閱讀策略順序的敘述，何者正確？",
+      "correct": "瀏覽（Survey）→ 提問（Question）→ 閱讀（Read）→ 複述（Recite）→ 複習（Review）",
+      "distractors": [
+        "閱讀 → 複習 → 提問 → 瀏覽 → 複述",
+        "背誦 → 瀏覽 → 閱讀 → 複習 → 提問",
+        "提問 → 複習 → 背誦 → 閱讀 → 瀏覽"
+      ]
+    },
+    "explanation": "SQ3R（愛荷華州發展）強調先宏觀瀏覽、轉化標題為問題，帶著問題精讀並主動闔書提取（Recite），最後定期複習；OK4R（康乃爾發展）則進一步納入關鍵字（Key ideas）與反思（Reflect）。",
+    "twinComparison": "主動闔書複述（Recite）＝利用提取練習效應；單純劃線重讀＝易產生熟練錯覺。",
+    "examTrap": "常考將「Recite（主動提取／複述）」誤認為只是低效重複朗讀。"
+  },
+  {
+    "id": "PSY-101",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "認知與訊息處理",
+    "concept": "陳述性知識學習六原則（精緻化與合宜困難）",
+    "twinPair": "合宜困難（提取／交錯練習促長期保留） vs. 舒適流暢錯覺（反覆順讀易遺忘）",
+    "v1": {
+      "stem": "認知心理學家 Bjork 提出的「合宜的困難」（Desirable Difficulties）指出，下列哪種做法短期內感覺比較吃力，卻最有利於長期的學習遷移？",
+      "correct": "將不同類型的數學題混在一起交錯練習並自我測試",
+      "distractors": [
+        "連續一小時只寫二十題完全相同公式的集中練習",
+        "考前反覆只用螢光筆重看教師整理好的重點講義",
+        "完全依賴標準答案範例，避免任何獨立回憶"
+      ]
+    },
+    "v2": {
+      "stem": "學生發現「剛看懂解析」以為自己都會了，但上考場空白題卻寫不出來。要破除這種流暢性錯覺，最有效的方法是？",
+      "correct": "落實提取練習（Testing Effect），在不看解答情況下主動回憶並檢核",
+      "distractors": [
+        "改用不同顏色的螢光筆再重劃一次課文",
+        "放慢閱讀速度但不做任何自我提問",
+        "增加背景音樂降低大腦警覺度"
+      ]
+    },
+    "explanation": "有效的陳述性學習原則包括：精緻化、組織化、心像雙碼、脈絡連結、間隔與交錯練習（合宜困難）、以及提取練習（測驗效果）。",
+    "twinComparison": "集中重複讀＝短期流暢但長期易忘；間隔＋交錯＋提取＝短期吃力但長期穩固。",
+    "examTrap": "學生常把「讀起來很順」誤判為「已經學會」。"
+  },
+  {
+    "id": "PSY-102",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "三段論法（Syllogism）與有效論證",
+    "twinPair": "論證有效（形式結構正確） vs. 前提真實（內容符合客觀事實）",
+    "v1": {
+      "stem": "「所有哺乳類都會飛；鯨魚是哺乳類；所以鯨魚會飛。」在邏輯學的演繹三段論法中，這段推理應如何評價？",
+      "correct": "論證形式有效（Valid），但因大前提不真而不具健全性（Unsound）",
+      "distractors": [
+        "論證形式無效（Invalid），因結論違反現實",
+        "屬於高機率的歸納類推論證",
+        "屬於典型的問題解決演算法"
+      ]
+    },
+    "v2": {
+      "stem": "在演繹推理中，若要稱一個三段論法同時「有效且健全」（Sound），必須滿足哪兩項條件？",
+      "correct": "推理邏輯結構有效，且大前提與小前提內容皆為真實",
+      "distractors": [
+        "只要結論聽起來合乎常識即可忽略前提",
+        "必須同時包含至少五個不同觀察樣本",
+        "需透過實驗室操作條件確認相關係數"
+      ]
+    },
+    "explanation": "演繹邏輯區分「有效性」（Validity：前提若真，結論必真）與「健全性」（Soundness：形式有效＋前提事實為真）。",
+    "twinComparison": "有效性看「骨架結構」；健全性看「骨架結構＋事實血肉」。",
+    "examTrap": "別因「鯨魚不會飛」就把形式完全正確的三段論誤判為「無效論證」。"
+  },
+  {
+    "id": "PSY-103",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "類推論證（Analogical Reasoning）與問題遷移",
+    "twinPair": "深層結構類比（抓住原理關係） vs. 表面特徵類比（僅外觀相似易誤導）",
+    "v1": {
+      "stem": "生物老師用「水流經高低落差的水管」來幫助學生理解「電流通過電路電阻的電壓差」。這種推理與教學方式稱為？",
+      "correct": "類推／類比推理（Analogical Reasoning）",
+      "distractors": [
+        "古典制約類化（Generalization）",
+        "演繹三段論法（Deductive Syllogism）",
+        "倒退演算法（Backward Algorithm）"
+      ]
+    },
+    "v2": {
+      "stem": "使用類比教學時，教師最應提醒學生留意下列哪一項限制？",
+      "correct": "類比只反映部分結構相似，屬或然性推論，不可無限延伸為完全相同",
+      "distractors": [
+        "所有類比結論都等同必然成立的數學公理",
+        "類比完全無法促進舊經驗與新概念的連結",
+        "只能對外型完全一致的物體進行類比"
+      ]
+    },
+    "explanation": "類推論證屬於廣義的歸納推理，能藉熟悉的源頭領域（水流）理解抽象的目標領域（電流），但須主動指出類比的適用邊界。",
+    "twinComparison": "好的類比抓深層運作關係；不當類比則讓學生把錯誤概念一併搬過來。",
+    "examTrap": "類比結論是「或然性」而非「必然性」。"
+  },
+  {
+    "id": "PSY-104",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "思維與問題索解",
+    "concept": "結構良好 vs. 結構不良問題",
+    "twinPair": "結構良好問題（明確起終點與唯一解） vs. 結構不良問題（開放多元解與模糊限制）",
+    "v1": {
+      "stem": "下列哪一項課堂任務最屬於「結構不良問題」（Ill-structured Problem）？",
+      "correct": "如何兼顧財政預算、生態保育與居民生計，規劃社區老街轉型方案",
+      "distractors": [
+        "依二次公式求出一元二次方程式的兩個根",
+        "依據課本表格計算氯化鈉的分子量",
+        "找出從起點到終點最短的棋盤步數"
+      ]
+    },
+    "v2": {
+      "stem": "面對結構不良的真實社會議題時，教師最適合培養學生採用何種策略？",
+      "correct": "界定問題脈絡、蒐集多元觀點並建立合理權衡的評估規準",
+      "distractors": [
+        "要求學生背誦唯一的標準計算公式套用",
+        "跳過資料分析直接憑單一直覺表決",
+        "將問題簡化為是非選擇題以免耗時"
+      ]
+    },
+    "explanation": "結構良好問題（如代數題）具有明確初始狀態、目標與標準解法；結構不良問題（如社區規劃、教育改革）則目標開放、沒有單一正解，高度依賴批判思維與捷思策略。",
+    "twinComparison": "數學計算題＝結構良好（定程法可行）；社會專題提案＝結構不良（需權衡取捨與多元論證）。",
+    "examTrap": "不要誤以為「字數很多且難度很高的微積分題」就是結構不良問題。"
+  },
+  {
+    "id": "PSY-105",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "存在主義四大原則（Morris）",
+    "twinPair": "存在主義（絕對自由、選擇與承擔責任） vs. 行為主義（環境決定論）",
+    "v1": {
+      "stem": "哲學與人本教育學者 Morris 歸納存在主義（Existentialism）的四項核心理念，包括絕對自由、選擇的力量、承擔責任，以及下列何者？",
+      "correct": "超越性（Transcendence）",
+      "distractors": [
+        "條件制約（Conditioning）",
+        "標準化常模（Standardization）",
+        "統計顯著性（Significance）"
+      ]
+    },
+    "v2": {
+      "stem": "教師鼓勵學生在選修專題中自主決定主題，但同時提醒學生須為自己的選擇結果與時間規劃負責，這最體現存在主義的哪一核心精神？",
+      "correct": "存在先於本質：個體透過自由選擇並承擔責任塑造自我",
+      "distractors": [
+        "遺傳已事先決定每位學生一生的固定發展軌跡",
+        "外在獎懲是人類所有行為的唯一決定因子",
+        "應由教師代做所有決定以確保學生零失誤"
+      ]
+    },
+    "explanation": "Morris（1954/1966）提出存在主義四大教育原則：絕對自由、選擇的力量、責任感、超越性，啟發了人本主義心理學強調主體自主與責任。",
+    "twinComparison": "存在主義＝你是你選擇的總和；決定論＝你是基因與過去環境的產物。",
+    "examTrap": "別把存在主義的「自由」誤解為「不必負責任的放縱」。"
+  },
+  {
+    "id": "PSY-106",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "現象學與知覺場（Perceptual Field）",
+    "twinPair": "主觀知覺場（決定行為的真實經驗） vs. 客觀物理刺激（外部觀察者視角）",
+    "v1": {
+      "stem": "現象學（Phenomenology）對人本主義教學最重要的啟示為何？",
+      "correct": "決定學生行為的是其主觀經驗到的「知覺場」，而非單純外在客觀事實",
+      "distractors": [
+        "只有能用尺規與碼表量化的外顯動作才值得研究",
+        "所有學生在同樣教室中都會產生完全相同的心理感受",
+        "應忽略學生的情緒感受，專注進行標準化評量"
+      ]
+    },
+    "v2": {
+      "stem": "同一句「你這次進步很多喔！」，自信的學生視為肯定，自卑的學生卻覺得是諷刺。現象學派如何解釋此差異？",
+      "correct": "兩人當下的現象場（主觀知覺與自我概念）不同，賦予刺激不同的意義",
+      "distractors": [
+        "因為兩人的神經髓鞘化速度完全相反",
+        "教師必須提高說話分貝才能達到相同制約",
+        "這證實語言鼓勵對學習沒有任何作用"
+      ]
+    },
+    "explanation": "現象學與 Combs 的知覺心理學強調：人的行為取決於他「當下如何知覺事件與自己」（現象場／知覺場），而非旁觀者眼中的客觀刺激。",
+    "twinComparison": "行為主義看 S（客觀刺激）；人本現象學看「學生主觀怎麼詮釋這個 S」。",
+    "examTrap": "看到「主觀經驗／現象場／知覺決定行為」即選現象學與人本取向。"
+  },
+  {
+    "id": "PSY-107",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "Bugental（1967）人本心理學核心主張",
+    "twinPair": "整體性與主體意識（大於部分總和） vs. 化約論（將人簡化為零碎反應）",
+    "v1": {
+      "stem": "學者 Bugental（1967）歸納人本心理學的六大主張，下列哪一項「不屬於」其核心觀點？",
+      "correct": "人類行為應盡可能化約為可測量的刺激反應鍊進行預測控制",
+      "distractors": [
+        "人是完整的整體，超越各部分特質的簡單加總",
+        "人類具有意識與自我覺察能力",
+        "人類擁有選擇能力且行為具有意向性與價值追求"
+      ]
+    },
+    "v2": {
+      "stem": "相較於動物實驗室研究，人本主義主張研究人類心理時必須重視「人在真實社會關係與文化脈絡中做選擇」。這對應哪一主張？",
+      "correct": "人類生存在人際脈絡之中，具有主體意向性",
+      "distractors": [
+        "刺激反應原則適用於所有物種且無差異",
+        "人類的意識僅是腦部活動無意義的副產品",
+        "學習只能靠白老鼠與鴿子實驗推論"
+      ]
+    },
+    "explanation": "Bugental 主張人本心理學聚焦於：1. 整體大於部分之和、2. 人類存在於人際脈絡、3. 人類有意識、4. 人類有選擇、5. 人類有意向性（追求意義與價值）。",
+    "twinComparison": "化約與預測控制＝行為主義語言；整體、意識、選擇與意向＝人本主義語言。",
+    "examTrap": "考「何者不屬人本觀點」時，挑出強調「動物類推／刺激控制／化約分析」的選項。"
+  },
+  {
+    "id": "PSY-108",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "Maslow 進取力量／防衛力量與高峰經驗",
+    "twinPair": "進取力量（求成長與自我實現） vs. 防衛力量（求安全避焦慮）",
+    "v1": {
+      "stem": "馬斯洛（Maslow）指出，當學習者在嘗試新挑戰時，內心同時拉扯著「渴望探索成長的進取力量」與「害怕失敗受傷的防衛力量」。此時教師最該怎麼做？",
+      "correct": "營造心理安全感，降低防衛威脅並提供適度支持讓進取力量勝出",
+      "distractors": [
+        "刻意製造高壓恐懼讓學生不敢逃避",
+        "要求學生立刻停止探索以免遭受挫折",
+        "全面取消所有挑戰性的學習目標"
+      ]
+    },
+    "v2": {
+      "stem": "當學生全神貫注於創作或科學探索，感到無比喜悅、忘我且與世界深刻合一的短暫深刻時刻，馬斯洛稱之為何？",
+      "correct": "高峰經驗（Peak Experience）",
+      "distractors": [
+        "防衛機制（Defense Mechanism）",
+        "消弱暴衝（Extinction Burst）",
+        "機能固著（Functional Fixedness）"
+      ]
+    },
+    "explanation": "Maslow 認為成長發生於「進取力量（Progression）」勝過「防衛力量（Regression/Safety）」之際，且教育應讓學生有機會觸及全心投入的高峰經驗。",
+    "twinComparison": "增強威脅只會把學生推回防衛安全區；支持與信任才能喚起進取成長。",
+    "examTrap": "高峰經驗並非只有極少數聖人才有，一般人在深度投入與創造時亦可能體驗。"
+  },
+  {
+    "id": "PSY-109",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "Combs 知覺心理學與個人化原則（知→情→意）",
+    "twinPair": "情緒／個人化知覺（連結自我產生行動改變） vs. 純理性知覺（僅記住知識未改變態度）",
+    "v1": {
+      "stem": "Combs（1981）區分「知覺資訊」與「個人化意義」，認為教育要真正改變學生行為，必須促進哪一個轉化歷程？",
+      "correct": "將客觀知識轉化為與自我相關的個人化意義（由知轉情再轉意）",
+      "distractors": [
+        "只要不斷增加考試次數即可自動改變價值觀",
+        "徹底排除學生的個人感受以追求純理性記憶",
+        "僅透過背誦道德條文完成品格教育"
+      ]
+    },
+    "v2": {
+      "stem": "健康教育課學生都能背出「吸菸危害健康」的考題答案，卻仍在課後偷抽菸。Combs 會如何解釋這種知行落差？",
+      "correct": "這些知識僅停留在客觀理性層次，尚未內化為與自我相關的情感與價值意義",
+      "distractors": [
+        "學生一定尚未具備感覺登錄能力",
+        "代表課本文字字體太小導致外在認知負荷",
+        "說明行為改變只能靠電擊負懲罰"
+      ]
+    },
+    "explanation": "Combs 強調「知→情→意」：學生即使背熟資訊，若覺得「這跟我無關」，行為便不會改變；教學需協助學生將知識「個人化」。",
+    "twinComparison": "知識＝我背得出來；個人化意義＝我覺得這對我的生活很重要並願意去做。",
+    "examTrap": "看見「知行落差／學生背會了卻不做」時，可聯想到 Combs 的個人化意義觀點。"
+  },
+  {
+    "id": "PSY-110",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "Rogers《自由學習》（Freedom to Learn）原則",
+    "twinPair": "有意義的體驗學習（全人投入、自我評估） vs. 僵化灌輸學習（只動頭腦忽略情感）",
+    "v1": {
+      "stem": "羅傑斯（Carl Rogers）在《自由學習》中主張「當學習威脅自我的程度越低時，學習效果越好」。此觀點在教學上的具體意涵為何？",
+      "correct": "減少羞辱與過度批判，建立接納的教室氛圍，讓學生敢於試錯與自我檢視",
+      "distractors": [
+        "撤除所有教學評量與學習進度規劃",
+        "讓學生完全不必面對任何異議或回饋",
+        "改用隨機抽點斥責來提升專注力"
+      ]
+    },
+    "v2": {
+      "stem": "根據 Rogers 的學習原則，下列哪一項最接近「最持久且最具滲透力的學習」？",
+      "correct": "學習者主動參與、整合認知與情感的全人體驗式學習",
+      "distractors": [
+        "教師單向講授並要求原字背誦的機械式學習",
+        "僅為應付明天小考的考前臨時抱佛腳",
+        "只依賴外在獎懲驅動的被動順從"
+      ]
+    },
+    "explanation": "Rogers 提出人類天性具有學習潛能，當內容切合個人目的、外在威脅最小化且學習者能「自我啟動、全人參與、自我評估」時，學習最深刻持久。",
+    "twinComparison": "學習促進者（Facilitator）＝提供資源與心理安全；權威灌輸者＝掌控一切答案與評分。",
+    "examTrap": "Rogers 三條件：真誠一致（Genuineness）、無條件正向關懷（UPR）、同理心（Empathy）。"
+  },
+  {
+    "id": "PSY-111",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "人本主義與情意評量",
+    "concept": "直接道德教學與服務學習",
+    "twinPair": "直接取向（明確傳遞核心品德價值與示範） vs. 間接取向（價值澄清由學生自主探索）",
+    "v1": {
+      "stem": "學校推動學生實際走入社區陪伴長輩，並在事後透過團體反思寫作檢視「尊重、責任與公民關懷」，此結合行動與反思的品德教育方式稱為？",
+      "correct": "服務學習（Service Learning）",
+      "distractors": [
+        "古典制約嫌惡療法",
+        "標準化智力測驗",
+        "機械式精熟練習"
+      ]
+    },
+    "v2": {
+      "stem": "關於「直接道德教學」與「間接價值澄清法」的比較，下列敘述何者正確？",
+      "correct": "直接取向明確教導與示範社會共識的核心品德；間接取向重視學生自我覺察、選擇與價值建立歷程",
+      "distractors": [
+        "直接取向禁止教師以身作則進行任何身教",
+        "間接取向主張由教師直接宣布唯一的標準答案並強制背誦",
+        "兩者皆反對讓學生進行任何道德反思討論"
+      ]
+    },
+    "explanation": "品德教育兼重直接取向（教師身教示範、明確核心價值、實踐與鼓勵）與間接取向（價值澄清、兩難討論、服務學習反思）。",
+    "twinComparison": "直接取向＝明確傳達普世美德與行為示範；間接取向＝引導個人思辨並澄清自身價值。",
+    "examTrap": "別以為「服務學習」只是志工打掃，若缺少「課程連結與深度反思」，便稱不上完整的服務學習。"
+  },
+  {
+    "id": "PSY-112",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "人本主義與情意評量",
+    "concept": "開放教室七特徵與 Child（1973）／Beane（1986）批評",
+    "twinPair": "開放教室（彈性的混齡協同與自主探索） vs. 傳統批評（目標模糊、難評量、輕忽基礎學力）",
+    "v1": {
+      "stem": "學者 Beane（1986）檢討情意與人本教育在學校現場逐漸消退的四項原因，下列何者屬於其批評重點？",
+      "correct": "過度依賴模糊理念、缺乏明確教學與評量標準，易被視為「軟心腸卻缺乏嚴謹方法」",
+      "distractors": [
+        "學生天性討厭被尊重與接納",
+        "情意目標已被證明完全無法用任何觀察日誌輔助了解",
+        "神經科學證實情緒與學習記憶彼此完全獨立"
+      ]
+    },
+    "v2": {
+      "stem": "關於 1960–1970 年代英美興起的「開放教室」（Open Classroom），下列何者「不是」其典型特徵？",
+      "correct": "全班統一進度、使用單一固定教科書與標準化紙筆排名",
+      "distractors": [
+        "學生自主選擇學習活動與主題角落",
+        "打破教室隔間並採混齡編組或協同教學",
+        "重視診斷性回饋與學生自我評鑑"
+      ]
+    },
+    "explanation": "開放教室強調彈性空間、無固定教科書、個別化學習、混齡、協同教學與自我評量；但 Child（1973）與 Beane（1986）均批評人本與情意教育若忽略「硬頭腦（rigorous methods）」與基礎學力，容易難以持久推廣。",
+    "twinComparison": "Soft heart（溫柔關懷的初衷）必須搭配 Hard head（嚴謹有效的教學與評量設計）。",
+    "examTrap": "別將「開放教室」誤解為完全沒有結構與教師引導的放牛吃草。"
+  },
+  {
+    "id": "PSY-113",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "內在動機 vs. 外在動機與行為主義限制",
+    "twinPair": "內在動機（活動本身有趣有意義） vs. 外在動機（為獎賞分數或免罰）",
+    "v1": {
+      "stem": "從行為主義觀點提升學生學習動機，其主要優勢與潛在限制分別為何？",
+      "correct": "優勢為短期操作明確見效快；限制為易削弱內在興趣且獎勵撤除後行為易消弱",
+      "distractors": [
+        "優勢為永遠不需要任何外部資源；限制為短期內完全看不出任何行為改變",
+        "優勢為最能培養批判性哲學思辨；限制為過度強化學生的內在好奇心",
+        "優勢為完全免除個別差異；限制為違反所有神經傳導原則"
+      ]
+    },
+    "v2": {
+      "stem": "下列哪一位學生的學習動力最屬於「內在動機」（Intrinsic Motivation）？",
+      "correct": "小安因為著迷於解開推理謎題的成就感，週末主動去圖書館借邏輯書來看",
+      "distractors": [
+        "小傑只在媽媽答應「考滿分買新遊戲」時才肯翻開數學課本",
+        "小琪怕在班會上被公開點名懲罰才勉強交出閱讀心得",
+        "小宇為了湊齊集點卡換取飲料券而迅速亂寫學習單"
+      ]
+    },
+    "explanation": "行為主義（獎懲增強）能快速啟動低動機學生的參與（外在動機），但長期若未轉化為對學習本身的興趣與勝任感（內在動機），易產生依賴與過度辯證效應。",
+    "twinComparison": "為活動本身快樂而做＝內在動機；為報酬或逃避處罰而做＝外在動機。",
+    "examTrap": "外在獎勵並非絕對有害，對「原本完全缺乏興趣的枯燥任務」反倒能起啟動作用。"
+  },
+  {
+    "id": "PSY-114",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Bandura 自我效能四大來源辨析",
+    "twinPair": "精熟經驗（自己親自成功，影響最強） vs. 替代經驗（看見相似同儕成功）",
+    "v1": {
+      "stem": "在 Bandura 自我效能理論（Self-Efficacy Theory）的四個來源中，對提升學生「我做得到」的信心最具決定性影響的是哪一項？",
+      "correct": "親身成功的精熟經驗（Mastery Experiences）",
+      "distractors": [
+        "觀察相似同儕的替代經驗（Vicarious Experiences）",
+        "教師與家長的言語說服（Verbal Persuasion）",
+        "當下的生理與情緒狀態（Physiological & Emotional States）"
+      ]
+    },
+    "v2": {
+      "stem": "一位平時怕數學的女同學看到跟自己程度差不多的好友居然上台解出應用題，心想「她可以，說不定我也可以試試！」。這是透過哪一來源提升自我效能？",
+      "correct": "替代經驗（Vicarious Experiences）",
+      "distractors": [
+        "精熟經驗（Mastery Experiences）",
+        "言語說服（Verbal Persuasion）",
+        "生理狀態調節（Physiological Regulation）"
+      ]
+    },
+    "explanation": "Bandura 自我效能四來源強度依序常為：精熟經驗（親自成功最強）＞ 替代經驗（觀察相似楷模）＞ 言語說服（鼓勵打氣）＞ 生理情緒狀態（心跳平穩與否）。",
+    "twinComparison": "自己做成＝精熟經驗；看差不多的人做成＝替代經驗；聽老師加油＝言語說服。",
+    "examTrap": "考試常問「對一個極度挫折的學生，單純一直說加油（言語說服）不如先設計他能成功完成的小任務（精熟經驗）」。"
+  },
+  {
+    "id": "PSY-115",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Weiner 三向度歸因論與六大因素",
+    "twinPair": "努力／策略（內在、不穩定、可控） vs. 能力／天賦（內在、穩定、不可控）",
+    "v1": {
+      "stem": "在韋納（Weiner）的成敗歸因理論中，如果學生將考試失敗歸因於「我天生太笨沒天分（能力）」，在三個向度上的分類與情緒後果為何？",
+      "correct": "內在、穩定、不可控制；最易導致羞愧與習得無助感",
+      "distractors": [
+        "內在、不穩定、可控制；最能激發下次加倍努力",
+        "外在、不穩定、不可控制；容易覺得純粹倒楣",
+        "外在、穩定、可控制；最易感到放鬆自信"
+      ]
+    },
+    "v2": {
+      "stem": "「這次考不好是因為剛好碰到沒準備到的偏題，運氣真差。」這句歸因在 Weiner 三向度中屬於哪一組合？",
+      "correct": "外在、不穩定、不可控制",
+      "distractors": [
+        "內在、穩定、不可控制",
+        "內在、不穩定、可控制",
+        "外在、穩定、不可控制"
+      ]
+    },
+    "explanation": "Weiner 三向度：控制點（內在／外在）、穩定性（穩定／不穩定）、可控性（可控制／不可控制）。常見因素：「能力」＝內/穩/不可控；「努力」＝內/不穩/可控；「題目難度」＝外/穩/不可控；「運氣」＝外/不穩/不可控。",
+    "twinComparison": "歸因於「題目難」＝外在穩定不可控（無力改變）；歸因於「努力與策略」＝內在不穩可控（最具希望）。",
+    "examTrap": "穩定性影響「對未來成敗的預期」；控制點影響「自尊與情緒感受」。"
+  },
+  {
+    "id": "PSY-116",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "學習動機理論",
+    "concept": "Atkinson 成就動機理論（追求成功 vs. 逃避失敗）",
+    "twinPair": "高追求成功動機（偏好中等難度 50% 任務） vs. 高逃避失敗動機（偏好極易或極難任務）",
+    "v1": {
+      "stem": "根據 Atkinson 的成就動機理論，「逃避失敗動機大於追求成功動機」的學生，面對下列哪種難度的任務最傾向主動選擇？",
+      "correct": "極簡單（必勝不丟臉）或極困難（失敗可推給題目太難）的任務",
+      "distractors": [
+        "成功率約 50% 的中等挑戰性任務",
+        "完全沒有評量結果回饋的自由遊戲",
+        "需要公開與同儕競爭速度的高風險任務"
+      ]
+    },
+    "v2": {
+      "stem": "成就動機高（追求成功＞逃避失敗）的學生通常最喜愛哪一類型的挑戰任務？",
+      "correct": "成功率約 50%、具挑戰性但經努力有機會達成的中等難度任務",
+      "distractors": [
+        "閉著眼睛都能得滿分的極低難度任務",
+        "全世界只有少數專家能解開的極高難度任務",
+        "完全不具明確目標的隨機抽籤"
+      ]
+    },
+    "explanation": "Atkinson 指出追求成功傾向最強時落在成功率 P=0.5（中等難度）；而怕失敗的學生常透過選「超簡單」保證不輸，或選「超難」替失敗找台階。",
+    "twinComparison": "愛挑戰（追求成功）＝選中間 50%；怕丟臉（逃避失敗）＝選兩極端（極易／極難）。",
+    "examTrap": "看到「專挑不可能完成的超高難度任務」不一定是自信爆棚，反而可能是逃避失敗的自我保護。"
+  },
+  {
+    "id": "PSY-117",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "學習動機理論",
+    "concept": "Covington 自我價值論四類型與自我設限",
+    "twinPair": "過度努力者（高趨高避，怕輸又拚命讀） vs. 逃避失敗者（低趨高避，擺爛或自我設限）",
+    "v1": {
+      "stem": "一位學生每次段考前夕故意整晚打電動不複習，隔天考差後笑著跟同學說：「我根本沒讀書，如果我有讀一定考很好！」依 Covington 自我價值論，這屬於何種策略？",
+      "correct": "自我設限（Self-handicapping），屬低趨高避的「逃避失敗者」保護自尊策略",
+      "distractors": [
+        "精熟目標導向（Mastery Goal）的主動挑戰策略",
+        "高趨低避的「成功導向者」策略",
+        "內在動機驅動的自我實現策略"
+      ]
+    },
+    "v2": {
+      "stem": "依 Covington 自我價值論四象限，平時拚命讀書刷題但考前極度焦慮、深怕一旦考差就被認為「很努力還是很笨」的是哪一類學生？",
+      "correct": "過度努力者／過度奮鬥者（Overstrivers，高趨高避）",
+      "distractors": [
+        "成功導向者（Success-oriented，高趨低避）",
+        "逃避失敗者（Failure-avoiding，低趨高避）",
+        "接受失敗者（Failure-accepting，低趨低避）"
+      ]
+    },
+    "explanation": "Covington 四類型：成功導向（高趨低避）、過度努力（高趨高避，焦慮完美主義）、逃避失敗（低趨高避，自我設限保護面子）、接受失敗（低趨低避，習得無助）。",
+    "twinComparison": "努力卻焦慮＝過度努力者；故意不讀保面子＝逃避失敗者；徹底放棄不痛不癢＝接受失敗者。",
+    "examTrap": "自我設限的核心心理在於「寧可被說懶惰，也不願被證明愚笨」。"
+  },
+  {
+    "id": "PSY-118",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "Seligman 習得性無助感實驗與教學對策",
+    "twinPair": "習得性無助感（預期任何努力皆無效而放棄） vs. 單純懶惰（有能力但缺乏動機）",
+    "v1": {
+      "stem": "Seligman 在著名的電擊實驗中發現，曾暴露於「無法逃脫電擊」的狗，後來被移至只需跳過矮欄就能逃脫的環境時，卻只趴在原地哀鳴不再嘗試。此現象稱為何？",
+      "correct": "習得性無助感（Learned Helplessness）",
+      "distractors": [
+        "刺激類化（Stimulus Generalization）",
+        "自我效能感（Self-Efficacy）",
+        "比馬龍效應（Pygmalion Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "教師要協助已陷入習得性無助感的學生重拾信心，最優先有效的介入組合為何？",
+      "correct": "提供可控制的小成功任務，搭配歸因再訓練（引導連結「努力與策略」）",
+      "distractors": [
+        "持續給予高難度測驗促使其面對現實",
+        "在全班面前比較分數以激發羞恥心",
+        "只讚美學生「你天生很聰明」而不談方法"
+      ]
+    },
+    "explanation": "當學習者長期經驗「努力與結果毫無關聯」時，會形成「再怎麼做也沒用」的無助信念；破解關鍵在於設計能親身掌控的小成功，並將成功歸因於策略與努力。",
+    "twinComparison": "習得無助者「不是懶，是真心相信努力改變不了結果」。",
+    "examTrap": "長期將失敗歸因於「內在、穩定、不可控（能力差）」最容易誘發習得無助。"
+  },
+  {
+    "id": "PSY-119",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "學習動機理論",
+    "concept": "比馬龍效應／羅森塔爾效應（1968）四機制",
+    "twinPair": "比馬龍效應（高期待引發正向自我應驗） vs. 負向標籤效應（低期待壓抑潛能）",
+    "v1": {
+      "stem": "Rosenthal 與 Jacobson（1968）隨機抽取學生並告訴老師他們是「即將爆發潛力的資優生」，學期末這批學生的表現果然顯著進步。此現象稱為？",
+      "correct": "比馬龍效應／自我應驗預言（Pygmalion Effect / Self-fulfilling Prophecy）",
+      "distractors": [
+        "霍桑效應（Hawthorne Effect）",
+        "過度辯證效應（Overjustification Effect）",
+        "初始效應（Primacy Effect）"
+      ]
+    },
+    "v2": {
+      "stem": "教師的正向期待通常透過哪四個日常教學微行為（Rosenthal 四因素）實際影響學生表現？",
+      "correct": "更溫暖的氣氛、更豐富的教材投入、更多的發言互動機會、更具體細緻的回饋",
+      "distractors": [
+        "直接幫學生寫考卷、降低評量標準、減少互動、避免給予修正",
+        "加重罰寫份量、取消下課休息、公開排名、限制發問",
+        "完全依賴家長補習而不介入班級教學"
+      ]
+    },
+    "explanation": "比馬龍效應並非神秘心電感應，而是教師透過「氣氛、輸入（教材）、輸出（回應機會）、回饋」四個管道的差異互動，實際拉升學生學習成效。",
+    "twinComparison": "比馬龍＝期待越高給的鷹架與機會越多；戈倫效應（Golem Effect）＝低期待導致表現下滑。",
+    "examTrap": "考題常將「比馬龍效應（教師期待）」與「霍桑效應（受試者知覺被關注而改變表現）」混淆。"
+  },
+  {
+    "id": "PSY-120",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "智力研究取向：1960s 歸納／因素分析 vs. 1990s 演繹／認知",
+    "twinPair": "因素分析取向（心理計量，拆解能力維度） vs. 認知取向（剖析訊息處理歷程）",
+    "v1": {
+      "stem": "相較於 1960 年代以前盛行的「心理計量／因素分析取向」（如 Spearman、Thurstone），1990 年代以降當代智力研究（如 Sternberg）的典範轉移為何？",
+      "correct": "從測量能力結果與結構因素，轉向探討智力背後的認知訊息處理歷程與環境適應",
+      "distractors": [
+        "重新回歸測量頭圍大小與感官反應速度",
+        "主張完全排除任何後天教育環境的影響",
+        "宣稱人類智力只剩單一不可拆分的生理反射"
+      ]
+    },
+    "v2": {
+      "stem": "下列哪一學者的理論最明確代表從「靜態測驗結果」跨越到「認知歷程與多元適應」的當代智力觀？",
+      "correct": "史登伯格（Sternberg）智力三元論",
+      "distractors": [
+        "高爾頓（Galton）生理計量測驗",
+        "皮亞傑（Piaget）感覺動作循環反應",
+        "華生（Watson）古典制約"
+      ]
+    },
+    "explanation": "早期心理計量（歸納法＋因素分析）致力回答「智力有幾種因素」；當代認知取向（演繹法）則進一步追問「人是如何思考、規劃與適應環境」。",
+    "twinComparison": "因素分析看靜態分數相關（G/S、群因）；認知取向看動態思考歷程（後設成分、實踐適應）。",
+    "examTrap": "別把 Galton（感官靈敏度生理計量）歸為當代認知取向。"
+  },
+  {
+    "id": "PSY-121",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Thurstone 智力群因論（PMAT 七種基本心理能力）",
+    "twinPair": "Thurstone 群因論（7 種平行基本心理能力） vs. Spearman 二因論（單一核心 G 因素主導）",
+    "v1": {
+      "stem": "塞斯通（Thurstone）以因素分析提出智力群因論（PMAT），主張智力由哪七種彼此相對獨立的基本心理能力組成？",
+      "correct": "語文理解、語詞流暢、數字計算、空間關係、記憶、知覺速度、推理",
+      "distractors": [
+        "音樂、肢體動覺、人際、內省、自然觀察、存在、靈性",
+        "組合智力、經驗智力、實用智力",
+        "流體智力、晶體智力"
+      ]
+    },
+    "v2": {
+      "stem": "塞斯通（Thurstone）與斯皮爾曼（Spearman）關於智力結構的核心爭論為何？",
+      "correct": "Thurstone 反對單一普遍 G 因素能概括一切，主張由多種平等群因構成智力",
+      "distractors": [
+        "Thurstone 認為智力完全無法透過任何心理測驗測量",
+        "Spearman 認為語文與空間完全無關且不存在共通能力",
+        "兩者皆反對使用統計學的因素分析法"
+      ]
+    },
+    "explanation": "Thurstone PMAT 七大基本能力：V（語文理解）、W（語詞流暢）、N（數字）、S（空間）、M（記憶）、P（知覺速度）、R（推理）。",
+    "twinComparison": "Spearman＝一顆核心大太陽（G）；Thurstone＝七顆並列行星（V/W/N/S/M/P/R）。",
+    "examTrap": "別把 Thurstone 的「七種基本心理能力」與 Gardner 的「八大多元智能」混淆。"
+  },
+  {
+    "id": "PSY-122",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Gottesman（1963）反應範圍（Reaction Range／遺傳限）",
+    "twinPair": "遺傳決定潛能區間（上限與下限） vs. 環境決定實際落點（區間內高或低）",
+    "v1": {
+      "stem": "依據 Gottesman（1963）提出的「反應範圍」（Reaction Range，又稱遺傳限）概念，遺傳與環境如何共同決定個體的智力發展？",
+      "correct": "遺傳設定智力發展的可能範圍上限與下限，環境決定個體實際落在該範圍的哪一位置",
+      "distractors": [
+        "遺傳決定 100% 最終智商分數，後天教育毫無作用",
+        "環境只要夠豐富，任何人都能無限突破生物極限成為諾貝爾獎得主",
+        "遺傳只在嬰兒期起作用，成年後完全只剩環境影響"
+      ]
+    },
+    "v2": {
+      "stem": "「反應範圍」概念帶給教育工作者最重要的正向啟示為何？",
+      "correct": "雖然個體先天潛能有差異，但優質教育環境能大幅協助學生趨近其潛能上限",
+      "distractors": [
+        "學生智商一旦於幼兒期測得即不需提供任何差異化教學",
+        "弱勢背景學生即使獲得優質資源也無法改善認知表現",
+        "教師應該放棄培養學生的後設認知與學習策略"
+      ]
+    },
+    "explanation": "Gottesman 反應範圍說明基因賦予的是「區間」而非單一點數；因此相同基因型在貧乏 vs. 豐富環境下的最終智力表現可相差數十點。",
+    "twinComparison": "基因給「橡皮筋的長度範圍」；環境決定「這條橡皮筋實際被拉多長」。",
+    "examTrap": "遺傳與環境是「交互作用」關係，而非單純零和對立。"
+  },
+  {
+    "id": "PSY-123",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "智力測驗史：Galton 生理計量 vs. Binet-Simon 心理年齡",
+    "twinPair": "Galton（感官靈敏度／反應速度，效度低） vs. Binet-Simon（複雜認知與心理年齡 MA）",
+    "v1": {
+      "stem": "1905 年法國學者比奈（Binet）與西蒙（Simon）編製世界第一套實用的近代智力測驗，其最初的教育目的為何？",
+      "correct": "篩選出需要特殊教育與補救教學協助的學童，以提供合適支持",
+      "distractors": [
+        "替成年軍官進行高空飛行反應篩選",
+        "依據遺傳血統將貴族與平民學生永久隔離",
+        "測量學生的視力鋭度與手指握力"
+      ]
+    },
+    "v2": {
+      "stem": "早期高爾頓（Galton）試圖以「聽覺敏銳度、握力與反應速度」衡量智力，後來被 Binet 取代的主要原因為何？",
+      "correct": "單純生理感官指標與學校高層思考學習表現的相關極低",
+      "distractors": [
+        "因為當時沒有任何計時工具可以測量反應速度",
+        "因為感官靈敏度與智力呈現完美的 -1.00 負相關",
+        "因為 Binet 改用星座與筆跡預測學業成就"
+      ]
+    },
+    "explanation": "智力測驗史演進：Galton 生理計量（失敗但開啟測量觀念）→ Binet-Simon 心理年齡 MA（轉向判斷推理等複雜心智）→ Terman 比率 IQ → Wechsler 離差 IQ。",
+    "twinComparison": "Galton 測身體感覺敏銳；Binet 測語文理解、記憶與邏輯判斷。",
+    "examTrap": "Binet 當初反對把智力視為固定不變的單一標籤，主張可用教育改善。"
+  },
+  {
+    "id": "PSY-124",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Terman 斯比量表與比率智商（Ratio IQ）計算",
+    "twinPair": "比率智商（MA ÷ CA × 100，成人不適用） vs. 離差智商（同齡常態分布標準差換算）",
+    "v1": {
+      "stem": "依 Terman 斯比量表的比率智商公式（IQ = MA / CA × 100），某實際年齡為 8 歲 2 個月的兒童，測得心理年齡為 9 歲 0 個月，其比率智商約為多少？",
+      "correct": "110",
+      "distractors": [
+        "91",
+        "100",
+        "120"
+      ]
+    },
+    "v2": {
+      "stem": "比率智商（MA / CA × 100）在成人階段會失效的最核心數學原因為何？",
+      "correct": "實際年齡（CA）持續增長，但心理年齡（MA）在青年後趨於平緩，會導致成人智商隨年齡虛假下降",
+      "distractors": [
+        "因為成人無法理解文字題目",
+        "因為成人大腦完全失去所有記憶功能",
+        "因為分母 CA 只能使用公分做單位"
+      ]
+    },
+    "explanation": "計算時須先將歲數換算為「月」：CA = 8×12+2 = 98 個月，MA = 9×12 = 108 個月，IQ = (108 ÷ 98) × 100 ≈ 110.2（約 110）。比率 IQ 因不適用成人，後來被 Wechsler 離差 IQ 取代。",
+    "twinComparison": "MA 高於 CA＝IQ > 100；計算務必先統一換算為月數再相除。",
+    "examTrap": "常犯錯誤是直接用小數「8.2」去除以「9.0」，忘了 1 年有 12 個月！"
+  },
+  {
+    "id": "PSY-125",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "魏氏離差智商常態分布比例",
+    "twinPair": "±1 SD（68% 中間多數） vs. ±2 SD（95%，極端高或低各約 2%–2.5%）",
+    "v1": {
+      "stem": "在魏氏智力測驗（平均數 100、標準差 15）的常態分布中，智商介於 70 至 130 分之間（±2 個標準差）約占同年齡人口的多少比例？",
+      "correct": "約 95%",
+      "distractors": [
+        "約 50%",
+        "約 68%",
+        "約 25%"
+      ]
+    },
+    "v2": {
+      "stem": "若學校定義資優鑑定初篩或智力功能顯著低落標準落在平均數加減 2 個標準差以外（IQ ≥ 130 或 IQ ≤ 70），在理想常態分布下各端約占多少比例？",
+      "correct": "各端約 2% 至 2.3%（極少數族群）",
+      "distractors": [
+        "各端約 16%",
+        "各端約 34%",
+        "各端約 50%"
+      ]
+    },
+    "explanation": "標準常態分布口訣：±1 SD（IQ 85–115）約占 68%；±2 SD（IQ 70–130）約占 95%；±2 SD 以外各尾端約占 2.28%（≈ 2%）。",
+    "twinComparison": "85–115（±1 SD）＝68%；70–130（±2 SD）＝95%。",
+    "examTrap": "別把「超過 +2 SD 的單側比例（~2.3%）」與「±2 SD 以外雙側總和（~4.6%）」混淆。"
+  },
+  {
+    "id": "PSY-126",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "智力測驗發展趨勢（非語文／社會適應／分常模）",
+    "twinPair": "文化公平與非語文測驗 vs. 單一語文紙筆測驗（易受社經背景干擾）",
+    "v1": {
+      "stem": "當代智力測驗編製的重要發展趨勢之一，是增加非語文圖形推理、動作操作與社會適應行為評量。這最主要想解決哪一項舊有測驗限制？",
+      "correct": "降低語文能力、文化背景與社經階層對測驗結果的偏差干擾",
+      "distractors": [
+        "讓測驗時間拉長至每週考一次",
+        "取消對所有受測者的施測隱私保護",
+        "使測驗完全無法區分認知發展困難"
+      ]
+    },
+    "v2": {
+      "stem": "在評估弱勢社經家庭或跨文化背景學童的潛能時，採用「瑞文氏標準圖形推理測驗」（SPM）的主要優勢為何？",
+      "correct": "屬非語文類流體智力測驗，能減少語言差異造成的評量不公",
+      "distractors": [
+        "完全只測量學生的英語單字背誦量",
+        "需要受試者具備大學程度的專業知識",
+        "可直接取代學業國語文成就測驗"
+      ]
+    },
+    "explanation": "近代智力測驗趨勢包含：從單一總分轉向多元分測驗、從純語文擴及非語文與動作操作、納入社會適應行為、建立分年齡與跨文化常模。",
+    "twinComparison": "語文成就高＝可能反映家庭資源豐富；非語文圖形推理＝更接近流體認知潛能。",
+    "examTrap": "別誤以為非語文測驗就代表「零文化影響」，只是大幅降低語言障礙。"
+  },
+  {
+    "id": "PSY-127",
+    "subject": "PSY",
+    "difficulty": "ADVANCED",
+    "domain": "個別差異",
+    "concept": "Bernstein 匱乏假說（精緻碼 vs. 限制碼）",
+    "twinPair": "精緻碼（語法完整、脈絡獨立，利學校讀寫） vs. 限制碼（簡短口語、高度依賴現場脈絡）",
+    "v1": {
+      "stem": "英國社會語言學者 Bernstein（1960s）指出，不同社經背景家庭的語言互動模式差異會影響學業表現，其中「句法較簡短、省略主詞、高度依賴當下情境默契才能懂」的語言稱為？",
+      "correct": "限制碼（Restricted Code）",
+      "distractors": [
+        "精緻碼（Elaborated Code）",
+        "雙碼編碼（Dual Coding）",
+        "後設語言碼（Metalinguistic Code）"
+      ]
+    },
+    "v2": {
+      "stem": "面對習慣使用「限制碼」的弱勢家庭學生，教師在課堂上最適合如何引導以彌補學校學術語言落差？",
+      "correct": "尊重其日常語言文化，同時透過鷹架示範與完整句型表達練習逐步銜接精緻碼",
+      "distractors": [
+        "直接禁止學生在教室使用任何日常口語並給予扣分",
+        "認定學生先天語言腦區有不可逆缺陷而降低一切期望",
+        "完全取消寫作與邏輯說明的教學活動"
+      ]
+    },
+    "explanation": "Bernstein 區分精緻碼（文法結構嚴謹、語意獨立明確，較貼近學校教科書與寫作）與限制碼（親密社群日常簡短溝通，依賴脈絡）。",
+    "twinComparison": "中產學校常見＝精緻碼；日常熟人簡短對話＝限制碼。限制碼並非「低等」，只是與學校書面語碼存在落差。",
+    "examTrap": "不要誤選「雙碼理論（Paivio 的語文＋心像記憶）」。"
+  },
+  {
+    "id": "PSY-128",
+    "subject": "PSY",
+    "difficulty": "BASIC",
+    "domain": "個別差異",
+    "concept": "Maccoby 性別差異現象與 Dunn & Dunn / VARK 學習風格",
+    "twinPair": "組間平均差異微小 vs. 組內個別差異遠大於組間差異",
+    "v1": {
+      "stem": "依據 Maccoby（1966）與後續心理學對性別差異的綜合研究，在中小學階段呈現「女生平均略優於男生」的能力，以及「組內差異與組間差異」的正確觀點為何？",
+      "correct": "平均上女生語文略優、男生空間略優，但同性別內部的個別差異遠大於男女兩組平均差異",
+      "distractors": [
+        "所有男生的數學能力都必定高於所有女生",
+        "學習障礙的男女盛行率在國小階段完全相等",
+        "性別差異足以作為禁止女生選讀理工科系的科學依據"
+      ]
+    },
+    "v2": {
+      "stem": "依據 Dunn & Dunn 學習風格模式與 VARK 模型，下列哪一項教學原則最正確？",
+      "correct": "彈性結合環境、情緒、社會、生理與多元感官（視聽讀寫動）管道，避免給學生貼單一固定標籤",
+      "distractors": [
+        "測出學生是聽覺型後，永久禁止他看任何圖表與課本",
+        "只要教室調成冰冷低溫就一定能提升所有人的記憶力",
+        "VARK 證實人類大腦只能同時處理一種感官訊息"
+      ]
+    },
+    "explanation": "性別研究提醒：男女平均數雖在語文（女略優）、空間（男略優）或學習障礙比例（男多於女）有所差異，但「組內差異＞＞組間差異」，不可刻板化；學習風格（Dunn & Dunn 五刺激、VARK）亦應作為教學多元呈現的靈感，而非限制學生的固定標籤。",
+    "twinComparison": "Maccoby 強調勿用平均數抹殺個體；學習風格應做「多元表徵入口」而非「貼標籤限縮」。",
+    "examTrap": "當代教育心理學強調「沒有證據支持單一風格配對教學（meshing hypothesis）必然大幅提高成績」，因此多元表徵才是最佳實務。"
+  }
+]
