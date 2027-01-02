@@ -1,162 +1,95 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-theme="auto">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>互動診斷前測小遊戲｜分科模組化題庫</title>
+  <title>教檢互動診斷前測｜跨科多選組卷與弱點分析</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f6f7f9;
       --surface: #ffffff;
-      --ink: #0f172a;
-      --ink-muted: #475569;
-      --ink-light: #64748b;
-      --border: #e2e8f0;
+      --surface-soft: #f8fafc;
+      --surface-muted: #f1f5f9;
+      --ink: #111827;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --border: #e5e7eb;
       --border-strong: #cbd5e1;
       --primary: #0f766e;
-      --primary-soft: #ccfbf1;
+      --primary-hover: #0d5e58;
+      --primary-soft: #f0fdfa;
+      --primary-border: #99f6e4;
       --emerald: #059669;
-      --rose: #e11d48;
-      --amber: #d97706;
-      --radius-lg: 16px;
-      --surface-alt: #f1f5f9;
-      --surface-soft: #f8fafc;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --rose: #be123c;
+      --rose-soft: #fff1f2;
+      --rose-border: #fecdd3;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
     }
 
     html[data-theme="dark"] {
       color-scheme: dark;
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --surface-alt: #0f172a;
-      --surface-soft: #162032;
+      --bg: #0c111d;
+      --surface: #141c2e;
+      --surface-soft: #1a2438;
+      --surface-muted: #1f2b42;
       --ink: #f1f5f9;
-      --ink-muted: #cbd5e1;
-      --ink-light: #94a3b8;
-      --border: #334155;
-      --border-strong: #475569;
+      --ink-secondary: #cbd5e1;
+      --ink-muted: #94a3b8;
+      --border: #26334d;
+      --border-strong: #364766;
       --primary: #14b8a6;
-      --primary-soft: rgba(20, 184, 166, 0.18);
-      --emerald: #10b981;
+      --primary-hover: #2dd4bf;
+      --primary-soft: rgba(20, 184, 166, 0.12);
+      --primary-border: rgba(45, 212, 191, 0.35);
+      --emerald: #34d399;
+      --emerald-soft: rgba(16, 185, 129, 0.12);
+      --emerald-border: rgba(52, 211, 153, 0.32);
+      --amber: #fbbf24;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --amber-border: rgba(251, 191, 36, 0.32);
       --rose: #fb7185;
-      --amber: #f59e0b;
+      --rose-soft: rgba(244, 63, 94, 0.12);
+      --rose-border: rgba(251, 113, 133, 0.32);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
     }
 
     @media (prefers-color-scheme: dark) {
       html[data-theme="auto"] {
         color-scheme: dark;
-        --bg: #0f172a;
-        --surface: #1e293b;
-        --surface-alt: #0f172a;
-        --surface-soft: #162032;
+        --bg: #0c111d;
+        --surface: #141c2e;
+        --surface-soft: #1a2438;
+        --surface-muted: #1f2b42;
         --ink: #f1f5f9;
-        --ink-muted: #cbd5e1;
-        --ink-light: #94a3b8;
-        --border: #334155;
-        --border-strong: #475569;
+        --ink-secondary: #cbd5e1;
+        --ink-muted: #94a3b8;
+        --border: #26334d;
+        --border-strong: #364766;
         --primary: #14b8a6;
-        --primary-soft: rgba(20, 184, 166, 0.18);
-        --emerald: #10b981;
+        --primary-hover: #2dd4bf;
+        --primary-soft: rgba(20, 184, 166, 0.12);
+        --primary-border: rgba(45, 212, 191, 0.35);
+        --emerald: #34d399;
+        --emerald-soft: rgba(16, 185, 129, 0.12);
+        --emerald-border: rgba(52, 211, 153, 0.32);
+        --amber: #fbbf24;
+        --amber-soft: rgba(245, 158, 11, 0.12);
+        --amber-border: rgba(251, 191, 36, 0.32);
         --rose: #fb7185;
-        --amber: #f59e0b;
+        --rose-soft: rgba(244, 63, 94, 0.12);
+        --rose-border: rgba(251, 113, 133, 0.32);
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+        --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
       }
-    }
-
-    html[data-theme="dark"] .bg-white { background-color: var(--surface) !important; }
-    html[data-theme="dark"] .bg-slate-50 { background-color: var(--surface-soft) !important; }
-    html[data-theme="dark"] .bg-slate-100 { background-color: #334155 !important; }
-    html[data-theme="dark"] .border-slate-200 { border-color: var(--border) !important; }
-    html[data-theme="dark"] .border-slate-100 { border-color: var(--border) !important; }
-    html[data-theme="dark"] .text-slate-900 { color: #f8fafc !important; }
-    html[data-theme="dark"] .text-slate-800 { color: #e2e8f0 !important; }
-    html[data-theme="dark"] .text-slate-700 { color: #cbd5e1 !important; }
-    html[data-theme="dark"] .text-slate-600 { color: #cbd5e1 !important; }
-    html[data-theme="dark"] .text-slate-500 { color: #94a3b8 !important; }
-    html[data-theme="dark"] .text-slate-400 { color: #94a3b8 !important; }
-    html[data-theme="dark"] .segmented-tabs { background: var(--surface-alt); }
-    html[data-theme="dark"] .opt-key { background: #334155; color: #e2e8f0; }
-    html[data-theme="dark"] .opt-btn:hover:not(:disabled) { background: rgba(20, 184, 166, 0.14); }
-    html[data-theme="dark"] .btn:hover:not(:disabled) { background: #334155; }
-    html[data-theme="dark"] .exam-submit-bar { background: rgba(225, 29, 72, 0.16); border-color: rgba(251, 113, 133, 0.45); color: #fecdd3; }
-    html[data-theme="dark"] select.domain-select { background: var(--surface-soft); color: var(--ink); border-color: var(--border-strong); }
-    html[data-theme="dark"] .bg-amber-50 { background-color: rgba(217, 119, 6, 0.14) !important; }
-    html[data-theme="dark"] .border-amber-200 { border-color: rgba(245, 158, 11, 0.4) !important; }
-    html[data-theme="dark"] .text-amber-800,
-    html[data-theme="dark"] .text-amber-900 { color: #fde68a !important; }
-    html[data-theme="dark"] .bg-rose-50 { background-color: rgba(225, 29, 72, 0.14) !important; }
-    html[data-theme="dark"] .border-rose-200 { border-color: rgba(251, 113, 133, 0.4) !important; }
-    html[data-theme="dark"] .text-rose-700,
-    html[data-theme="dark"] .text-rose-900,
-    html[data-theme="dark"] .text-rose-950 { color: #fecdd3 !important; }
-    html[data-theme="dark"] .bg-emerald-50 { background-color: rgba(5, 150, 105, 0.16) !important; }
-    html[data-theme="dark"] .border-emerald-200 { border-color: rgba(16, 185, 129, 0.4) !important; }
-    html[data-theme="dark"] .text-emerald-700,
-    html[data-theme="dark"] .text-emerald-800 { color: #a7f3d0 !important; }
-    html[data-theme="dark"] .bg-teal-50 { background-color: rgba(20, 184, 166, 0.16) !important; }
-    html[data-theme="dark"] .border-teal-200 { border-color: rgba(20, 184, 166, 0.4) !important; }
-    html[data-theme="dark"] .text-teal-700,
-    html[data-theme="dark"] .text-teal-800 { color: #99f6e4 !important; }
-    html[data-theme="dark"] .bg-indigo-50 { background-color: rgba(99, 102, 241, 0.16) !important; }
-    html[data-theme="dark"] .border-indigo-200 { border-color: rgba(129, 140, 248, 0.4) !important; }
-    html[data-theme="dark"] .text-indigo-700 { color: #c7d2fe !important; }
-    html[data-theme="dark"] .bg-sky-50 { background-color: rgba(14, 165, 233, 0.16) !important; }
-    html[data-theme="dark"] .border-sky-200 { border-color: rgba(56, 189, 248, 0.4) !important; }
-    html[data-theme="dark"] .text-sky-700 { color: #bae6fd !important; }
-    html[data-theme="dark"] .bg-purple-50 { background-color: rgba(168, 85, 247, 0.16) !important; }
-    html[data-theme="dark"] .border-purple-200 { border-color: rgba(192, 132, 252, 0.4) !important; }
-    html[data-theme="dark"] .text-purple-700 { color: #e9d5ff !important; }
-    html[data-theme="dark"] .bg-pink-50 { background-color: rgba(236, 72, 153, 0.16) !important; }
-    html[data-theme="dark"] .border-pink-200 { border-color: rgba(244, 114, 182, 0.4) !important; }
-    html[data-theme="dark"] .text-pink-700 { color: #fbcfe8 !important; }
-
-    @media (prefers-color-scheme: dark) {
-      html[data-theme="auto"] .bg-white { background-color: var(--surface) !important; }
-      html[data-theme="auto"] .bg-slate-50 { background-color: var(--surface-soft) !important; }
-      html[data-theme="auto"] .bg-slate-100 { background-color: #334155 !important; }
-      html[data-theme="auto"] .border-slate-200 { border-color: var(--border) !important; }
-      html[data-theme="auto"] .border-slate-100 { border-color: var(--border) !important; }
-      html[data-theme="auto"] .text-slate-900 { color: #f8fafc !important; }
-      html[data-theme="auto"] .text-slate-800 { color: #e2e8f0 !important; }
-      html[data-theme="auto"] .text-slate-700 { color: #cbd5e1 !important; }
-      html[data-theme="auto"] .text-slate-600 { color: #cbd5e1 !important; }
-      html[data-theme="auto"] .text-slate-500 { color: #94a3b8 !important; }
-      html[data-theme="auto"] .text-slate-400 { color: #94a3b8 !important; }
-      html[data-theme="auto"] .segmented-tabs { background: var(--surface-alt); }
-      html[data-theme="auto"] .opt-key { background: #334155; color: #e2e8f0; }
-      html[data-theme="auto"] .opt-btn:hover:not(:disabled) { background: rgba(20, 184, 166, 0.14); }
-      html[data-theme="auto"] .btn:hover:not(:disabled) { background: #334155; }
-      html[data-theme="auto"] .exam-submit-bar { background: rgba(225, 29, 72, 0.16); border-color: rgba(251, 113, 133, 0.45); color: #fecdd3; }
-      html[data-theme="auto"] select.domain-select { background: var(--surface-soft); color: var(--ink); border-color: var(--border-strong); }
-      html[data-theme="auto"] .bg-amber-50 { background-color: rgba(217, 119, 6, 0.14) !important; }
-      html[data-theme="auto"] .border-amber-200 { border-color: rgba(245, 158, 11, 0.4) !important; }
-      html[data-theme="auto"] .text-amber-800,
-      html[data-theme="auto"] .text-amber-900 { color: #fde68a !important; }
-      html[data-theme="auto"] .bg-rose-50 { background-color: rgba(225, 29, 72, 0.14) !important; }
-      html[data-theme="auto"] .border-rose-200 { border-color: rgba(251, 113, 133, 0.4) !important; }
-      html[data-theme="auto"] .text-rose-700,
-      html[data-theme="auto"] .text-rose-900,
-      html[data-theme="auto"] .text-rose-950 { color: #fecdd3 !important; }
-      html[data-theme="auto"] .bg-emerald-50 { background-color: rgba(5, 150, 105, 0.16) !important; }
-      html[data-theme="auto"] .border-emerald-200 { border-color: rgba(16, 185, 129, 0.4) !important; }
-      html[data-theme="auto"] .text-emerald-700,
-      html[data-theme="auto"] .text-emerald-800 { color: #a7f3d0 !important; }
-      html[data-theme="auto"] .bg-teal-50 { background-color: rgba(20, 184, 166, 0.16) !important; }
-      html[data-theme="auto"] .border-teal-200 { border-color: rgba(20, 184, 166, 0.4) !important; }
-      html[data-theme="auto"] .text-teal-700,
-      html[data-theme="auto"] .text-teal-800 { color: #99f6e4 !important; }
-      html[data-theme="auto"] .bg-indigo-50 { background-color: rgba(99, 102, 241, 0.16) !important; }
-      html[data-theme="auto"] .border-indigo-200 { border-color: rgba(129, 140, 248, 0.4) !important; }
-      html[data-theme="auto"] .text-indigo-700 { color: #c7d2fe !important; }
-      html[data-theme="auto"] .bg-sky-50 { background-color: rgba(14, 165, 233, 0.16) !important; }
-      html[data-theme="auto"] .border-sky-200 { border-color: rgba(56, 189, 248, 0.4) !important; }
-      html[data-theme="auto"] .text-sky-700 { color: #bae6fd !important; }
-      html[data-theme="auto"] .bg-purple-50 { background-color: rgba(168, 85, 247, 0.16) !important; }
-      html[data-theme="auto"] .border-purple-200 { border-color: rgba(192, 132, 252, 0.4) !important; }
-      html[data-theme="auto"] .text-purple-700 { color: #e9d5ff !important; }
-      html[data-theme="auto"] .bg-pink-50 { background-color: rgba(236, 72, 153, 0.16) !important; }
-      html[data-theme="auto"] .border-pink-200 { border-color: rgba(244, 114, 182, 0.4) !important; }
-      html[data-theme="auto"] .text-pink-700 { color: #fbcfe8 !important; }
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -164,573 +97,712 @@
     html, body {
       margin: 0;
       padding: 0;
-      max-width: 100%;
-      overflow-x: hidden;
-      font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--ink);
+      font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
-    .app-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 16px;
-    }
-
-    .control-block {
+    .surface-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
     }
 
-    .segmented-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      background: #f1f5f9;
-      padding: 4px;
-      border-radius: 12px;
-    }
-
-    .tab-btn {
-      flex: 1 1 auto;
-      padding: 8px 12px;
-      border-radius: 9px;
-      border: none;
-      background: transparent;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--ink-muted);
-      cursor: pointer;
-      transition: all 0.15s ease;
-      text-align: center;
-    }
-
-    .tab-btn.active {
-      background: var(--surface);
-      color: var(--primary);
-      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
-    }
-
-    .tab-btn:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-      text-decoration: line-through;
-    }
-
-    .mode-switch-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .mode-chip {
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--ink-muted);
-      cursor: pointer;
-      transition: all 0.14s ease;
-    }
-
-    .mode-chip.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
-
-    .mode-chip.active.exam-active {
-      background: #be123c;
-      border-color: #be123c;
-      color: #fff;
-    }
-
-    .domain-select {
-      padding: 5px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--ink);
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .exam-submit-bar {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding: 12px 16px;
-      border-radius: 12px;
-      background: #fff1f2;
-      border: 1px solid #fda4af;
-      color: #881337;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .exam-submit-bar.show { display: flex; }
-
-    .btn {
+    .btn-base {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 7px 13px;
+      padding: 8px 14px;
       border-radius: 10px;
       border: 1px solid var(--border-strong);
       background: var(--surface);
       color: var(--ink);
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
-      transition: all 0.14s ease;
+      transition: all 0.15s ease;
+      white-space: nowrap;
     }
-
-    .btn:hover:not(:disabled) { background: #f1f5f9; }
-    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-base:hover:not(:disabled) {
+      background: var(--surface-muted);
+      border-color: var(--ink-muted);
+    }
+    .btn-base:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
 
     .btn-primary {
       background: var(--primary);
       border-color: var(--primary);
-      color: #fff;
+      color: #ffffff;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
     }
 
-    .btn-primary:hover:not(:disabled) { background: #115e59; }
-
-    .btn-rose {
-      background: var(--rose);
-      border-color: var(--rose);
-      color: #fff;
+    .btn-danger-soft {
+      background: var(--rose-soft);
+      border-color: var(--rose-border);
+      color: var(--rose);
+    }
+    .btn-danger-soft:hover:not(:disabled) {
+      filter: brightness(0.97);
     }
 
-    .btn-rose:hover:not(:disabled) { background: #be123c; }
-
-    .btn-soft-rose {
-      background: #fff1f2;
-      border-color: #fecdd3;
-      color: #be123c;
+    .btn-amber-soft {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber);
     }
 
-    .btn-soft-amber {
-      background: #fffbeb;
-      border-color: #fde68a;
-      color: #b45309;
+    .btn-ghost {
+      border-color: transparent;
+      background: transparent;
+      color: var(--ink-secondary);
     }
-
-    .nav-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
-      gap: 6px;
-      width: 100%;
-    }
-
-    .nav-dot {
-      height: 36px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--ink-muted);
-      cursor: pointer;
-      position: relative;
-      transition: all 0.12s ease;
-    }
-
-    .nav-dot.current {
-      outline: 2px solid var(--primary);
-      outline-offset: 1px;
-    }
-
-    .nav-dot.correct {
-      background: #d1fae5;
-      border-color: #34d399;
-      color: #065f46;
-    }
-
-    .nav-dot.wrong {
-      background: #ffe4e6;
-      border-color: #fb7185;
-      color: #9f1239;
-    }
-
-    .nav-dot.exam-answered {
-      background: #e0f2fe;
-      border-color: #38bdf8;
-      color: #075985;
-    }
-
-    .nav-dot.flagged::after {
-      content: "🚩";
-      position: absolute;
-      top: -5px;
-      right: -4px;
-      font-size: 10px;
-    }
-
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-    }
-
-    .filter-btn {
-      padding: 5px 11px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--ink-muted);
-      cursor: pointer;
-    }
-
-    .filter-btn.active {
-      background: #0f172a;
-      border-color: #0f172a;
-      color: #fff;
-    }
-
-    .q-layout {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 16px;
-      align-items: start;
-    }
-
-    @media (max-width: 960px) {
-      .q-layout {
-        display: flex;
-        flex-direction: column;
-      }
-      .exp-panel { width: 100%; }
-    }
-
-    .opt-btn {
-      width: 100%;
-      text-align: left;
-      padding: 13px 15px;
-      border-radius: 12px;
-      border: 1.5px solid var(--border-strong);
-      background: var(--surface);
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--surface-muted);
+      border-color: transparent;
       color: var(--ink);
-      font-size: 14.5px;
-      font-weight: 500;
+    }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      border: none;
+      background: transparent;
       cursor: pointer;
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
       transition: all 0.14s ease;
     }
-
-    .opt-btn:hover:not(:disabled) {
-      border-color: var(--primary);
-      background: #f0fdfa;
+    .nav-pill:hover:not(:disabled) {
+      color: var(--ink);
+      background: var(--surface-muted);
+    }
+    .nav-pill.active {
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .nav-pill:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
     }
 
-    .opt-btn.opt-correct {
-      border-color: var(--emerald);
-      background: #ecfdf5;
-      color: #064e3b;
-      font-weight: 700;
+    /* Domain Selection Rows */
+    .domain-chip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      cursor: pointer;
+      transition: all 0.14s ease;
+      text-align: left;
+      width: 100%;
     }
-
-    .opt-btn.opt-wrong {
-      border-color: var(--rose);
-      background: #fff1f2;
-      color: #881337;
-      font-weight: 700;
+    .domain-chip:hover {
+      border-color: var(--border-strong);
+      background: var(--surface);
     }
-
-    .opt-btn.opt-selected-exam {
+    .domain-chip.selected {
       border-color: var(--primary);
       background: var(--primary-soft);
-      color: #134e4a;
-      font-weight: 700;
     }
-
-    .opt-btn.opt-dim { opacity: 0.65; }
-
-    .opt-key {
-      min-width: 26px;
-      height: 26px;
-      border-radius: 7px;
-      background: #f1f5f9;
-      color: var(--ink-muted);
-      font-weight: 800;
-      font-size: 12.5px;
+    .domain-check {
+      width: 16px;
+      height: 16px;
+      border-radius: 5px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      transition: all 0.12s ease;
+    }
+    .domain-chip.selected .domain-check {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
     }
 
-    .opt-btn.opt-correct .opt-key { background: var(--emerald); color: #fff; }
-    .opt-btn.opt-wrong .opt-key { background: var(--rose); color: #fff; }
-    .opt-btn.opt-selected-exam .opt-key { background: var(--primary); color: #fff; }
+    /* Segmented Chips */
+    .seg-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 3px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+    }
+    .seg-btn {
+      padding: 6px 12px;
+      border-radius: 7px;
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+    .seg-btn.active-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
 
+    /* Question Typography */
+    .stem-text {
+      font-size: 1.075rem;
+      line-height: 1.78;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      font-weight: 600;
+      white-space: pre-line;
+    }
+    @media (min-width: 640px) {
+      .stem-text { font-size: 1.15rem; }
+    }
+
+    /* Options */
+    .opt-card {
+      width: 100%;
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.6;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: border-color 0.14s ease, background 0.14s ease, transform 0.08s ease;
+    }
+    .opt-card:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .opt-card:active:not(:disabled) {
+      transform: scale(0.997);
+    }
+    .opt-card.opt-correct {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+      font-weight: 600;
+    }
+    .opt-card.opt-wrong {
+      border-color: var(--rose);
+      background: var(--rose-soft);
+      font-weight: 600;
+    }
+    .opt-card.opt-exam-selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+    .opt-card.opt-dim {
+      opacity: 0.58;
+    }
+    .opt-key {
+      min-width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: var(--surface-muted);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .opt-card.opt-correct .opt-key { background: var(--emerald); color: #fff; }
+    .opt-card.opt-wrong .opt-key { background: var(--rose); color: #fff; }
+    .opt-card.opt-exam-selected .opt-key { background: var(--primary); color: #fff; }
+
+    /* Confidence buttons */
+    .conf-btn {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .conf-btn:hover { background: var(--surface-muted); color: var(--ink); }
+    .conf-btn.active-high { background: var(--emerald-soft); border-color: var(--emerald); color: var(--emerald); }
+    .conf-btn.active-mid { background: var(--amber-soft); border-color: var(--amber); color: var(--amber); }
+    .conf-btn.active-low { background: var(--rose-soft); border-color: var(--rose); color: var(--rose); }
+
+    /* Jump Drawer Grid */
+    .jump-dot {
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.12s ease;
+    }
+    .jump-dot:hover { border-color: var(--primary); }
+    .jump-dot.current { outline: 2px solid var(--primary); outline-offset: 1px; color: var(--ink); }
+    .jump-dot.correct { background: var(--emerald-soft); border-color: var(--emerald); color: var(--emerald); }
+    .jump-dot.wrong { background: var(--rose-soft); border-color: var(--rose); color: var(--rose); }
+    .jump-dot.exam-answered { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+    .jump-dot.flagged::after {
+      content: "";
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #d97706;
+    }
+
+    /* Callout panels inside explanation */
+    .note-box {
+      border-radius: 12px;
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .note-box-amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+    }
+    .note-box-rose {
+      background: var(--rose-soft);
+      border-color: var(--rose-border);
+    }
+
+    /* Slide-in reveal animation */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal-anim {
+      animation: fadeSlideUp 0.22s ease-out;
+    }
+
+    /* Toast */
     .toast-box {
       position: fixed;
       bottom: 20px;
       right: 20px;
-      z-index: 50;
+      z-index: 60;
       padding: 10px 16px;
-      border-radius: 12px;
+      border-radius: 10px;
       font-size: 13px;
-      font-weight: 700;
-      color: #fff;
+      font-weight: 600;
+      color: #ffffff;
       background: #0f172a;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: var(--shadow-md);
       opacity: 0;
-      transform: translateY(10px);
+      transform: translateY(8px);
       pointer-events: none;
       transition: all 0.2s ease;
       max-width: 90vw;
     }
+    .toast-box.show { opacity: 1; transform: translateY(0); }
 
-    .toast-box.show {
-      opacity: 1;
-      transform: translateY(0);
+    .badge-subtle {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-muted);
+      color: var(--ink-secondary);
     }
+    .badge-primary { background: var(--primary-soft); border-color: var(--primary-border); color: var(--primary); }
+    .badge-emerald { background: var(--emerald-soft); border-color: var(--emerald-border); color: var(--emerald); }
+    .badge-amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+    .badge-rose { background: var(--rose-soft); border-color: var(--rose-border); color: var(--rose); }
   </style>
 </head>
 <body>
-  <div class="app-container space-y-4">
-    <!-- 頂部標題與 HUD -->
-    <header class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
-      <div>
-        <div class="flex flex-wrap items-center gap-2">
-          <h1 id="app-title" class="text-lg sm:text-xl font-black text-slate-900">互動診斷前測（分科模組化）</h1>
-          <span id="round-pill" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-50 text-teal-700 border border-teal-200">載入題庫中...</span>
-        </div>
-        <p class="text-xs text-slate-500 mt-1">外部 JSON 模組化載入、強制錯位洗牌、V1/V2/V3 變體切換、雙胞胎概念對比、弱點加權與鍵盤快捷鍵</p>
+  <!-- 極簡頂部導覽 -->
+  <header class="topbar">
+    <div class="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <button type="button" onclick="switchView('SETUP')" class="flex items-center gap-2 text-left min-w-0 cursor-pointer bg-transparent border-0 p-0" style="color:var(--ink);">
+          <span class="w-7 h-7 rounded-lg flex items-center justify-center shrink-0" style="background:var(--primary);color:#fff;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <span id="app-title" class="font-bold text-sm sm:text-[15px] truncate">教檢診斷題庫</span>
+        </button>
+        <nav class="hidden sm:flex items-center gap-1 ml-2" aria-label="主導覽">
+          <button type="button" id="nav-setup" class="nav-pill active" onclick="switchView('SETUP')">組卷設定</button>
+          <button type="button" id="nav-quiz" class="nav-pill" onclick="switchView('QUIZ')">作答</button>
+          <button type="button" id="nav-report" class="nav-pill" onclick="switchView('REPORT')">診斷報告</button>
+        </nav>
       </div>
-      <div class="flex flex-wrap items-center gap-2 text-sm">
-        <div class="px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 font-bold text-slate-700">
-          進度 <span id="hud-progress" class="text-teal-700">0/0</span>
-        </div>
-        <div class="px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 font-bold text-slate-700">
-          得分 <span id="hud-score" class="text-emerald-700">0</span>
-        </div>
-        <div class="px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 font-bold text-slate-700">
-          連對 <span id="hud-streak" class="text-amber-600">0</span>
-        </div>
-        <button type="button" class="btn" onclick="startNewRound()">🔄 重洗新回合</button>
-        <button type="button" id="theme-toggle-btn" class="btn" onclick="cycleTheme()" title="切換顯示主題：自動 / 淺色 / 深色">🌓 自動</button>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- 倒數計時器（僅模擬考模式啟用時顯示） -->
+        <button type="button" id="timer-pill" onclick="toggleTimerPause()" class="hidden px-2.5 py-1 rounded-lg text-xs font-mono font-bold border cursor-pointer" style="border-color:var(--border-strong);background:var(--surface);color:var(--ink);" title="點擊暫停／繼續計時">
+          --:--
+        </button>
+        <button type="button" id="theme-btn" class="btn-base text-xs py-1.5 px-2.5" onclick="cycleTheme()" title="切換顯示主題">
+          <span id="theme-label">自動</span>
+        </button>
       </div>
-    </header>
-
-    <!-- 題庫載入錯誤／警告提示條 -->
-    <div id="load-error-banner" class="hidden rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-900 space-y-1"></div>
-
-    <!-- 模擬考交卷提示條 -->
-    <div id="exam-submit-bar" class="exam-submit-bar" role="status">
-      <span id="exam-submit-status">📝 模擬考模式中：作答時隱藏解析，可隨時改答案，全部完成後再一次交卷。</span>
-      <button type="button" class="btn btn-rose" onclick="submitExamRound()">✅ 交卷並查看解析</button>
     </div>
 
-    <!-- 控制列：科目（由 manifest.json 動態產生）、模式、難度與單元 -->
-    <section class="control-block">
-      <div class="segmented-tabs" id="subject-tabs"></div>
-      <div class="mode-switch-row">
-        <span class="text-xs font-bold text-slate-500">作答模式：</span>
-        <button type="button" class="mode-chip active" id="chip-mode-practice" onclick="setQuizMode('PRACTICE')">📘 練習模式（即答即看解析）</button>
-        <button type="button" class="mode-chip" id="chip-mode-exam" onclick="setQuizMode('EXAM')">📝 模擬考模式（交卷後揭曉）</button>
-        <span class="text-xs font-bold text-slate-500 ml-1">難度：</span>
-        <button type="button" class="mode-chip active" id="chip-diff-all" onclick="setDifficultyMode('ALL')">🎯 全部難度</button>
-        <button type="button" class="mode-chip" id="chip-diff-basic" onclick="setDifficultyMode('BASIC')">🌱 基礎概念</button>
-        <button type="button" class="mode-chip" id="chip-diff-adv" onclick="setDifficultyMode('ADVANCED')">🔥 進階思辨</button>
-        <span class="text-xs font-bold text-slate-500 ml-1">單元：</span>
-        <select id="domain-select" class="domain-select" onchange="setDomainMode(this.value)">
-          <option value="ALL">全部單元</option>
-        </select>
-        <span id="manifest-version-label" class="text-xs text-slate-400 ml-auto">💾 進度自動存於本機</span>
+    <!-- 手機版分頁列 -->
+    <div class="sm:hidden border-t px-2 py-1.5 flex items-center justify-around" style="border-color:var(--border);">
+      <button type="button" id="nav-setup-m" class="nav-pill active flex-1 justify-center text-xs" onclick="switchView('SETUP')">組卷</button>
+      <button type="button" id="nav-quiz-m" class="nav-pill flex-1 justify-center text-xs" onclick="switchView('QUIZ')">作答</button>
+      <button type="button" id="nav-report-m" class="nav-pill flex-1 justify-center text-xs" onclick="switchView('REPORT')">診斷報告</button>
+    </div>
+
+    <!-- 細線回合進度條（僅作答頁顯示） -->
+    <div id="top-progress-wrap" class="hidden w-full h-[3px]" style="background:var(--surface-muted);">
+      <div id="top-progress-fill" class="h-full transition-all duration-300" style="width:0%;background:var(--primary);"></div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-6 sm:py-8 space-y-6">
+    <!-- 題庫載入錯誤／提醒 -->
+    <div id="load-error-banner" class="hidden note-box note-box-rose text-xs font-medium space-y-1"></div>
+
+    <!-- ==================== 視圖一：跨科多選組卷中心 ==================== -->
+    <section id="view-setup" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="space-y-1">
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">建立練習回合</h1>
+          <p class="text-sm" style="color:var(--ink-secondary);">自由跨科勾選多個單元、設定題量與模式，系統會優先抽出你容易混淆的弱點題。</p>
+        </div>
+        <div id="resume-banner" class="hidden flex items-center gap-2">
+          <button type="button" class="btn-base text-xs" onclick="switchView('QUIZ')">繼續上次進度</button>
+          <button type="button" class="btn-base text-xs" onclick="switchView('REPORT')">檢視上次報告</button>
+        </div>
+      </div>
+
+      <!-- 快捷弱點組卷 -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" class="btn-base text-xs" onclick="selectWeakDomainsOnly(0.7)">只選正確率 &lt; 70% 單元</button>
+        <button type="button" class="btn-base text-xs" onclick="selectAllDomains()">全部單元全選</button>
+        <button type="button" class="btn-base text-xs" onclick="clearAllDomains()">清空勾選</button>
+        <button type="button" class="btn-danger-soft btn-base text-xs" onclick="startWeakQuestionsRound()">只刷歷史錯題／假性精熟</button>
+        <span id="manifest-meta" class="text-xs ml-auto" style="color:var(--ink-muted);">載入題庫中…</span>
+      </div>
+
+      <!-- 分科多選單元區塊（由 manifest.json 動態產生） -->
+      <div id="subjects-builder" class="space-y-4"></div>
+
+      <!-- 回合設定列 -->
+      <div class="surface-card p-5 space-y-5">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- 作答模式 -->
+          <div class="space-y-2">
+            <div class="text-xs font-semibold" style="color:var(--ink-muted);">作答模式</div>
+            <div class="seg-group w-full flex">
+              <button type="button" id="setup-mode-practice" class="seg-btn flex-1 active" onclick="setSetupOption('quizMode','PRACTICE')">練習（即看解析）</button>
+              <button type="button" id="setup-mode-exam" class="seg-btn flex-1" onclick="setSetupOption('quizMode','EXAM')">模擬考（交卷揭曉）</button>
+            </div>
+          </div>
+
+          <!-- 難易度 -->
+          <div class="space-y-2">
+            <div class="text-xs font-semibold" style="color:var(--ink-muted);">難易度篩選</div>
+            <div class="seg-group w-full flex">
+              <button type="button" id="setup-diff-all" class="seg-btn flex-1 active" onclick="setSetupOption('difficultyMode','ALL')">全部</button>
+              <button type="button" id="setup-diff-basic" class="seg-btn flex-1" onclick="setSetupOption('difficultyMode','BASIC')">基礎</button>
+              <button type="button" id="setup-diff-adv" class="seg-btn flex-1" onclick="setSetupOption('difficultyMode','ADVANCED')">進階</button>
+            </div>
+          </div>
+
+          <!-- 題量上限 -->
+          <div class="space-y-2">
+            <div class="text-xs font-semibold" style="color:var(--ink-muted);">題量上限</div>
+            <div class="seg-group w-full flex">
+              <button type="button" id="setup-cap-15" class="seg-btn flex-1" onclick="setSetupOption('questionCap',15)">15</button>
+              <button type="button" id="setup-cap-30" class="seg-btn flex-1 active" onclick="setSetupOption('questionCap',30)">30</button>
+              <button type="button" id="setup-cap-50" class="seg-btn flex-1" onclick="setSetupOption('questionCap',50)">50</button>
+              <button type="button" id="setup-cap-all" class="seg-btn flex-1" onclick="setSetupOption('questionCap',0)">全部</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 模擬考倒數計時選項 -->
+        <div id="exam-timer-config" class="hidden pt-4 border-t flex flex-wrap items-center justify-between gap-3" style="border-color:var(--border);">
+          <div class="flex flex-wrap items-center gap-3 text-xs">
+            <span class="font-semibold" style="color:var(--ink-secondary);">模擬考倒數計時：</span>
+            <div class="seg-group">
+              <button type="button" id="timer-opt-auto" class="seg-btn active" onclick="setTimerOption('AUTO')">自動（每題 1.5 分鐘）</button>
+              <button type="button" id="timer-opt-off" class="seg-btn" onclick="setTimerOption('OFF')">不計時</button>
+              <button type="button" id="timer-opt-custom" class="seg-btn" onclick="setTimerOption('CUSTOM')">自訂</button>
+            </div>
+            <label id="custom-min-wrap" class="hidden inline-flex items-center gap-1.5">
+              <input id="custom-min-input" type="number" min="1" max="240" value="30" class="w-16 px-2 py-1 rounded-md border text-xs font-mono" style="background:var(--surface-soft);border-color:var(--border-strong);color:var(--ink);" onchange="updateSetupSummary()" />
+              <span style="color:var(--ink-muted);">分鐘</span>
+            </label>
+          </div>
+          <span id="timer-preview-text" class="text-xs font-mono" style="color:var(--ink-muted);"></span>
+        </div>
+
+        <!-- 啟動按鈕 -->
+        <div class="pt-4 border-t flex flex-wrap items-center justify-between gap-3" style="border-color:var(--border);">
+          <div class="text-sm" style="color:var(--ink-secondary);">
+            符合條件：<strong id="matching-count" style="color:var(--ink);">0</strong> 題
+            <span id="selected-unit-summary" class="text-xs ml-2" style="color:var(--ink-muted);"></span>
+          </div>
+          <button type="button" id="btn-start-round" class="btn-base btn-primary px-6 py-2.5 text-sm" onclick="startConfiguredRound()">
+            開始練習
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 學習紀錄備份與偵錯工具列（低視覺存在感） -->
+      <div class="flex flex-wrap items-center justify-between gap-3 px-1 pt-2 text-xs" style="color:var(--ink-muted);">
+        <div class="flex flex-wrap items-center gap-3">
+          <span>資料僅儲存於本機瀏覽器</span>
+          <button type="button" class="underline hover:opacity-80 cursor-pointer bg-transparent border-0 p-0 text-xs" style="color:var(--ink-secondary);" onclick="exportBackupJSON()">匯出學習紀錄備份 (.json)</button>
+          <button type="button" class="underline hover:opacity-80 cursor-pointer bg-transparent border-0 p-0 text-xs" style="color:var(--ink-secondary);" onclick="triggerImportBackup()">匯入備份</button>
+          <input type="file" id="import-backup-input" accept=".json,application/json" class="hidden" onchange="handleImportBackup(event)" />
+          <button type="button" class="underline hover:opacity-80 cursor-pointer bg-transparent border-0 p-0 text-xs" style="color:var(--rose);" onclick="confirmResetHistory()">重設弱點統計</button>
+        </div>
+        <button type="button" class="btn-base text-xs py-1 px-2.5" onclick="toggleBugDrawer(true)">
+          題目回報紀錄（<span id="setup-bug-count">0</span>）
+        </button>
       </div>
     </section>
 
-    <!-- 題號導覽與篩選 -->
-    <section class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="filter-pills" id="filter-pills">
-          <button type="button" class="filter-btn active" data-filter="ALL" onclick="setFilter('ALL')">全部</button>
-          <button type="button" class="filter-btn" data-filter="UNANSWERED" onclick="setFilter('UNANSWERED')">未作答</button>
-          <button type="button" class="filter-btn" data-filter="WRONG" onclick="setFilter('WRONG')">❌ 錯題</button>
-          <button type="button" class="filter-btn" data-filter="FLAGGED" onclick="setFilter('FLAGGED')">🚩 標記題</button>
+    <!-- ==================== 視圖二：專注作答區 ==================== -->
+    <section id="view-quiz" class="hidden">
+      <div class="max-w-[740px] mx-auto space-y-5">
+        <!-- 模擬考提示條 -->
+        <div id="exam-banner" class="hidden surface-card px-4 py-3 flex flex-wrap items-center justify-between gap-3" style="border-color:var(--primary-border);background:var(--primary-soft);">
+          <span class="text-xs font-medium" style="color:var(--ink);">模擬考模式：作答期間隱藏解析，可隨時修改答案。</span>
+          <button type="button" class="btn-base btn-primary text-xs py-1.5" onclick="submitExamAndViewReport()">交卷並產生報告</button>
+        </div>
+
+        <!-- 精簡題頭列 -->
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-progress-text" class="font-mono font-bold text-sm" style="color:var(--ink);">1 / 30</span>
+            <span id="q-subj-badge" class="badge-subtle badge-primary"></span>
+            <span id="q-domain-badge" class="badge-subtle"></span>
+            <span id="q-diff-badge" class="badge-subtle"></span>
+            <span id="q-variant-badge" class="badge-subtle"></span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="toggleJumpDrawer()">跳題面板</button>
+            <button type="button" id="btn-flag-q" class="btn-base btn-ghost text-xs py-1 px-2" onclick="toggleFlagCurrent()">標記</button>
+            <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="openBugModal()">回報</button>
+          </div>
+        </div>
+
+        <!-- 主題目卡片 -->
+        <article class="surface-card p-6 sm:p-8 space-y-6">
+          <div id="q-stem" class="stem-text">題目載入中…</div>
+
+          <!-- 選項清單 -->
+          <div id="options-list" class="space-y-3"></div>
+
+          <!-- 作答自信度標記 -->
+          <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-xs mr-1" style="color:var(--ink-muted);">作答把握度：</span>
+              <button type="button" id="conf-high" class="conf-btn" onclick="setConfidence('high')">確定 (Q)</button>
+              <button type="button" id="conf-mid" class="conf-btn" onclick="setConfidence('mid')">猶豫 (W)</button>
+              <button type="button" id="conf-low" class="conf-btn" onclick="setConfidence('low')">用猜的 (E)</button>
+            </div>
+            <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="retryCurrentQuestion()">換變體重練</button>
+          </div>
+
+          <!-- 底部導覽 -->
+          <div class="pt-4 border-t flex flex-wrap items-center justify-between gap-3" style="border-color:var(--border);">
+            <button type="button" id="btn-prev" class="btn-base text-xs" onclick="goPrevQuestion()">← 上一題</button>
+            <div class="flex items-center gap-2">
+              <button type="button" class="btn-base btn-ghost text-xs" onclick="switchView('REPORT')">隨時看報告</button>
+              <button type="button" id="btn-next" class="btn-base btn-primary text-xs" onclick="goNextQuestion()">下一題 →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 快捷鍵微提示 -->
+        <p class="text-center text-[11.5px]" style="color:var(--ink-muted);">
+          快捷鍵：A–D / 1–4 作答　·　Q / W / E 把握度　·　← / → 切題　·　Enter 下一題　·　F 標記
+        </p>
+
+        <!-- 作答後展開的解析區塊（置於題目下方，避免未作答時右側留白擠壓視線） -->
+        <section id="explanation-panel" class="hidden surface-card p-6 space-y-4 reveal-anim">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div id="exp-status-badge" class="text-sm font-bold"></div>
+            <span id="exp-concept-tag" class="badge-subtle"></span>
+          </div>
+
+          <div class="note-box space-y-1">
+            <div class="text-xs font-bold" style="color:var(--primary);">核心解析</div>
+            <p id="exp-text" class="text-sm leading-relaxed" style="color:var(--ink-secondary);"></p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="note-box note-box-amber space-y-1">
+              <div class="text-xs font-bold" style="color:var(--amber);">雙胞胎概念對比</div>
+              <div id="exp-twin-pair" class="text-xs font-semibold" style="color:var(--ink);"></div>
+              <p id="exp-twin-comp" class="text-xs leading-relaxed" style="color:var(--ink-secondary);"></p>
+            </div>
+            <div class="note-box note-box-rose space-y-1">
+              <div class="text-xs font-bold" style="color:var(--rose);">考場陷阱提醒</div>
+              <p id="exp-trap" class="text-xs leading-relaxed" style="color:var(--ink-secondary);"></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== 視圖三：診斷報告與重點處方 ==================== -->
+    <section id="view-report" class="hidden space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="space-y-1">
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">本回合診斷報告</h1>
+          <p id="report-subtitle" class="text-sm" style="color:var(--ink-secondary);">整理你的錯題熱點、假性精熟（答對但用猜的）與優先複習順序。</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
-          <button type="button" class="btn btn-soft-rose text-xs py-1.5" onclick="startCustomReviewRound('WRONG')">🔥 只刷錯題</button>
-          <button type="button" class="btn btn-soft-amber text-xs py-1.5" onclick="startCustomReviewRound('FLAGGED')">🚩 只刷標記題</button>
+          <button type="button" class="btn-base text-xs" onclick="copyReportMarkdown()">複製 Obsidian 筆記</button>
+          <button type="button" class="btn-base text-xs" onclick="downloadReportMarkdown()">下載 .md</button>
+          <button type="button" class="btn-base btn-primary text-xs" onclick="startRetryFromReport()">重測錯題與假性精熟</button>
         </div>
       </div>
-      <div class="nav-grid" id="nav-grid"></div>
-    </section>
 
-    <!-- 主作答區與解析區 -->
-    <main class="q-layout">
-      <!-- 左側：題目與選項 -->
-      <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-4">
+      <!-- KPI 總覽 -->
+      <div id="report-kpis" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+
+      <!-- 優先複習建議 -->
+      <div id="report-prescription" class="surface-card p-5 space-y-3"></div>
+
+      <!-- 各單元表現（跨科混合排序） -->
+      <div class="surface-card p-5 space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-sm font-bold">跨科單元精熟度（依急迫度排序）</h2>
+          <span class="text-xs" style="color:var(--ink-muted);">紅區 &lt; 60%　·　黃區 60–79%　·　綠區 ≥ 80%</span>
+        </div>
+        <div id="report-domains" class="space-y-3"></div>
+      </div>
+
+      <!-- 錯題與假性精熟明細 -->
+      <div class="surface-card p-5 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-2">
-            <span id="q-num-tag" class="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-xs font-bold">第 1 題</span>
-            <span id="q-subj-tag" class="px-2 py-0.5 rounded-md text-xs font-bold border"></span>
-            <span id="q-domain-tag" class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-bold"></span>
-            <span id="q-diff-tag" class="px-2 py-0.5 rounded-md text-xs font-bold"></span>
-            <span id="q-variant-tag" class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-semibold"></span>
-          </div>
-          <div class="flex items-center gap-2">
-            <span id="q-lock-label" class="text-xs font-bold text-slate-500"></span>
-            <button type="button" id="btn-flag" class="btn text-xs py-1 px-2.5" onclick="toggleFlagCurrent()">🚩 標記</button>
-            <button type="button" id="btn-report-bug" class="btn btn-soft-rose text-xs py-1 px-2.5" onclick="openBugReportModal()">🐞 回報此題</button>
+          <h2 class="text-sm font-bold">重點複習明細</h2>
+          <div class="seg-group">
+            <button type="button" id="rep-filter-priority" class="seg-btn active text-xs" onclick="setReportFilter('PRIORITY')">待補清單</button>
+            <button type="button" id="rep-filter-wrong" class="seg-btn text-xs" onclick="setReportFilter('WRONG')">僅錯題</button>
+            <button type="button" id="rep-filter-guess" class="seg-btn text-xs" onclick="setReportFilter('GUESS')">假性精熟</button>
+            <button type="button" id="rep-filter-all" class="seg-btn text-xs" onclick="setReportFilter('ALL')">全部作答</button>
           </div>
         </div>
-
-        <h2 id="q-stem" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed">題庫載入中，請稍候…</h2>
-
-        <div class="space-y-1">
-          <div class="flex justify-between text-[11px] font-bold text-slate-500">
-            <span id="live-bar-label">本回合完成度 0%</span>
-            <span id="live-acc-label">目前正確率：--</span>
-          </div>
-          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
-            <div id="live-progress-bar" class="h-full bg-teal-600 rounded-full transition-all duration-300" style="width: 0%;"></div>
-          </div>
-        </div>
-
-        <div id="options-list" class="space-y-2.5"></div>
-
-        <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-2">
-            <button type="button" class="btn text-xs" onclick="retryCurrentQuestion()">🔄 換句話重練此題</button>
-            <span class="text-xs text-slate-400">快捷鍵：A–D / 1–4 作答、Enter / Space 下一題、← / → 切題、F 標記</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <button type="button" class="btn text-xs" onclick="goPrevQuestion()">← 上一題</button>
-            <button type="button" class="btn btn-primary text-xs" onclick="goNextQuestion()">下一題 →</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 右側：解析與雙胞胎對比 -->
-      <aside id="explanation-box" class="exp-panel bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-3">
-        <div id="exp-placeholder" class="text-sm text-slate-400 py-8 text-center">
-          <p class="font-bold text-slate-500 mb-1">💡 作答後此處顯示解析</p>
-          <p class="text-xs">含核心概念、雙胞胎理論對比與教檢陷阱提醒</p>
-        </div>
-
-        <div id="exp-content" class="hidden space-y-3">
-          <div id="exp-result-badge" class="px-3 py-2 rounded-xl text-sm font-bold"></div>
-          <div>
-            <div class="text-xs font-bold text-slate-400 mb-1">核心考點</div>
-            <div id="exp-concept" class="text-sm font-bold text-slate-800"></div>
-          </div>
-          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="text-xs font-bold text-teal-700 mb-1">📖 白話解析</div>
-            <p id="exp-text" class="text-sm text-slate-700 leading-relaxed"></p>
-          </div>
-          <div class="p-3 rounded-xl bg-amber-50 border border-amber-200">
-            <div class="text-xs font-bold text-amber-800 mb-1">👯 雙胞胎概念對比</div>
-            <div id="exp-twin-pair" class="text-xs font-bold text-amber-900 mb-1"></div>
-            <p id="exp-twin-comp" class="text-sm text-amber-900 leading-relaxed"></p>
-          </div>
-          <div class="p-3 rounded-xl bg-rose-50 border border-rose-200">
-            <div class="text-xs font-bold text-rose-700 mb-1">⚠️ 考場陷阱提醒</div>
-            <p id="exp-trap" class="text-sm text-rose-900 leading-relaxed"></p>
-          </div>
-        </div>
-      </aside>
-    </main>
-
-    <!-- 結算總覽區 -->
-    <section id="summary-section" class="hidden bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="text-base font-black text-slate-900">📊 本回合診斷總結</h3>
-        <button type="button" class="btn btn-soft-rose text-xs" onclick="startCustomReviewRound('WRONG')">🔥 立刻重測本回合錯題</button>
-      </div>
-      <div id="summary-stats" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
-        <div>
-          <h4 class="text-xs font-bold text-slate-500 mb-2">各單元正確率分析</h4>
-          <div id="summary-domains" class="space-y-2"></div>
-        </div>
-        <div>
-          <h4 class="text-xs font-bold text-slate-500 mb-2">🎯 測後重點複習清單（錯題總覽）</h4>
-          <div id="summary-review-list" class="space-y-1.5 text-xs max-h-96 overflow-y-auto pr-1"></div>
-        </div>
+        <div id="report-items" class="space-y-3"></div>
       </div>
     </section>
+  </main>
 
-    <!-- 偵錯區：預設折疊收納，有紀錄或點擊展開時打開 -->
-    <section id="bug-report-section" class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
-      <div id="bug-header-toggle" class="px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 cursor-pointer hover:bg-slate-50 transition" onclick="toggleBugSection()">
-        <div class="flex items-center gap-2">
-          <h3 class="text-sm font-black text-slate-900">🐞 偵錯區（題目問題回報中心）</h3>
-          <span id="bug-count-badge" class="px-2 py-0.5 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200">0 筆</span>
+  <!-- 跳題面板（抽屜 Modal） -->
+  <div id="jump-drawer" class="fixed inset-0 z-40 hidden items-center justify-center p-4" style="background:rgba(15,23,42,0.45);backdrop-filter:blur(4px);" onclick="if(event.target===this) toggleJumpDrawer(false)">
+    <div class="surface-card w-full max-w-lg p-5 space-y-4" style="box-shadow:var(--shadow-md);">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-bold">跳題面板</h3>
+          <p class="text-xs" style="color:var(--ink-muted);">點選題號快速切換；右上角圓點代表已標記。</p>
         </div>
-        <span id="bug-toggle-label" class="text-xs font-bold text-slate-500">展開 ▾</span>
+        <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="toggleJumpDrawer(false)">關閉</button>
       </div>
-      <div id="bug-report-body" class="hidden px-5 pb-5 pt-2 border-t border-slate-100 space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <p class="text-xs text-slate-500">刷題時若發現題幹指代不清、選項失衡或解析有誤，可隨時點擊「🐞 回報此題」，最後一次複製貼回對話批次修正。</p>
-          <div class="flex flex-wrap items-center gap-2 shrink-0">
-            <button type="button" class="btn text-xs" onclick="openBugReportModal()">➕ 回報目前題目</button>
-            <button type="button" class="btn btn-primary text-xs" onclick="copyBugReports()">📋 複製除錯清單</button>
-            <button type="button" class="btn text-xs" onclick="clearBugReports()">🗑️ 清空</button>
-          </div>
-        </div>
-        <div id="bug-report-list" class="space-y-2 text-xs"></div>
+      <div class="seg-group">
+        <button type="button" class="seg-btn active text-xs" data-jf="ALL" onclick="setJumpFilter('ALL')">全部</button>
+        <button type="button" class="seg-btn text-xs" data-jf="UNANSWERED" onclick="setJumpFilter('UNANSWERED')">未作答</button>
+        <button type="button" class="seg-btn text-xs" data-jf="WRONG" onclick="setJumpFilter('WRONG')">錯題</button>
+        <button type="button" class="seg-btn text-xs" data-jf="FLAGGED" onclick="setJumpFilter('FLAGGED')">已標記</button>
       </div>
-    </section>
+      <div id="jump-grid" class="grid grid-cols-6 sm:grid-cols-8 gap-2 max-h-72 overflow-y-auto pr-1"></div>
+    </div>
   </div>
 
-  <!-- 回報題目問題彈窗 -->
-  <div id="bug-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4">
-    <div class="bg-white border border-slate-200 rounded-2xl shadow-xl w-full max-w-lg p-5 space-y-4">
-      <div class="flex items-center justify-between">
-        <h3 class="text-base font-black text-slate-900">🐞 回報此題問題</h3>
-        <button type="button" class="btn text-xs py-1 px-2" onclick="closeBugReportModal()">✕ 關閉</button>
-      </div>
-      <div id="bug-modal-meta" class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 font-semibold leading-relaxed whitespace-pre-line"></div>
-      <div class="space-y-2">
-        <div class="text-xs font-bold text-slate-600">勾選問題類型（可複選）：</div>
-        <div class="flex flex-wrap gap-2" id="bug-tag-group">
-          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold cursor-pointer">
-            <input type="checkbox" value="敘述／指代不清" class="bug-tag-cb"> 敘述／指代不清
-          </label>
-          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold cursor-pointer">
-            <input type="checkbox" value="選項長度或誘答不均" class="bug-tag-cb"> 選項長度或誘答不均
-          </label>
-          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold cursor-pointer">
-            <input type="checkbox" value="答案或解析有爭議" class="bug-tag-cb"> 答案或解析有爭議
-          </label>
-          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold cursor-pointer">
-            <input type="checkbox" value="考點偏離筆記範圍" class="bug-tag-cb"> 考點偏離筆記範圍
-          </label>
-          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold cursor-pointer">
-            <input type="checkbox" value="其他問題" class="bug-tag-cb"> 其他問題
-          </label>
+  <!-- 題目偵錯抽屜 Modal -->
+  <div id="bug-drawer" class="fixed inset-0 z-40 hidden items-center justify-center p-4" style="background:rgba(15,23,42,0.45);backdrop-filter:blur(4px);" onclick="if(event.target===this) toggleBugDrawer(false)">
+    <div class="surface-card w-full max-w-xl p-5 space-y-4 max-h-[85vh] flex flex-col" style="box-shadow:var(--shadow-md);">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h3 class="text-sm font-bold">題目問題回報中心</h3>
+          <p class="text-xs" style="color:var(--ink-muted);">累積回報後可一鍵複製貼回修正。</p>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button type="button" class="btn-base text-xs py-1 px-2.5" onclick="copyBugReports()">複製清單</button>
+          <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="clearBugReports()">清空</button>
+          <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="toggleBugDrawer(false)">關閉</button>
         </div>
       </div>
-      <div class="space-y-1">
-        <label for="bug-note-input" class="text-xs font-bold text-slate-600">補充說明（選填）：</label>
-        <textarea id="bug-note-input" rows="3" class="w-full rounded-xl border border-slate-300 p-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="例如：這題題幹沒有提到兩個對象卻寫了『前後者』，或是 C 選項跟 B 選項很像……"></textarea>
+      <div id="bug-list" class="space-y-2 overflow-y-auto pr-1 flex-1 text-xs"></div>
+    </div>
+  </div>
+
+  <!-- 回報單題彈窗 -->
+  <div id="bug-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" style="background:rgba(15,23,42,0.5);backdrop-filter:blur(4px);" onclick="if(event.target===this) closeBugModal()">
+    <div class="surface-card w-full max-w-lg p-5 space-y-4" style="box-shadow:var(--shadow-md);">
+      <div class="flex items-center justify-between">
+        <h3 class="text-sm font-bold">回報此題問題</h3>
+        <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="closeBugModal()">關閉</button>
       </div>
+      <div id="bug-modal-meta" class="note-box text-xs whitespace-pre-line" style="color:var(--ink-secondary);"></div>
+      <div class="flex flex-wrap gap-2">
+        <label class="badge-subtle cursor-pointer gap-1.5 py-1.5"><input type="checkbox" class="bug-cb" value="敘述／指代不清"> 敘述／指代不清</label>
+        <label class="badge-subtle cursor-pointer gap-1.5 py-1.5"><input type="checkbox" class="bug-cb" value="選項長度或誘答不均"> 選項失衡</label>
+        <label class="badge-subtle cursor-pointer gap-1.5 py-1.5"><input type="checkbox" class="bug-cb" value="答案或解析有爭議"> 答案／解析爭議</label>
+        <label class="badge-subtle cursor-pointer gap-1.5 py-1.5"><input type="checkbox" class="bug-cb" value="其他問題"> 其他問題</label>
+      </div>
+      <textarea id="bug-note" rows="3" class="w-full rounded-xl border p-3 text-xs focus:outline-none" style="background:var(--surface-soft);border-color:var(--border-strong);color:var(--ink);" placeholder="補充說明（選填）"></textarea>
       <div class="flex justify-end gap-2">
-        <button type="button" class="btn text-xs" onclick="closeBugReportModal()">取消</button>
-        <button type="button" class="btn btn-rose text-xs" onclick="submitBugReport()">✅ 送出並記錄至偵錯區</button>
+        <button type="button" class="btn-base text-xs" onclick="closeBugModal()">取消</button>
+        <button type="button" class="btn-base btn-danger-soft text-xs" onclick="submitBugReport()">送出回報</button>
       </div>
     </div>
   </div>
@@ -738,141 +810,90 @@
   <div id="toast" class="toast-box"></div>
 
   <script>
-    // ==================== 全域動態題庫容器（純前端模組化，由 ./data/manifest.json 載入） ====================
+    // ==================== 狀態與常數 ====================
     let MANIFEST = null;
     let SUBJECT_MAP = {};
     let RAW_BANK = [];
     let LOAD_ERRORS = [];
+    let timerInterval = null;
 
-    const COLOR_BADGE_MAP = {
-      indigo:  'bg-indigo-50 text-indigo-700 border-indigo-200',
-      sky:     'bg-sky-50 text-sky-700 border-sky-200',
-      amber:   'bg-amber-50 text-amber-800 border-amber-200',
-      emerald: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-      rose:    'bg-rose-50 text-rose-700 border-rose-200',
-      teal:    'bg-teal-50 text-teal-700 border-teal-200',
-      purple:  'bg-purple-50 text-purple-700 border-purple-200',
-      pink:    'bg-pink-50 text-pink-700 border-pink-200'
-    };
+    const STORAGE_KEY = 'tutor_exam_studio_v2';
+    const LEGACY_KEYS = ['tutor_exam_modular_quiz_v1'];
+    const THEME_KEY = 'psych_soc_theme_mode';
+    const THEME_MODES = ['auto', 'light', 'dark'];
+    const THEME_LABELS = { auto: '自動', light: '淺色', dark: '深色' };
+    const LETTERS = ['A', 'B', 'C', 'D'];
+    const ADVANCED_KEYWORDS = ['差異', '比較', '盲點', '批評', '限制', '錯誤', '不符合', '矛盾', '張力', '最可能', '依序', '轉化'];
 
     const state = {
-      subjectMode: 'MIX',
-      quizMode: 'PRACTICE',
-      difficultyMode: 'ALL',
-      domainMode: 'ALL',
+      view: 'SETUP',                 // SETUP | QUIZ | REPORT
+      selectedDomains: [],           // array of `${subject}::${domain}`
+      quizMode: 'PRACTICE',          // PRACTICE | EXAM
+      difficultyMode: 'ALL',         // ALL | BASIC | ADVANCED
+      questionCap: 30,               // 15 | 30 | 50 | 0 (all)
+      timerMode: 'AUTO',             // AUTO | OFF | CUSTOM
+      customMinutes: 30,
       examSubmitted: false,
+      timerSecondsLeft: 0,
+      timerPaused: false,
+      roundNumber: 0,
       roundLabel: '',
-      roundNumber: 1,
       questions: [],
-      answers: {},
+      answers: {},                   // { idx: { selectedIdx, isCorrect, confidence? } }
       flagged: {},
-      filterMode: 'ALL',
       currentIdx: 0,
-      score: 0,
-      streak: 0,
+      jumpFilter: 'ALL',
+      reportFilter: 'PRIORITY',
       lastAnswerPos: {},
-      weakStats: {},
-      bugReports: [],
-      bugExpanded: false
+      weakStats: {},                 // { qId: count }
+      questionHistory: {},           // { qId: { attempts, correct, guesses, lastResult, lastConf } }
+      bugReports: []
     };
 
-    const ADVANCED_KEYWORDS = ['差異', '比較', '盲點', '批評', '限制', '錯誤', '不符合', '矛盾', '張力', '最可能', '依序', '轉化'];
-    const STORAGE_KEY = 'tutor_exam_modular_quiz_v1';
-    const THEME_STORAGE_KEY = 'psych_soc_theme_mode';
-    const THEME_MODES = ['auto', 'light', 'dark'];
-    const THEME_LABELS = { auto: '🌓 自動', light: '☀️ 淺色', dark: '🌙 深色' };
-
-    function escapeHtml(str) {
+    // ==================== 工具函式 ====================
+    function esc(str) {
       return String(str ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     }
 
-    function getQuestionDifficulty(raw) {
-      if (raw.difficulty) return raw.difficulty === 'ADVANCED' ? 'ADVANCED' : 'BASIC';
-      const text = `${raw.concept || ''}${raw.v1 ? raw.v1.stem : ''}${raw.v2 ? raw.v2.stem : ''}`;
-      return ADVANCED_KEYWORDS.some(kw => text.includes(kw)) ? 'ADVANCED' : 'BASIC';
-    }
-
-    function getAvailableVariants(raw) {
-      const list = [];
-      if (raw.v1) list.push({ num: 1, data: raw.v1 });
-      if (raw.v2) list.push({ num: 2, data: raw.v2 });
-      if (raw.v3) list.push({ num: 3, data: raw.v3 });
-      return list;
-    }
-
-    function applyTheme(mode) {
-      const safeMode = THEME_MODES.includes(mode) ? mode : 'auto';
-      document.documentElement.setAttribute('data-theme', safeMode);
-      const btn = document.getElementById('theme-toggle-btn');
-      if (btn) btn.textContent = THEME_LABELS[safeMode];
-      try { localStorage.setItem(THEME_STORAGE_KEY, safeMode); } catch (e) {}
-    }
-
-    function cycleTheme() {
-      const current = document.documentElement.getAttribute('data-theme') || 'auto';
-      const next = THEME_MODES[(THEME_MODES.indexOf(current) + 1) % THEME_MODES.length];
-      applyTheme(next);
-      showToast(`已切換主題：${THEME_LABELS[next]}`);
-    }
-
-    (function initTheme() {
-      let saved = 'auto';
-      try { saved = localStorage.getItem(THEME_STORAGE_KEY) || 'auto'; } catch (e) {}
-      applyTheme(saved);
-    })();
-
-    function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          subjectMode: state.subjectMode,
-          quizMode: state.quizMode,
-          difficultyMode: state.difficultyMode,
-          domainMode: state.domainMode,
-          examSubmitted: state.examSubmitted,
-          roundLabel: state.roundLabel,
-          roundNumber: state.roundNumber,
-          questions: state.questions,
-          answers: state.answers,
-          flagged: state.flagged,
-          currentIdx: state.currentIdx,
-          score: state.score,
-          streak: state.streak,
-          lastAnswerPos: state.lastAnswerPos,
-          weakStats: state.weakStats,
-          bugReports: state.bugReports
-        }));
-      } catch (e) {
-        console.warn('無法寫入 localStorage:', e);
+    function formatStemText(raw) {
+      // 溫柔改善情境題可讀性：若出現內嵌的 甲、乙、丙、丁 條列，自動適度斷行
+      let s = String(raw ?? '').trim();
+      s = s.replace(/\s*(乙、)/g, '\n$1')
+           .replace(/\s*(丙、)/g, '\n$1')
+           .replace(/\s*(丁、)/g, '\n$1');
+      if (s.includes('\n乙、') && !s.includes('\n甲、')) {
+        s = s.replace(/\s*(甲、)/g, '\n$1');
       }
+      return s;
     }
 
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return false;
-        const parsed = JSON.parse(raw);
-        if (!parsed || !Array.isArray(parsed.questions)) return false;
-        Object.assign(state, parsed);
-        if (!state.domainMode) state.domainMode = 'ALL';
-        state.bugExpanded = Array.isArray(state.bugReports) && state.bugReports.length > 0;
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-
-    function shuffleArray(arr) {
+    function shuffle(arr) {
       const a = arr.slice();
       for (let i = a.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [a[i], a[j]] = [a[j], a[i]];
       }
       return a;
+    }
+
+    function domainKey(subj, domain) {
+      return `${subj}::${domain}`;
+    }
+
+    function getDiff(raw) {
+      if (raw.difficulty) return raw.difficulty === 'ADVANCED' ? 'ADVANCED' : 'BASIC';
+      const txt = `${raw.concept || ''}${raw.v1 ? raw.v1.stem : ''}`;
+      return ADVANCED_KEYWORDS.some(k => txt.includes(k)) ? 'ADVANCED' : 'BASIC';
+    }
+
+    function getVariants(raw) {
+      const out = [];
+      if (raw.v1) out.push({ num: 1, data: raw.v1 });
+      if (raw.v2) out.push({ num: 2, data: raw.v2 });
+      if (raw.v3) out.push({ num: 3, data: raw.v3 });
+      return out;
     }
 
     let toastTimer = null;
@@ -882,80 +903,129 @@
       el.textContent = msg;
       el.classList.add('show');
       if (toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
     }
 
-    // ==================== 題庫驗證與動態載入（Manifest + 分科 JSON） ====================
-    function validateAndNormalizeQuestion(item, subjectMeta) {
-      if (!item || typeof item !== 'object') return { ok: false, reason: '題目項目不是物件' };
-      const requiredStr = ['id', 'domain', 'concept'];
-      for (const k of requiredStr) {
-        if (typeof item[k] !== 'string' || !item[k].trim()) {
-          return { ok: false, reason: `缺少或無效的必填欄位 "${k}"` };
-        }
+    // ==================== 主題切換 ====================
+    function applyTheme(mode) {
+      const safe = THEME_MODES.includes(mode) ? mode : 'auto';
+      document.documentElement.setAttribute('data-theme', safe);
+      const lbl = document.getElementById('theme-label');
+      if (lbl) lbl.textContent = THEME_LABELS[safe];
+      try { localStorage.setItem(THEME_KEY, safe); } catch (e) {}
+    }
+
+    function cycleTheme() {
+      const cur = document.documentElement.getAttribute('data-theme') || 'auto';
+      const next = THEME_MODES[(THEME_MODES.indexOf(cur) + 1) % THEME_MODES.length];
+      applyTheme(next);
+    }
+
+    (function initTheme() {
+      let saved = 'auto';
+      try { saved = localStorage.getItem(THEME_KEY) || 'auto'; } catch (e) {}
+      applyTheme(saved);
+    })();
+
+    // ==================== 本機儲存與舊版相容遷移 ====================
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          selectedDomains: state.selectedDomains,
+          quizMode: state.quizMode,
+          difficultyMode: state.difficultyMode,
+          questionCap: state.questionCap,
+          timerMode: state.timerMode,
+          customMinutes: state.customMinutes,
+          examSubmitted: state.examSubmitted,
+          timerSecondsLeft: state.timerSecondsLeft,
+          roundNumber: state.roundNumber,
+          roundLabel: state.roundLabel,
+          questions: state.questions,
+          answers: state.answers,
+          flagged: state.flagged,
+          currentIdx: state.currentIdx,
+          lastAnswerPos: state.lastAnswerPos,
+          weakStats: state.weakStats,
+          questionHistory: state.questionHistory,
+          bugReports: state.bugReports
+        }));
+      } catch (e) {
+        console.warn('localStorage save failed', e);
       }
-      const checkVariant = (v, name) => {
-        if (!v || typeof v !== 'object') return `${name} 缺失`;
-        if (typeof v.stem !== 'string' || !v.stem.trim()) return `${name}.stem 缺失`;
-        if (typeof v.correct !== 'string' || !v.correct.trim()) return `${name}.correct 缺失`;
-        if (!Array.isArray(v.distractors) || v.distractors.length < 2) return `${name}.distractors 至少需 2 個誘答選項`;
-        return null;
-      };
-      const v1 = item.v1;
-      const v2 = item.v2 || item.v1;
-      const e1 = checkVariant(v1, 'v1');
-      if (e1) return { ok: false, reason: `[${item.id}] ${e1}` };
-      const e2 = checkVariant(v2, 'v2');
-      if (e2) return { ok: false, reason: `[${item.id}] ${e2}` };
+    }
 
-      const normalizedV3 = (item.v3 && !checkVariant(item.v3, 'v3')) ? {
-        stem: item.v3.stem.trim(),
-        correct: item.v3.correct.trim(),
-        distractors: item.v3.distractors.map(d => String(d).trim())
-      } : undefined;
+    function loadState() {
+      try {
+        let raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) {
+          // 自動遷移舊版弱點與偵錯紀錄
+          for (const lk of LEGACY_KEYS) {
+            const old = localStorage.getItem(lk);
+            if (old) {
+              const p = JSON.parse(old);
+              if (p.weakStats) state.weakStats = p.weakStats;
+              if (Array.isArray(p.bugReports)) state.bugReports = p.bugReports;
+              if (p.lastAnswerPos) state.lastAnswerPos = p.lastAnswerPos;
+              break;
+            }
+          }
+          return false;
+        }
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object') return false;
+        Object.assign(state, parsed);
+        if (!Array.isArray(state.selectedDomains)) state.selectedDomains = [];
+        if (!state.questionHistory) state.questionHistory = {};
+        if (!state.weakStats) state.weakStats = {};
+        if (!Array.isArray(state.bugReports)) state.bugReports = [];
+        return Array.isArray(state.questions) && state.questions.length > 0;
+      } catch (e) {
+        return false;
+      }
+    }
 
-      const prefix = subjectMeta.id;
-      const normalizedId = item.id.startsWith(`${prefix}-`) ? item.id : `${prefix}-${item.id}`;
-
+    // ==================== 題庫載入（Manifest + 分科 JSON） ====================
+    function normalizeQuestion(item, meta) {
+      if (!item || typeof item !== 'object') return null;
+      if (!item.id || !item.domain || !item.concept || !item.v1) return null;
+      const checkV = (v) => v && typeof v.stem === 'string' && v.stem.trim() &&
+        typeof v.correct === 'string' && v.correct.trim() &&
+        Array.isArray(v.distractors) && v.distractors.length >= 2;
+      if (!checkV(item.v1)) return null;
+      const v2 = checkV(item.v2) ? item.v2 : item.v1;
+      const prefix = meta.id;
+      const id = String(item.id).startsWith(`${prefix}-`) ? String(item.id) : `${prefix}-${item.id}`;
       const out = {
-        id: normalizedId,
+        id,
         subject: prefix,
-        domain: item.domain.trim(),
+        domain: String(item.domain).trim(),
         difficulty: item.difficulty ? (item.difficulty === 'ADVANCED' ? 'ADVANCED' : 'BASIC') : undefined,
-        concept: item.concept.trim(),
+        concept: String(item.concept).trim(),
         twinPair: item.twinPair || '核心概念辨析',
-        v1: {
-          stem: v1.stem.trim(),
-          correct: v1.correct.trim(),
-          distractors: v1.distractors.map(d => String(d).trim())
-        },
-        v2: {
-          stem: v2.stem.trim(),
-          correct: v2.correct.trim(),
-          distractors: v2.distractors.map(d => String(d).trim())
-        },
+        v1: { stem: item.v1.stem.trim(), correct: item.v1.correct.trim(), distractors: item.v1.distractors.map(String) },
+        v2: { stem: v2.stem.trim(), correct: v2.correct.trim(), distractors: v2.distractors.map(String) },
         explanation: item.explanation || '（尚未補充解析）',
-        twinComparison: item.twinComparison || '（尚未補充雙胞胎概念對比）',
-        examTrap: item.examTrap || '注意題幹條件與選項語意細節。'
+        twinComparison: item.twinComparison || '（尚未補充雙胞胎對比）',
+        examTrap: item.examTrap || '注意題幹關鍵線索與選項語意差異。'
       };
-      if (normalizedV3) out.v3 = normalizedV3;
-      return { ok: true, data: out };
+      if (checkV(item.v3)) {
+        out.v3 = { stem: item.v3.stem.trim(), correct: item.v3.correct.trim(), distractors: item.v3.distractors.map(String) };
+      }
+      return out;
     }
 
     async function loadManifestAndBanks() {
       LOAD_ERRORS = [];
       RAW_BANK = [];
       SUBJECT_MAP = {};
-
-      const cacheBust = `t=${Date.now()}`;
       try {
-        const res = await fetch(`./data/manifest.json?${cacheBust}`, { cache: 'no-store' });
+        const res = await fetch(`./data/manifest.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         MANIFEST = await res.json();
       } catch (err) {
-        LOAD_ERRORS.push(`無法讀取 ./data/manifest.json（${err.message}）。請確認已部署至 GitHub Pages 或使用本機伺服器開啟（不可直接雙擊 file://）。`);
+        LOAD_ERRORS.push(`無法讀取 ./data/manifest.json（${err.message}）。請確認已部署至 GitHub Pages 或本機伺服器環境。`);
         renderLoadErrors();
-        renderSubjectTabs();
         return false;
       }
 
@@ -964,398 +1034,545 @@
         document.title = MANIFEST.title;
       }
       const ver = MANIFEST.version || '1.0.0';
-      const verLabel = document.getElementById('manifest-version-label');
-      if (verLabel) verLabel.textContent = `📦 題庫 v${ver}｜💾 進度存於本機`;
-
       const subjects = Array.isArray(MANIFEST.subjects) ? MANIFEST.subjects : [];
-      if (subjects.length === 0) {
-        LOAD_ERRORS.push('manifest.json 中沒有任何 subjects 設定。');
-        renderLoadErrors();
-        return false;
-      }
 
-      const fetchPromises = subjects.map(async (subj) => {
-        const code = String(subj.id || '').trim();
-        if (!code || !subj.path) {
-          LOAD_ERRORS.push('manifest.json 中有一筆科目設定缺少 id 或 path。');
-          return;
-        }
+      await Promise.all(subjects.map(async (s) => {
+        const code = String(s.id || '').trim();
+        const path = s.path || s.file;
+        if (!code || !path) return;
         SUBJECT_MAP[code] = {
           id: code,
-          label: subj.label || code,
-          badge: subj.badge || code,
-          color: subj.color || 'teal',
-          path: subj.path,
+          label: s.label || s.name || code,
+          badge: s.badge || s.shortLabel || code,
+          path,
           enabled: false,
           count: 0,
-          error: null
+          domains: []
         };
         try {
-          const url = `${subj.path}?v=${encodeURIComponent(ver)}`;
-          const r = await fetch(url, { cache: 'no-store' });
+          const r = await fetch(`${path}?v=${encodeURIComponent(ver)}`, { cache: 'no-store' });
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           const json = await r.json();
-          const list = Array.isArray(json) ? json : (Array.isArray(json.questions) ? json.questions : null);
-          if (!list) throw new Error('JSON 最外層須為陣列 [...] 或包含 questions 陣列');
-
-          const validItems = [];
-          const badItems = [];
-          list.forEach(item => {
-            const v = validateAndNormalizeQuestion(item, SUBJECT_MAP[code]);
-            if (v.ok) validItems.push(v.data);
-            else badItems.push(v.reason);
-          });
-
-          if (validItems.length === 0) {
-            throw new Error(`沒有任何符合格式的題目（錯誤範例：${badItems[0] || '陣列為空'}）`);
-          }
-          if (badItems.length > 0) {
-            LOAD_ERRORS.push(`[${SUBJECT_MAP[code].label}] 略過 ${badItems.length} 題格式不符的題目（例：${badItems[0]}）。`);
-          }
-
+          const list = Array.isArray(json) ? json : (Array.isArray(json.questions) ? json.questions : []);
+          const valid = list.map(q => normalizeQuestion(q, SUBJECT_MAP[code])).filter(Boolean);
+          if (valid.length === 0) throw new Error('沒有符合格式的題目');
           SUBJECT_MAP[code].enabled = true;
-          SUBJECT_MAP[code].count = validItems.length;
-          RAW_BANK.push(...validItems);
+          SUBJECT_MAP[code].count = valid.length;
+          const dMap = {};
+          valid.forEach(q => { dMap[q.domain] = (dMap[q.domain] || 0) + 1; });
+          SUBJECT_MAP[code].domains = Object.entries(dMap)
+            .sort((a, b) => b[1] - a[1])
+            .map(([name, count]) => ({ name, count }));
+          RAW_BANK.push(...valid);
         } catch (err) {
-          SUBJECT_MAP[code].enabled = false;
-          SUBJECT_MAP[code].error = err.message;
-          LOAD_ERRORS.push(`科目「${SUBJECT_MAP[code].label}」(${subj.path}) 載入失敗，已停用該科：${err.message}`);
+          LOAD_ERRORS.push(`科目「${SUBJECT_MAP[code].label}」載入失敗：${err.message}`);
         }
-      });
+      }));
 
-      await Promise.all(fetchPromises);
       renderLoadErrors();
-      renderSubjectTabs();
+      const metaEl = document.getElementById('manifest-meta');
+      if (metaEl) metaEl.textContent = `題庫 v${ver}｜共 ${RAW_BANK.length} 題`;
       return RAW_BANK.length > 0;
     }
 
     function renderLoadErrors() {
-      const banner = document.getElementById('load-error-banner');
-      if (!banner) return;
-      if (LOAD_ERRORS.length === 0) {
-        banner.classList.add('hidden');
-        banner.innerHTML = '';
-        return;
-      }
-      banner.classList.remove('hidden');
-      banner.innerHTML = `<div class="font-bold">⚠️ 題庫載入提醒：</div>` +
-        LOAD_ERRORS.map(e => `<div>• ${escapeHtml(e)}</div>`).join('');
+      const el = document.getElementById('load-error-banner');
+      if (!el) return;
+      if (LOAD_ERRORS.length === 0) { el.classList.add('hidden'); return; }
+      el.classList.remove('hidden');
+      el.innerHTML = `<div class="font-bold">題庫載入提醒</div>` + LOAD_ERRORS.map(e => `<div>• ${esc(e)}</div>`).join('');
     }
 
-    function renderSubjectTabs() {
-      const container = document.getElementById('subject-tabs');
+    // ==================== 視圖切換 ====================
+    function switchView(view) {
+      if (view === 'QUIZ' && state.questions.length === 0) {
+        showToast('請先勾選單元並開始練習回合');
+        view = 'SETUP';
+      }
+      state.view = view;
+      ['SETUP', 'QUIZ', 'REPORT'].forEach(v => {
+        document.getElementById(`view-${v.toLowerCase()}`).classList.toggle('hidden', v !== view);
+        const dNav = document.getElementById(`nav-${v.toLowerCase()}`);
+        const mNav = document.getElementById(`nav-${v.toLowerCase()}-m`);
+        if (dNav) dNav.classList.toggle('active', v === view);
+        if (mNav) mNav.classList.toggle('active', v === view);
+      });
+      document.getElementById('top-progress-wrap').classList.toggle('hidden', view !== 'QUIZ');
+
+      // 計時器只在作答頁 running，切去報告或設定時自動暫停顯示
+      updateTimerDisplay();
+
+      if (view === 'SETUP') renderSetupView();
+      else if (view === 'QUIZ') renderQuizView();
+      else if (view === 'REPORT') renderReportView();
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== 統計計算輔助 ====================
+    function getDomainHistoryStats(subj, domain) {
+      const qs = RAW_BANK.filter(q => q.subject === subj && q.domain === domain);
+      let attempts = 0, correct = 0, guesses = 0;
+      qs.forEach(q => {
+        const h = state.questionHistory[q.id];
+        if (h) {
+          attempts += h.attempts || 0;
+          correct += h.correct || 0;
+          guesses += h.guesses || 0;
+        }
+      });
+      const acc = attempts > 0 ? Math.round((correct / attempts) * 100) : null;
+      return { attempts, correct, guesses, acc };
+    }
+
+    // ==================== 視圖一：組卷中心 ====================
+    function renderSetupView() {
+      const resumeBanner = document.getElementById('resume-banner');
+      if (resumeBanner) resumeBanner.classList.toggle('hidden', state.questions.length === 0);
+
+      const bugCnt = document.getElementById('setup-bug-count');
+      if (bugCnt) bugCnt.textContent = String((state.bugReports || []).length);
+
+      const container = document.getElementById('subjects-builder');
       if (!container) return;
-      container.innerHTML = '';
 
-      const orderedCodes = (MANIFEST && Array.isArray(MANIFEST.subjects))
-        ? MANIFEST.subjects.map(s => s.id).filter(id => SUBJECT_MAP[id])
-        : Object.keys(SUBJECT_MAP);
+      const selectedSet = new Set(state.selectedDomains);
+      const codes = (MANIFEST && Array.isArray(MANIFEST.subjects))
+        ? MANIFEST.subjects.map(s => s.id).filter(id => SUBJECT_MAP[id] && SUBJECT_MAP[id].enabled)
+        : Object.keys(SUBJECT_MAP).filter(id => SUBJECT_MAP[id].enabled);
 
-      orderedCodes.forEach(code => {
+      container.innerHTML = codes.map(code => {
         const meta = SUBJECT_MAP[code];
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'tab-btn';
-        btn.dataset.mode = code;
-        btn.disabled = !meta.enabled;
-        btn.textContent = meta.enabled
-          ? `${meta.label}（${meta.count} 題）`
-          : `${meta.label}（載入失敗）`;
-        if (meta.error) btn.title = meta.error;
-        if (state.subjectMode === code && meta.enabled) btn.classList.add('active');
-        btn.onclick = () => setSubjectMode(code);
-        container.appendChild(btn);
+        const selCount = meta.domains.filter(d => selectedSet.has(domainKey(code, d.name))).length;
+        const domainRows = meta.domains.map(d => {
+          const dk = domainKey(code, d.name);
+          const isSel = selectedSet.has(dk);
+          const st = getDomainHistoryStats(code, d.name);
+          let accBadge = `<span class="text-[11px] font-mono" style="color:var(--ink-muted);">未作答</span>`;
+          if (st.acc !== null) {
+            const dotColor = st.acc >= 80 ? 'var(--emerald)' : (st.acc >= 60 ? 'var(--amber)' : 'var(--rose)');
+            accBadge = `<span class="inline-flex items-center gap-1 text-[11px] font-mono font-semibold" style="color:${dotColor};"><span class="w-1.5 h-1.5 rounded-full" style="background:${dotColor};"></span>${st.acc}%</span>`;
+          }
+          return `
+            <button type="button" class="domain-chip ${isSel ? 'selected' : ''}" onclick="toggleDomain('${esc(code)}','${esc(d.name).replace(/'/g, "\\'")}')">
+              <span class="flex items-center gap-2.5 min-w-0">
+                <span class="domain-check">${isSel ? '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' : ''}</span>
+                <span class="text-[13px] font-medium truncate" style="color:var(--ink);">${esc(d.name)}</span>
+              </span>
+              <span class="flex items-center gap-2.5 shrink-0">
+                ${accBadge}
+                <span class="text-[11.5px] font-mono" style="color:var(--ink-muted);">${d.count}</span>
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="surface-card p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <h2 class="text-sm font-bold">${esc(meta.label)}</h2>
+                <span class="badge-subtle">${meta.count} 題</span>
+                <span class="text-xs font-medium" style="color:var(--primary);">${selCount > 0 ? `已選 ${selCount} 單元` : ''}</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="selectSubjectAll('${esc(code)}', true)">全選</button>
+                <button type="button" class="btn-base btn-ghost text-xs py-1 px-2" onclick="selectSubjectAll('${esc(code)}', false)">清空</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              ${domainRows}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Sync segmented buttons
+      document.getElementById('setup-mode-practice').classList.toggle('active', state.quizMode === 'PRACTICE');
+      document.getElementById('setup-mode-exam').classList.toggle('active', state.quizMode === 'EXAM');
+      document.getElementById('setup-diff-all').classList.toggle('active', state.difficultyMode === 'ALL');
+      document.getElementById('setup-diff-basic').classList.toggle('active', state.difficultyMode === 'BASIC');
+      document.getElementById('setup-diff-adv').classList.toggle('active', state.difficultyMode === 'ADVANCED');
+      [15, 30, 50].forEach(n => {
+        document.getElementById(`setup-cap-${n}`).classList.toggle('active', state.questionCap === n);
       });
+      document.getElementById('setup-cap-all').classList.toggle('active', state.questionCap === 0);
 
-      const mixBtn = document.createElement('button');
-      mixBtn.type = 'button';
-      mixBtn.className = 'tab-btn';
-      mixBtn.dataset.mode = 'MIX';
-      mixBtn.disabled = RAW_BANK.length === 0;
-      mixBtn.textContent = `跨科綜合（${RAW_BANK.length} 題）`;
-      if (state.subjectMode === 'MIX') mixBtn.classList.add('active');
-      mixBtn.onclick = () => setSubjectMode('MIX');
-      container.appendChild(mixBtn);
+      document.getElementById('exam-timer-config').classList.toggle('hidden', state.quizMode !== 'EXAM');
+      document.getElementById('timer-opt-auto').classList.toggle('active', state.timerMode === 'AUTO');
+      document.getElementById('timer-opt-off').classList.toggle('active', state.timerMode === 'OFF');
+      document.getElementById('timer-opt-custom').classList.toggle('active', state.timerMode === 'CUSTOM');
+      document.getElementById('custom-min-wrap').classList.toggle('hidden', state.timerMode !== 'CUSTOM');
+      document.getElementById('custom-min-input').value = state.customMinutes || 30;
+
+      updateSetupSummary();
     }
 
-    function getSubjectPool() {
-      return state.subjectMode === 'MIX'
-        ? RAW_BANK
-        : RAW_BANK.filter(q => q.subject === state.subjectMode);
+    function getMatchingPool() {
+      const sel = new Set(state.selectedDomains);
+      return RAW_BANK.filter(q => {
+        if (sel.size > 0 && !sel.has(domainKey(q.subject, q.domain))) return false;
+        if (sel.size === 0) return false;
+        if (state.difficultyMode !== 'ALL' && getDiff(q) !== state.difficultyMode) return false;
+        return true;
+      });
     }
 
-    function renderDomainSelect() {
-      const sel = document.getElementById('domain-select');
-      if (!sel) return;
-      const basePool = getSubjectPool();
-      const counts = {};
-      basePool.forEach(q => { counts[q.domain] = (counts[q.domain] || 0) + 1; });
-      const domains = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+    function updateSetupSummary() {
+      const pool = getMatchingPool();
+      const targetCount = (state.questionCap > 0) ? Math.min(state.questionCap, pool.length) : pool.length;
+      document.getElementById('matching-count').textContent = String(pool.length);
+      const sumEl = document.getElementById('selected-unit-summary');
+      const startBtn = document.getElementById('btn-start-round');
 
-      if (state.domainMode !== 'ALL' && !counts[state.domainMode]) {
-        state.domainMode = 'ALL';
+      if (state.selectedDomains.length === 0) {
+        sumEl.textContent = '（請至少勾選 1 個單元）';
+        startBtn.disabled = true;
+      } else if (pool.length === 0) {
+        sumEl.textContent = '（所選難度下無題目）';
+        startBtn.disabled = true;
+      } else {
+        sumEl.textContent = `｜本次抽取 ${targetCount} 題（${state.selectedDomains.length} 個單元）`;
+        startBtn.disabled = false;
       }
 
-      sel.innerHTML = `<option value="ALL">全部單元（${basePool.length}）</option>` +
-        domains.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}（${counts[d]}）</option>`).join('');
-      sel.value = state.domainMode;
-    }
-
-    function syncQuizModeUI() {
-      const chipPractice = document.getElementById('chip-mode-practice');
-      const chipExam = document.getElementById('chip-mode-exam');
-      const examBar = document.getElementById('exam-submit-bar');
-      if (chipPractice) chipPractice.classList.toggle('active', state.quizMode === 'PRACTICE');
-      if (chipExam) {
-        chipExam.classList.toggle('active', state.quizMode === 'EXAM');
-        chipExam.classList.toggle('exam-active', state.quizMode === 'EXAM');
-      }
-
-      renderDomainSelect();
-      const subjPool = getSubjectPool();
-      const domPool = state.domainMode === 'ALL'
-        ? subjPool
-        : subjPool.filter(q => q.domain === state.domainMode);
-      const basicCount = domPool.filter(q => getQuestionDifficulty(q) === 'BASIC').length;
-      const advCount = domPool.filter(q => getQuestionDifficulty(q) === 'ADVANCED').length;
-
-      const chipDiffAll = document.getElementById('chip-diff-all');
-      const chipDiffBasic = document.getElementById('chip-diff-basic');
-      const chipDiffAdv = document.getElementById('chip-diff-adv');
-      if (chipDiffAll) {
-        chipDiffAll.textContent = `🎯 全部難度（${domPool.length}）`;
-        chipDiffAll.classList.toggle('active', state.difficultyMode === 'ALL');
-      }
-      if (chipDiffBasic) {
-        chipDiffBasic.textContent = `🌱 基礎（${basicCount}）`;
-        chipDiffBasic.classList.toggle('active', state.difficultyMode === 'BASIC');
-      }
-      if (chipDiffAdv) {
-        chipDiffAdv.textContent = `🔥 進階（${advCount}）`;
-        chipDiffAdv.classList.toggle('active', state.difficultyMode === 'ADVANCED');
-      }
-
-      if (examBar) {
-        examBar.classList.toggle('show', state.quizMode === 'EXAM' && !state.examSubmitted);
+      if (state.quizMode === 'EXAM') {
+        const preview = document.getElementById('timer-preview-text');
+        if (state.timerMode === 'OFF') preview.textContent = '不限時間';
+        else if (state.timerMode === 'CUSTOM') {
+          const m = Math.max(1, parseInt(document.getElementById('custom-min-input').value, 10) || 30);
+          state.customMinutes = m;
+          preview.textContent = `倒數 ${m} 分鐘`;
+        } else {
+          const autoM = Math.max(5, Math.ceil(targetCount * 1.5));
+          preview.textContent = `自動設定 ${autoM} 分鐘`;
+        }
       }
     }
 
-    function setDomainMode(domain) {
-      state.domainMode = domain || 'ALL';
-      syncQuizModeUI();
-      state.roundNumber = 0;
-      startNewRound();
-      showToast(state.domainMode === 'ALL'
-        ? `已切換為全部單元（共 ${state.questions.length} 題）`
-        : `已篩選單元「${state.domainMode}」（共 ${state.questions.length} 題）`);
+    function toggleDomain(subj, domain) {
+      const dk = domainKey(subj, domain);
+      const idx = state.selectedDomains.indexOf(dk);
+      if (idx >= 0) state.selectedDomains.splice(idx, 1);
+      else state.selectedDomains.push(dk);
+      saveState();
+      renderSetupView();
     }
 
-    function setDifficultyMode(diff) {
-      state.difficultyMode = diff;
-      syncQuizModeUI();
-      state.roundNumber = 0;
-      startNewRound();
-      const label = diff === 'BASIC' ? '🌱 基礎概念' : (diff === 'ADVANCED' ? '🔥 進階思辨' : '🎯 全部難度');
-      showToast(`已切換至「${label}」並重新組題（共 ${state.questions.length} 題）！`);
+    function selectSubjectAll(subj, on) {
+      const meta = SUBJECT_MAP[subj];
+      if (!meta) return;
+      const set = new Set(state.selectedDomains);
+      meta.domains.forEach(d => {
+        const dk = domainKey(subj, d.name);
+        if (on) set.add(dk); else set.delete(dk);
+      });
+      state.selectedDomains = Array.from(set);
+      saveState();
+      renderSetupView();
     }
 
-    function setSubjectMode(mode) {
-      if (mode !== 'MIX' && (!SUBJECT_MAP[mode] || !SUBJECT_MAP[mode].enabled)) {
-        showToast('此科目目前無法載入或已停用。');
+    function selectAllDomains() {
+      const all = [];
+      Object.values(SUBJECT_MAP).forEach(m => {
+        if (!m.enabled) return;
+        m.domains.forEach(d => all.push(domainKey(m.id, d.name)));
+      });
+      state.selectedDomains = all;
+      saveState();
+      renderSetupView();
+    }
+
+    function clearAllDomains() {
+      state.selectedDomains = [];
+      saveState();
+      renderSetupView();
+    }
+
+    function selectWeakDomainsOnly(threshold) {
+      const picked = [];
+      Object.values(SUBJECT_MAP).forEach(m => {
+        if (!m.enabled) return;
+        m.domains.forEach(d => {
+          const st = getDomainHistoryStats(m.id, d.name);
+          if (st.acc !== null && st.acc < threshold * 100) picked.push(domainKey(m.id, d.name));
+        });
+      });
+      if (picked.length === 0) {
+        showToast('目前尚無正確率低於 70% 的紀錄，請先完成一回合練習');
         return;
       }
-      state.subjectMode = mode;
-      state.domainMode = 'ALL';
-      document.querySelectorAll('#subject-tabs .tab-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.mode === mode);
-      });
-      state.roundNumber = 0;
-      startNewRound();
-    }
-
-    function setQuizMode(mode) {
-      state.quizMode = mode;
-      if (mode === 'PRACTICE') state.examSubmitted = false;
-      syncQuizModeUI();
+      state.selectedDomains = picked;
       saveState();
-      renderAll();
-      showToast(mode === 'EXAM' ? '📝 已切換為模擬考模式（交卷後揭曉解析）' : '📘 已切換為練習模式（即答即看解析）');
+      renderSetupView();
+      showToast(`已自動勾選 ${picked.length} 個待補強單元`);
     }
 
-    function submitExamRound() {
-      if (state.quizMode !== 'EXAM' || state.examSubmitted) return;
-      state.examSubmitted = true;
-      recalculateStats();
-      syncQuizModeUI();
+    function setSetupOption(key, val) {
+      state[key] = val;
       saveState();
-      renderAll();
-      showToast('✅ 已交卷！現在可以查看每題解析與診斷總結');
+      renderSetupView();
     }
 
-    function startNewRound() {
-      if (RAW_BANK.length === 0) return;
-      if (state.subjectMode !== 'MIX' && (!SUBJECT_MAP[state.subjectMode] || !SUBJECT_MAP[state.subjectMode].enabled)) {
-        state.subjectMode = 'MIX';
-      }
-      const subjPool = getSubjectPool();
-      const domPool = state.domainMode === 'ALL'
-        ? subjPool
-        : subjPool.filter(q => q.domain === state.domainMode);
-      const safeDomPool = domPool.length > 0 ? domPool : subjPool;
-      const diffPool = state.difficultyMode === 'ALL'
-        ? safeDomPool
-        : safeDomPool.filter(q => getQuestionDifficulty(q) === state.difficultyMode);
-      const finalPool = diffPool.length > 0 ? diffPool : safeDomPool;
-
-      state.roundNumber += 1;
-      const labelParts = [];
-      if (state.domainMode !== 'ALL') labelParts.push(state.domainMode);
-      if (state.difficultyMode === 'BASIC') labelParts.push('基礎概念');
-      else if (state.difficultyMode === 'ADVANCED') labelParts.push('進階思辨');
-      state.roundLabel = labelParts.join('｜');
-
-      const weightedPool = finalPool.slice().sort((a, b) => {
-        const wa = (state.weakStats[a.id] || 0) * 1.5 + Math.random();
-        const wb = (state.weakStats[b.id] || 0) * 1.5 + Math.random();
-        return wb - wa;
-      });
-
-      state.questions = weightedPool.map(raw => createQuestionInstance(raw));
-      state.answers = {};
-      state.flagged = {};
-      state.filterMode = 'ALL';
-      state.currentIdx = 0;
-      state.score = 0;
-      state.streak = 0;
-      state.examSubmitted = false;
-      syncQuizModeUI();
-      renderSubjectTabs();
+    function setTimerOption(mode) {
+      state.timerMode = mode;
       saveState();
-      renderAll();
-      const modeLabel = state.subjectMode === 'MIX' ? '跨科綜合' : (SUBJECT_MAP[state.subjectMode]?.label || state.subjectMode);
-      showToast(`🔄 第 ${state.roundNumber} 回合（${modeLabel}｜${state.questions.length} 題）已就緒！`);
+      renderSetupView();
     }
 
-    function createQuestionInstance(raw, forceVariant) {
-      const variants = getAvailableVariants(raw);
-      let chosen = variants.find(item => item.num === forceVariant);
-      if (!chosen) {
-        chosen = variants[Math.floor(Math.random() * variants.length)];
-      }
-      const vNum = chosen.num;
-      const v = chosen.data;
+    // ==================== 組卷與實例化 ====================
+    function createInstance(raw, forceVariant) {
+      const vars = getVariants(raw);
+      let chosen = vars.find(v => v.num === forceVariant);
+      if (!chosen) chosen = vars[Math.floor(Math.random() * vars.length)];
       const prevIdx = state.lastAnswerPos[raw.id];
-      let mixed;
-      let answerIndex;
-      let attempts = 0;
-
+      let mixed, ansIdx, tries = 0;
       do {
-        mixed = shuffleArray([
-          { text: v.correct, isCorrect: true },
-          ...v.distractors.map(d => ({ text: d, isCorrect: false }))
+        mixed = shuffle([
+          { text: chosen.data.correct, ok: true },
+          ...chosen.data.distractors.map(t => ({ text: t, ok: false }))
         ]);
-        answerIndex = mixed.findIndex(o => o.isCorrect);
-        attempts += 1;
-      } while (prevIdx !== undefined && answerIndex === prevIdx && attempts < 12);
-
-      state.lastAnswerPos[raw.id] = answerIndex;
+        ansIdx = mixed.findIndex(x => x.ok);
+        tries++;
+      } while (prevIdx !== undefined && ansIdx === prevIdx && tries < 12);
+      state.lastAnswerPos[raw.id] = ansIdx;
 
       return {
         id: raw.id,
         subject: raw.subject,
         domain: raw.domain,
-        difficulty: getQuestionDifficulty(raw),
+        difficulty: getDiff(raw),
         concept: raw.concept,
         twinPair: raw.twinPair,
         explanation: raw.explanation,
         twinComparison: raw.twinComparison,
         examTrap: raw.examTrap,
-        variantNum: vNum,
-        stem: v.stem,
-        options: mixed.map(o => o.text),
-        answerIndex
+        variantNum: chosen.num,
+        stem: chosen.data.stem,
+        options: mixed.map(x => x.text),
+        answerIndex: ansIdx
       };
     }
 
-    function getNextVariantNum(raw, currentNum) {
-      const variants = getAvailableVariants(raw);
-      if (variants.length <= 1) return currentNum;
-      const curIdx = variants.findIndex(v => v.num === currentNum);
-      return variants[(curIdx + 1) % variants.length].num;
+    function launchRoundWithPool(pool, label) {
+      if (!pool || pool.length === 0) {
+        showToast('找不到符合條件的題目');
+        return;
+      }
+      // 弱點加權排序：常錯／猜對過的題目優先抽出
+      const weighted = pool.slice().sort((a, b) => {
+        const wa = (state.weakStats[a.id] || 0) * 1.8 + ((state.questionHistory[a.id]?.guesses || 0) * 0.6) + Math.random();
+        const wb = (state.weakStats[b.id] || 0) * 1.8 + ((state.questionHistory[b.id]?.guesses || 0) * 0.6) + Math.random();
+        return wb - wa;
+      });
+      const finalPool = (state.questionCap > 0) ? weighted.slice(0, state.questionCap) : weighted;
+
+      state.roundNumber += 1;
+      state.roundLabel = label;
+      state.questions = finalPool.map(q => createInstance(q));
+      state.answers = {};
+      state.flagged = {};
+      state.currentIdx = 0;
+      state.examSubmitted = false;
+      state.timerPaused = false;
+
+      if (state.quizMode === 'EXAM' && state.timerMode !== 'OFF') {
+        const mins = state.timerMode === 'CUSTOM'
+          ? Math.max(1, state.customMinutes || 30)
+          : Math.max(5, Math.ceil(finalPool.length * 1.5));
+        state.timerSecondsLeft = mins * 60;
+        startTimerLoop();
+      } else {
+        state.timerSecondsLeft = 0;
+        stopTimerLoop();
+      }
+
+      saveState();
+      switchView('QUIZ');
     }
 
-    function startCustomReviewRound(kind) {
+    function startConfiguredRound() {
+      const pool = getMatchingPool();
+      const subjSet = new Set(pool.map(q => SUBJECT_MAP[q.subject]?.badge || q.subject));
+      const label = `${Array.from(subjSet).join('＋')}（${state.selectedDomains.length} 單元）`;
+      launchRoundWithPool(pool, label);
+    }
+
+    function startWeakQuestionsRound() {
+      const weakIds = new Set();
+      Object.entries(state.weakStats).forEach(([id, w]) => { if (w > 0) weakIds.add(id); });
+      Object.entries(state.questionHistory).forEach(([id, h]) => {
+        if (h && (h.lastResult === 'WRONG' || h.lastConf === 'low' || (h.guesses || 0) > 0)) weakIds.add(id);
+      });
+      const pool = RAW_BANK.filter(q => weakIds.has(q.id));
+      if (pool.length === 0) {
+        showToast('目前還沒有錯題或假性精熟紀錄');
+        return;
+      }
+      launchRoundWithPool(pool, '歷史錯題與假性精熟');
+    }
+
+    function startRetryFromReport() {
       const targets = [];
       state.questions.forEach((q, idx) => {
-        const ans = state.answers[idx];
-        if (kind === 'WRONG' && ans && !ans.isCorrect) targets.push(q);
-        else if (kind === 'FLAGGED' && state.flagged[idx]) targets.push(q);
+        const a = state.answers[idx];
+        if (!a) return;
+        if (!a.isCorrect || a.confidence === 'low' || a.confidence === 'mid') {
+          const raw = RAW_BANK.find(r => r.id === q.id);
+          if (raw) targets.push({ raw, prevVar: q.variantNum });
+        }
       });
       if (targets.length === 0) {
-        showToast(kind === 'WRONG' ? '目前沒有錯題可以重測！' : '目前沒有標記題可以重測！');
+        showToast('本回合沒有錯題或猶豫／猜測題');
         return;
       }
       state.roundNumber += 1;
-      state.roundLabel = kind === 'WRONG'
-        ? `錯題重測（${targets.length} 題）`
-        : `標記題重測（${targets.length} 題）`;
-      state.questions = shuffleArray(targets).map(prev => {
-        const raw = RAW_BANK.find(r => r.id === prev.id) || prev;
-        const nextVar = getNextVariantNum(raw, prev.variantNum);
-        return createQuestionInstance(raw, nextVar);
+      state.roundLabel = '弱點與假性精熟重測';
+      state.questions = shuffle(targets).map(t => {
+        const vars = getVariants(t.raw);
+        const nextIdx = (vars.findIndex(v => v.num === t.prevVar) + 1) % vars.length;
+        return createInstance(t.raw, vars[nextIdx].num);
       });
       state.answers = {};
       state.flagged = {};
-      state.filterMode = 'ALL';
       state.currentIdx = 0;
-      state.score = 0;
-      state.streak = 0;
       state.examSubmitted = false;
-      syncQuizModeUI();
+      state.timerPaused = false;
+      if (state.quizMode === 'EXAM' && state.timerMode !== 'OFF') {
+        state.timerSecondsLeft = Math.max(5, Math.ceil(state.questions.length * 1.5)) * 60;
+        startTimerLoop();
+      }
       saveState();
-      renderAll();
-      showToast('🔄 已切換變體並強制錯位洗牌開新回合！');
+      switchView('QUIZ');
+      showToast(`已重洗 ${state.questions.length} 題並切換敘述變體`);
     }
 
-    function recalculateStats() {
-      let score = 0;
-      let streak = 0;
-      state.questions.forEach((_, i) => {
-        const a = state.answers[i];
-        if (a && a.isCorrect) { score += 10; streak += 1; }
-        else if (a && !a.isCorrect) streak = 0;
-      });
-      state.score = score;
-      state.streak = streak;
+    // ==================== 倒數計時器 ====================
+    function startTimerLoop() {
+      stopTimerLoop();
+      timerInterval = setInterval(() => {
+        if (state.view !== 'QUIZ' || state.quizMode !== 'EXAM' || state.examSubmitted || state.timerPaused) return;
+        if (state.timerSecondsLeft > 0) {
+          state.timerSecondsLeft -= 1;
+          updateTimerDisplay();
+          if (state.timerSecondsLeft % 15 === 0) saveState();
+          if (state.timerSecondsLeft === 0) {
+            stopTimerLoop();
+            showToast('時間到，已為你自動交卷並整理報告');
+            submitExamAndViewReport();
+          }
+        }
+      }, 1000);
+      updateTimerDisplay();
     }
 
-    function handleAnswerClick(optIdx) {
+    function stopTimerLoop() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    }
+
+    function toggleTimerPause() {
+      if (state.quizMode !== 'EXAM' || state.examSubmitted || state.timerMode === 'OFF') return;
+      state.timerPaused = !state.timerPaused;
+      updateTimerDisplay();
+      showToast(state.timerPaused ? '計時已暫停' : '計時繼續');
+    }
+
+    function updateTimerDisplay() {
+      const pill = document.getElementById('timer-pill');
+      if (!pill) return;
+      const show = state.view === 'QUIZ' && state.quizMode === 'EXAM' && !state.examSubmitted && state.timerMode !== 'OFF' && state.timerSecondsLeft >= 0;
+      pill.classList.toggle('hidden', !show);
+      if (!show) return;
+      const m = Math.floor(state.timerSecondsLeft / 60);
+      const s = state.timerSecondsLeft % 60;
+      pill.textContent = `${state.timerPaused ? '已暫停 ' : ''}${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      if (state.timerSecondsLeft <= 60) {
+        pill.style.color = 'var(--rose)';
+        pill.style.borderColor = 'var(--rose-border)';
+      } else if (state.timerSecondsLeft <= 300) {
+        pill.style.color = 'var(--amber)';
+        pill.style.borderColor = 'var(--amber-border)';
+      } else {
+        pill.style.color = 'var(--ink)';
+        pill.style.borderColor = 'var(--border-strong)';
+      }
+    }
+
+    // ==================== 視圖二：專注作答 ====================
+    function recordQuestionHistory(qId, isCorrect, confidence) {
+      if (!state.questionHistory[qId]) {
+        state.questionHistory[qId] = { attempts: 0, correct: 0, guesses: 0 };
+      }
+      const h = state.questionHistory[qId];
+      h.attempts += 1;
+      if (isCorrect) h.correct += 1;
+      if (isCorrect && confidence === 'low') h.guesses += 1;
+      h.lastResult = isCorrect ? 'CORRECT' : 'WRONG';
+      if (confidence) h.lastConf = confidence;
+
+      if (!isCorrect) state.weakStats[qId] = (state.weakStats[qId] || 0) + 1;
+      else if (confidence === 'low') state.weakStats[qId] = (state.weakStats[qId] || 0) + 0.5;
+      else if ((state.weakStats[qId] || 0) > 0) state.weakStats[qId] = Math.max(0, state.weakStats[qId] - 1);
+    }
+
+    function handleAnswer(optIdx) {
       const q = state.questions[state.currentIdx];
       if (!q) return;
       const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
-
-      if (!isExamUnrevealed && state.answers[state.currentIdx] !== undefined) {
-        showToast('本題已鎖定；若想重練請按「🔄 換句話重練此題」。');
+      const existing = state.answers[state.currentIdx];
+      if (!isExamUnrevealed && existing) {
+        showToast('本題已作答，可按「換變體重練」重新練習');
         return;
       }
 
       const isCorrect = optIdx === q.answerIndex;
-      state.answers[state.currentIdx] = { selectedIdx: optIdx, isCorrect };
-      if (!isCorrect) {
-        state.weakStats[q.id] = (state.weakStats[q.id] || 0) + 1;
-      } else if (state.weakStats[q.id] > 0) {
-        state.weakStats[q.id] = Math.max(0, state.weakStats[q.id] - 1);
-      }
-      recalculateStats();
-      syncQuizModeUI();
-      saveState();
-      renderAll();
+      const conf = existing?.confidence || null;
+      state.answers[state.currentIdx] = { selectedIdx: optIdx, isCorrect, confidence: conf };
 
-      if (!isExamUnrevealed && window.innerWidth <= 960) {
-        setTimeout(() => {
-          document.getElementById('explanation-box').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 100);
+      if (!isExamUnrevealed) {
+        recordQuestionHistory(q.id, isCorrect, conf);
       }
+
+      saveState();
+      renderQuizView();
+    }
+
+    function setConfidence(level) {
+      const existing = state.answers[state.currentIdx];
+      const q = state.questions[state.currentIdx];
+      if (!q) return;
+      if (existing) {
+        const prevConf = existing.confidence;
+        existing.confidence = (prevConf === level) ? null : level;
+        // 同步紀錄假性精熟（練習模式下即時補寫）
+        const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
+        if (!isExamUnrevealed && state.questionHistory[q.id]) {
+          if (existing.isCorrect && existing.confidence === 'low' && prevConf !== 'low') {
+            state.questionHistory[q.id].guesses = (state.questionHistory[q.id].guesses || 0) + 1;
+            state.weakStats[q.id] = (state.weakStats[q.id] || 0) + 0.5;
+          }
+          state.questionHistory[q.id].lastConf = existing.confidence;
+        }
+      } else {
+        state.answers[state.currentIdx] = { selectedIdx: null, isCorrect: null, confidence: level };
+      }
+      saveState();
+      renderQuizView();
+    }
+
+    function submitExamAndViewReport() {
+      if (state.quizMode === 'EXAM' && !state.examSubmitted) {
+        state.examSubmitted = true;
+        stopTimerLoop();
+        state.questions.forEach((q, idx) => {
+          const a = state.answers[idx];
+          if (a && a.selectedIdx !== null && a.selectedIdx !== undefined) {
+            recordQuestionHistory(q.id, a.isCorrect, a.confidence);
+          }
+        });
+        saveState();
+      }
+      switchView('REPORT');
     }
 
     function retryCurrentQuestion() {
@@ -1363,423 +1580,673 @@
       if (!q) return;
       const raw = RAW_BANK.find(r => r.id === q.id);
       if (!raw) return;
-      const nextVar = getNextVariantNum(raw, q.variantNum);
-      state.questions[state.currentIdx] = createQuestionInstance(raw, nextVar);
+      const vars = getVariants(raw);
+      const nextIdx = (vars.findIndex(v => v.num === q.variantNum) + 1) % vars.length;
+      state.questions[state.currentIdx] = createInstance(raw, vars[nextIdx].num);
       delete state.answers[state.currentIdx];
-      recalculateStats();
       saveState();
-      renderAll();
-      showToast(`🔄 已切換至變體 V${nextVar} 並重新洗牌選項！`);
+      renderQuizView();
+      showToast(`已切換為變體 V${vars[nextIdx].num}`);
     }
 
     function toggleFlagCurrent() {
       if (state.flagged[state.currentIdx]) delete state.flagged[state.currentIdx];
       else state.flagged[state.currentIdx] = true;
       saveState();
-      renderAll();
-    }
-
-    function setFilter(f) {
-      state.filterMode = f;
-      document.querySelectorAll('#filter-pills .filter-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.filter === f);
-      });
-      renderNavGrid();
-    }
-
-    function jumpToQuestion(idx) {
-      if (idx < 0 || idx >= state.questions.length) return;
-      state.currentIdx = idx;
-      saveState();
-      renderAll();
+      renderQuizView();
     }
 
     function goPrevQuestion() {
-      if (state.currentIdx > 0) jumpToQuestion(state.currentIdx - 1);
+      if (state.currentIdx > 0) {
+        state.currentIdx -= 1;
+        saveState();
+        renderQuizView();
+      }
     }
 
     function goNextQuestion() {
-      if (state.currentIdx < state.questions.length - 1) jumpToQuestion(state.currentIdx + 1);
-    }
-
-    function renderNavGrid() {
-      const grid = document.getElementById('nav-grid');
-      grid.innerHTML = '';
-      const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
-
-      state.questions.forEach((_, idx) => {
-        const ans = state.answers[idx];
-        const isFlag = !!state.flagged[idx];
-        if (state.filterMode === 'UNANSWERED' && ans) return;
-        if (state.filterMode === 'WRONG' && (!ans || ans.isCorrect || isExamUnrevealed)) return;
-        if (state.filterMode === 'FLAGGED' && !isFlag) return;
-
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'nav-dot';
-        btn.textContent = idx + 1;
-        if (idx === state.currentIdx) btn.classList.add('current');
-        if (isFlag) btn.classList.add('flagged');
-        if (ans) {
-          if (isExamUnrevealed) btn.classList.add('exam-answered');
-          else btn.classList.add(ans.isCorrect ? 'correct' : 'wrong');
-        }
-        btn.onclick = () => jumpToQuestion(idx);
-        grid.appendChild(btn);
-      });
-    }
-
-    function renderAll() {
-      const total = state.questions.length;
-      const answeredCount = Object.keys(state.answers).length;
-      const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
-
-      document.getElementById('round-pill').textContent = state.roundLabel
-        ? `第 ${state.roundNumber} 回合｜${state.roundLabel}（${total} 題）`
-        : `第 ${state.roundNumber} 回合｜共 ${total} 題・選項已強制錯位重排`;
-      document.getElementById('hud-progress').textContent = `${answeredCount}/${total}`;
-      document.getElementById('hud-score').textContent = isExamUnrevealed ? '--' : state.score;
-      document.getElementById('hud-streak').textContent = isExamUnrevealed ? '--' : state.streak;
-
-      const barPct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
-      const barEl = document.getElementById('live-progress-bar');
-      const barLabelEl = document.getElementById('live-bar-label');
-      const accLabelEl = document.getElementById('live-acc-label');
-      if (barEl) barEl.style.width = `${barPct}%`;
-      if (barLabelEl) barLabelEl.textContent = `本回合完成度 ${barPct}%（${answeredCount}/${total}）`;
-      if (accLabelEl) {
-        if (isExamUnrevealed) accLabelEl.textContent = '模擬考作答中（交卷後揭曉）';
-        else if (answeredCount === 0) accLabelEl.textContent = '目前正確率：--';
-        else {
-          const curCorrect = Object.values(state.answers).filter(a => a.isCorrect).length;
-          const curAcc = Math.round((curCorrect / answeredCount) * 100);
-          accLabelEl.textContent = `目前正確率：${curAcc}%（對 ${curCorrect}／錯 ${answeredCount - curCorrect}）`;
+      if (state.currentIdx < state.questions.length - 1) {
+        state.currentIdx += 1;
+        saveState();
+        renderQuizView();
+      } else {
+        if (state.quizMode === 'EXAM' && !state.examSubmitted) {
+          showToast('已是最後一題，可點擊上方「交卷並產生報告」');
+        } else {
+          switchView('REPORT');
         }
       }
+    }
 
-      renderNavGrid();
-      renderBugReports();
-
+    function renderQuizView() {
+      const total = state.questions.length;
       const q = state.questions[state.currentIdx];
       if (!q) return;
-      const ans = state.answers[state.currentIdx];
+
+      const answeredCount = Object.values(state.answers).filter(a => a && a.selectedIdx !== null && a.selectedIdx !== undefined).length;
+      const pct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
+      document.getElementById('top-progress-fill').style.width = `${pct}%`;
+
+      const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
+      document.getElementById('exam-banner').classList.toggle('hidden', !isExamUnrevealed);
+
+      document.getElementById('q-progress-text').textContent = `${state.currentIdx + 1} / ${total}`;
+      document.getElementById('q-subj-badge').textContent = SUBJECT_MAP[q.subject]?.badge || q.subject;
+      document.getElementById('q-domain-badge').textContent = q.domain;
+      const diffBadge = document.getElementById('q-diff-badge');
+      diffBadge.textContent = q.difficulty === 'ADVANCED' ? '進階' : '基礎';
+      diffBadge.className = q.difficulty === 'ADVANCED' ? 'badge-subtle badge-rose' : 'badge-subtle badge-emerald';
+      document.getElementById('q-variant-badge').textContent = `V${q.variantNum}`;
+
+      const flagBtn = document.getElementById('btn-flag-q');
       const isFlagged = !!state.flagged[state.currentIdx];
+      flagBtn.textContent = isFlagged ? '已標記' : '標記';
+      flagBtn.style.color = isFlagged ? 'var(--amber)' : 'var(--ink-secondary)';
 
-      document.getElementById('q-num-tag').textContent = `第 ${state.currentIdx + 1} / ${total} 題`;
+      document.getElementById('q-stem').textContent = formatStemText(q.stem);
 
-      const subjTag = document.getElementById('q-subj-tag');
-      if (subjTag) {
-        const meta = SUBJECT_MAP[q.subject] || { badge: q.subject, color: 'teal' };
-        const colorCls = COLOR_BADGE_MAP[meta.color] || COLOR_BADGE_MAP.teal;
-        subjTag.textContent = meta.badge;
-        subjTag.className = `px-2 py-0.5 rounded-md text-xs font-bold border ${colorCls}`;
-      }
+      const ans = state.answers[state.currentIdx];
+      const hasAnswered = ans && ans.selectedIdx !== null && ans.selectedIdx !== undefined;
+      const optsEl = document.getElementById('options-list');
+      optsEl.innerHTML = '';
 
-      document.getElementById('q-domain-tag').textContent = q.domain;
-      const diffTag = document.getElementById('q-diff-tag');
-      if (diffTag) {
-        const isAdv = (q.difficulty || 'BASIC') === 'ADVANCED';
-        diffTag.textContent = isAdv ? '🔥 進階' : '🌱 基礎';
-        diffTag.className = isAdv
-          ? 'px-2 py-0.5 rounded-md text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200'
-          : 'px-2 py-0.5 rounded-md text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200';
-      }
-      document.getElementById('q-variant-tag').textContent = `敘述變體 V${q.variantNum}` + ((state.weakStats[q.id] || 0) > 0 ? `｜🎯 弱點追蹤 (${state.weakStats[q.id]})` : '');
-      document.getElementById('q-stem').textContent = q.stem;
-
-      const flagBtn = document.getElementById('btn-flag');
-      flagBtn.textContent = isFlagged ? '🚩 已標記' : '🚩 標記';
-      flagBtn.classList.toggle('btn-soft-amber', isFlagged);
-
-      const lockLabel = document.getElementById('q-lock-label');
-      if (isExamUnrevealed) {
-        lockLabel.textContent = ans ? '📝 已選答案（可更改）' : '📝 模擬考作答中';
-        lockLabel.style.color = 'var(--primary)';
-      } else if (ans) {
-        lockLabel.textContent = ans.isCorrect ? '🔒 已鎖定（答對）' : '🔒 已鎖定（答錯）';
-        lockLabel.style.color = ans.isCorrect ? 'var(--emerald)' : 'var(--rose)';
-      } else {
-        lockLabel.textContent = '🔓 作答中';
-        lockLabel.style.color = 'var(--ink-light)';
-      }
-
-      const optsList = document.getElementById('options-list');
-      optsList.innerHTML = '';
-      const letters = ['A', 'B', 'C', 'D'];
-      q.options.forEach((optText, optIdx) => {
+      q.options.forEach((optText, i) => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'opt-btn';
-        if (!isExamUnrevealed && ans) {
+        btn.className = 'opt-card';
+        if (!isExamUnrevealed && hasAnswered) {
           btn.disabled = true;
-          if (optIdx === q.answerIndex) btn.classList.add('opt-correct');
-          else if (optIdx === ans.selectedIdx) btn.classList.add('opt-wrong');
+          if (i === q.answerIndex) btn.classList.add('opt-correct');
+          else if (i === ans.selectedIdx) btn.classList.add('opt-wrong');
           else btn.classList.add('opt-dim');
-        } else if (isExamUnrevealed && ans && optIdx === ans.selectedIdx) {
-          btn.classList.add('opt-selected-exam');
+        } else if (isExamUnrevealed && hasAnswered && i === ans.selectedIdx) {
+          btn.classList.add('opt-exam-selected');
         }
-        btn.innerHTML = `<span class="opt-key">${letters[optIdx] || optIdx + 1}</span><span>${escapeHtml(optText)}</span>`;
-        btn.onclick = () => handleAnswerClick(optIdx);
-        optsList.appendChild(btn);
+        btn.innerHTML = `<span class="opt-key">${LETTERS[i] || i + 1}</span><span>${esc(optText)}</span>`;
+        btn.onclick = () => handleAnswer(i);
+        optsEl.appendChild(btn);
       });
 
-      const expPlaceholder = document.getElementById('exp-placeholder');
-      const expContent = document.getElementById('exp-content');
-      if (!isExamUnrevealed && ans) {
-        expPlaceholder.classList.add('hidden');
-        expContent.classList.remove('hidden');
-        const badge = document.getElementById('exp-result-badge');
+      // Confidence buttons
+      const conf = ans?.confidence || null;
+      document.getElementById('conf-high').className = `conf-btn ${conf === 'high' ? 'active-high' : ''}`;
+      document.getElementById('conf-mid').className = `conf-btn ${conf === 'mid' ? 'active-mid' : ''}`;
+      document.getElementById('conf-low').className = `conf-btn ${conf === 'low' ? 'active-low' : ''}`;
+
+      document.getElementById('btn-prev').disabled = state.currentIdx === 0;
+      document.getElementById('btn-next').textContent = state.currentIdx === total - 1 ? '查看診斷報告 →' : '下一題 →';
+
+      // Explanation panel (only shown after answer in Practice mode, or after Exam submit)
+      const expPanel = document.getElementById('explanation-panel');
+      if (!isExamUnrevealed && hasAnswered) {
+        expPanel.classList.remove('hidden');
+        const stBadge = document.getElementById('exp-status-badge');
         if (ans.isCorrect) {
-          badge.className = 'px-3 py-2 rounded-xl text-sm font-bold bg-emerald-50 text-emerald-800 border border-emerald-200';
-          badge.textContent = '✅ 答對了！觀念非常清楚';
+          if (ans.confidence === 'low') {
+            stBadge.style.color = 'var(--amber)';
+            stBadge.textContent = `答對（但標記為「用猜的」· 已列入假性精熟追蹤）`;
+          } else {
+            stBadge.style.color = 'var(--emerald)';
+            stBadge.textContent = '回答正確';
+          }
         } else {
-          badge.className = 'px-3 py-2 rounded-xl text-sm font-bold bg-rose-50 text-rose-800 border border-rose-200';
-          badge.textContent = `❌ 答錯了！正解是 ${letters[q.answerIndex] || q.answerIndex + 1}`;
+          stBadge.style.color = 'var(--rose)';
+          stBadge.textContent = `回答錯誤 · 正解為 ${LETTERS[q.answerIndex]}`;
         }
-        document.getElementById('exp-concept').textContent = q.concept;
+        document.getElementById('exp-concept-tag').textContent = q.concept;
         document.getElementById('exp-text').textContent = q.explanation;
         document.getElementById('exp-twin-pair').textContent = q.twinPair;
         document.getElementById('exp-twin-comp').textContent = q.twinComparison;
         document.getElementById('exp-trap').textContent = q.examTrap;
       } else {
-        expPlaceholder.classList.remove('hidden');
-        expContent.classList.add('hidden');
+        expPanel.classList.add('hidden');
+      }
+    }
+
+    // ==================== 跳題面板 ====================
+    function toggleJumpDrawer(force) {
+      const el = document.getElementById('jump-drawer');
+      const show = typeof force === 'boolean' ? force : el.classList.contains('hidden');
+      el.classList.toggle('hidden', !show);
+      el.classList.toggle('flex', show);
+      if (show) renderJumpGrid();
+    }
+
+    function setJumpFilter(f) {
+      state.jumpFilter = f;
+      document.querySelectorAll('#jump-drawer [data-jf]').forEach(b => {
+        b.classList.toggle('active', b.dataset.jf === f);
+      });
+      renderJumpGrid();
+    }
+
+    function renderJumpGrid() {
+      const grid = document.getElementById('jump-grid');
+      if (!grid) return;
+      grid.innerHTML = '';
+      const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
+
+      state.questions.forEach((_, idx) => {
+        const a = state.answers[idx];
+        const hasAns = a && a.selectedIdx !== null && a.selectedIdx !== undefined;
+        const flag = !!state.flagged[idx];
+        if (state.jumpFilter === 'UNANSWERED' && hasAns) return;
+        if (state.jumpFilter === 'WRONG' && (!hasAns || a.isCorrect || isExamUnrevealed)) return;
+        if (state.jumpFilter === 'FLAGGED' && !flag) return;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'jump-dot';
+        btn.textContent = String(idx + 1);
+        if (idx === state.currentIdx) btn.classList.add('current');
+        if (flag) btn.classList.add('flagged');
+        if (hasAns) {
+          if (isExamUnrevealed) btn.classList.add('exam-answered');
+          else btn.classList.add(a.isCorrect ? 'correct' : 'wrong');
+        }
+        btn.onclick = () => {
+          state.currentIdx = idx;
+          saveState();
+          toggleJumpDrawer(false);
+          renderQuizView();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    // ==================== 視圖三：診斷報告 ====================
+    function buildReportData() {
+      const items = [];
+      const domainStats = {};
+      let answered = 0, correct = 0, wrong = 0, guessCorrect = 0, confidentWrong = 0;
+      const isExamUnrevealed = state.quizMode === 'EXAM' && !state.examSubmitted;
+
+      state.questions.forEach((q, idx) => {
+        const a = state.answers[idx];
+        const hasAns = a && a.selectedIdx !== null && a.selectedIdx !== undefined;
+        if (!hasAns) return;
+        answered++;
+        const dk = domainKey(q.subject, q.domain);
+        if (!domainStats[dk]) {
+          domainStats[dk] = {
+            subject: q.subject,
+            subjBadge: SUBJECT_MAP[q.subject]?.badge || q.subject,
+            domain: q.domain,
+            total: 0, correct: 0, wrong: 0, guessCorrect: 0, confidentWrong: 0
+          };
+        }
+        const ds = domainStats[dk];
+        ds.total++;
+        if (a.isCorrect) {
+          correct++;
+          ds.correct++;
+          if (a.confidence === 'low' || a.confidence === 'mid') {
+            guessCorrect++;
+            ds.guessCorrect++;
+          }
+        } else {
+          wrong++;
+          ds.wrong++;
+          if (a.confidence === 'high') {
+            confidentWrong++;
+            ds.confidentWrong++;
+          }
+        }
+        items.push({
+          num: idx + 1,
+          q,
+          selectedText: q.options[a.selectedIdx],
+          correctText: q.options[q.answerIndex],
+          isCorrect: a.isCorrect,
+          confidence: a.confidence || null,
+          isGuessCorrect: a.isCorrect && (a.confidence === 'low' || a.confidence === 'mid'),
+          isConfidentWrong: !a.isCorrect && a.confidence === 'high'
+        });
+      });
+
+      const domains = Object.values(domainStats).map(d => ({
+        ...d,
+        acc: d.total > 0 ? Math.round((d.correct / d.total) * 100) : 0,
+        urgency: (d.wrong * 2) + (d.confidentWrong * 1.5) + (d.guessCorrect * 0.8)
+      })).sort((a, b) => b.urgency - a.urgency || a.acc - b.acc);
+
+      return { total: state.questions.length, answered, correct, wrong, guessCorrect, confidentWrong, domains, items, isExamUnrevealed };
+    }
+
+    function setReportFilter(f) {
+      state.reportFilter = f;
+      ['PRIORITY', 'WRONG', 'GUESS', 'ALL'].forEach(k => {
+        const el = document.getElementById(`rep-filter-${k.toLowerCase()}`);
+        if (el) el.classList.toggle('active', k === f);
+      });
+      renderReportView();
+    }
+
+    function renderReportView() {
+      const data = buildReportData();
+      const subtitle = document.getElementById('report-subtitle');
+      if (data.isExamUnrevealed) {
+        subtitle.textContent = '目前為尚未交卷的模擬考回合。請先點擊「交卷並產生報告」以揭曉分析。';
+        document.getElementById('report-kpis').innerHTML = '';
+        document.getElementById('report-prescription').innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="text-sm font-medium">模擬考已完成 ${data.answered} / ${data.total} 題，尚未交卷。</div>
+            <button type="button" class="btn-base btn-primary text-xs" onclick="submitExamAndViewReport()">立即交卷並產生報告</button>
+          </div>`;
+        document.getElementById('report-domains').innerHTML = '';
+        document.getElementById('report-items').innerHTML = '';
+        return;
       }
 
-      const summary = document.getElementById('summary-section');
-      if (!isExamUnrevealed && answeredCount > 0 && answeredCount === total) {
-        summary.classList.remove('hidden');
-        const correctCount = Object.values(state.answers).filter(a => a.isCorrect).length;
-        const wrongCount = total - correctCount;
-        const acc = Math.round((correctCount / total) * 100);
-        document.getElementById('summary-stats').innerHTML = `
-          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-center">
-            <div class="text-xs text-slate-500">總題數</div>
-            <div class="text-xl font-black text-slate-900">${total}</div>
-          </div>
-          <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-center">
-            <div class="text-xs text-emerald-700">答對</div>
-            <div class="text-xl font-black text-emerald-800">${correctCount}</div>
-          </div>
-          <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-center">
-            <div class="text-xs text-rose-700">答錯</div>
-            <div class="text-xl font-black text-rose-800">${wrongCount}</div>
-          </div>
-          <div class="p-3 rounded-xl bg-teal-50 border border-teal-200 text-center">
-            <div class="text-xs text-teal-700">正確率</div>
-            <div class="text-xl font-black text-teal-800">${acc}%</div>
-          </div>
+      const acc = data.answered > 0 ? Math.round((data.correct / data.answered) * 100) : 0;
+      subtitle.textContent = `${state.roundLabel || '本回合'}｜已作答 ${data.answered} / ${data.total} 題（隨時可匯出成 Obsidian 複習筆記）`;
+
+      document.getElementById('report-kpis').innerHTML = `
+        <div class="surface-card p-4">
+          <div class="text-xs" style="color:var(--ink-muted);">作答正確率</div>
+          <div class="text-2xl font-bold font-mono mt-1" style="color:${acc >= 80 ? 'var(--emerald)' : (acc >= 60 ? 'var(--amber)' : 'var(--rose)')};">${data.answered > 0 ? acc + '%' : '--'}</div>
+          <div class="text-[11px] mt-0.5" style="color:var(--ink-muted);">對 ${data.correct} ／ 錯 ${data.wrong}</div>
+        </div>
+        <div class="surface-card p-4">
+          <div class="text-xs" style="color:var(--ink-muted);">待補強錯題</div>
+          <div class="text-2xl font-bold font-mono mt-1" style="color:var(--rose);">${data.wrong}</div>
+          <div class="text-[11px] mt-0.5" style="color:var(--ink-muted);">未作答 ${data.total - data.answered} 題</div>
+        </div>
+        <div class="surface-card p-4">
+          <div class="text-xs" style="color:var(--ink-muted);">錯且確定（迷思高風險）</div>
+          <div class="text-2xl font-bold font-mono mt-1" style="color:var(--rose);">${data.confidentWrong}</div>
+          <div class="text-[11px] mt-0.5" style="color:var(--ink-muted);">最需優先釐清</div>
+        </div>
+        <div class="surface-card p-4">
+          <div class="text-xs" style="color:var(--ink-muted);">假性精熟（答對但猶豫／猜）</div>
+          <div class="text-2xl font-bold font-mono mt-1" style="color:var(--amber);">${data.guessCorrect}</div>
+          <div class="text-[11px] mt-0.5" style="color:var(--ink-muted);">建議一併回頭看</div>
+        </div>
+      `;
+
+      // Prescription
+      const topWeak = data.domains.filter(d => d.wrong > 0 || d.guessCorrect > 0).slice(0, 3);
+      const presEl = document.getElementById('report-prescription');
+      if (data.answered === 0) {
+        presEl.innerHTML = `<div class="text-sm" style="color:var(--ink-muted);">尚未作答任何題目，完成幾題後這裡會自動列出優先複習重點。</div>`;
+      } else if (topWeak.length === 0) {
+        presEl.innerHTML = `<div class="text-sm font-semibold" style="color:var(--emerald);">目前作答全數正確且沒有標記猶豫／猜測，這組單元已穩定掌握。</div>`;
+      } else {
+        presEl.innerHTML = `
+          <div class="text-sm font-bold">建議優先複習順序</div>
+          <ol class="space-y-2 text-sm list-decimal list-inside" style="color:var(--ink-secondary);">
+            ${topWeak.map(d => `
+              <li>
+                <strong style="color:var(--ink);">[${esc(d.subjBadge)}] ${esc(d.domain)}</strong>：
+                正確率 ${d.acc}%（錯 ${d.wrong} 題${d.confidentWrong > 0 ? `，含 ${d.confidentWrong} 題錯且確定` : ''}${d.guessCorrect > 0 ? `，假性精熟 ${d.guessCorrect} 題` : ''}）
+              </li>
+            `).join('')}
+          </ol>
         `;
+      }
 
-        const domainMap = {};
-        const wrongItems = [];
-        state.questions.forEach((item, idx) => {
-          const a = state.answers[idx];
-          if (!domainMap[item.domain]) domainMap[item.domain] = { total: 0, correct: 0 };
-          domainMap[item.domain].total += 1;
-          if (a && a.isCorrect) domainMap[item.domain].correct += 1;
-          else wrongItems.push({ qNum: idx + 1, id: item.id, domain: item.domain, concept: item.concept, trap: item.examTrap });
-        });
-
-        const domainsEl = document.getElementById('summary-domains');
-        if (domainsEl) {
-          domainsEl.innerHTML = Object.entries(domainMap).map(([domain, st]) => {
-            const pct = Math.round((st.correct / st.total) * 100);
-            const barColor = pct >= 80 ? 'bg-emerald-500' : (pct >= 60 ? 'bg-amber-500' : 'bg-rose-500');
+      // Domains bars
+      const domEl = document.getElementById('report-domains');
+      domEl.innerHTML = data.domains.length === 0
+        ? `<div class="text-xs" style="color:var(--ink-muted);">尚無數據</div>`
+        : data.domains.map(d => {
+            const color = d.acc >= 80 ? 'var(--emerald)' : (d.acc >= 60 ? 'var(--amber)' : 'var(--rose)');
             return `
-              <div class="space-y-1">
-                <div class="flex justify-between text-xs font-semibold text-slate-700">
-                  <span>${escapeHtml(domain)}</span>
-                  <span>${st.correct}/${st.total} (${pct}%)</span>
+              <div class="space-y-1.5">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span class="font-medium flex items-center gap-2">
+                    <span class="badge-subtle badge-primary text-[10.5px]">${esc(d.subjBadge)}</span>
+                    <span>${esc(d.domain)}</span>
+                  </span>
+                  <span class="font-mono" style="color:${color};">${d.correct}/${d.total} (${d.acc}%)</span>
                 </div>
-                <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
-                  <div class="h-full ${barColor} rounded-full transition-all" style="width:${pct}%"></div>
+                <div class="w-full h-2 rounded-full overflow-hidden" style="background:var(--surface-muted);">
+                  <div class="h-full rounded-full transition-all" style="width:${d.acc}%;background:${color};"></div>
                 </div>
               </div>
             `;
           }).join('');
-        }
 
-        const reviewEl = document.getElementById('summary-review-list');
-        if (reviewEl) {
-          if (wrongItems.length === 0) {
-            reviewEl.innerHTML = `<div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold">🎉 全對通關！目前沒有待補弱點。</div>`;
-          } else {
-            reviewEl.innerHTML = wrongItems.map(w => `
-              <div class="p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-900">
-                <div class="font-bold">[#${w.qNum} ${escapeHtml(w.id)}｜${escapeHtml(w.domain)}] ${escapeHtml(w.concept)}</div>
-                <div class="text-[11px] opacity-90 mt-0.5">⚠️ ${escapeHtml(w.trap)}</div>
+      // Detail items
+      let filtered = data.items;
+      if (state.reportFilter === 'PRIORITY') filtered = data.items.filter(x => !x.isCorrect || x.isGuessCorrect);
+      else if (state.reportFilter === 'WRONG') filtered = data.items.filter(x => !x.isCorrect);
+      else if (state.reportFilter === 'GUESS') filtered = data.items.filter(x => x.isGuessCorrect);
+
+      filtered.sort((a, b) => {
+        const score = x => (x.isConfidentWrong ? 3 : (!x.isCorrect ? 2 : (x.isGuessCorrect ? 1 : 0)));
+        return score(b) - score(a);
+      });
+
+      const itemsEl = document.getElementById('report-items');
+      if (filtered.length === 0) {
+        itemsEl.innerHTML = `<div class="text-xs py-6 text-center" style="color:var(--ink-muted);">此篩選分類下目前沒有題目。</div>`;
+        return;
+      }
+
+      itemsEl.innerHTML = filtered.map(x => {
+        let tag = `<span class="badge-subtle badge-emerald">答對</span>`;
+        if (x.isConfidentWrong) tag = `<span class="badge-subtle badge-rose">高風險 · 錯且確定</span>`;
+        else if (!x.isCorrect) tag = `<span class="badge-subtle badge-rose">答錯</span>`;
+        else if (x.isGuessCorrect) tag = `<span class="badge-subtle badge-amber">假性精熟 · ${x.confidence === 'low' ? '用猜的' : '猶豫'}</span>`;
+
+        return `
+          <div class="note-box space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-1.5 text-xs">
+                <span class="font-mono font-bold">#${x.num} ${esc(x.q.id)}</span>
+                <span class="badge-subtle">${esc(SUBJECT_MAP[x.q.subject]?.badge || x.q.subject)}</span>
+                <span style="color:var(--ink-muted);">${esc(x.q.domain)}</span>
+                ${tag}
               </div>
-            `).join('');
-          }
-        }
+              <span class="text-xs font-semibold" style="color:var(--ink);">${esc(x.q.concept)}</span>
+            </div>
+            <p class="text-xs leading-relaxed" style="color:var(--ink-secondary);">${esc(x.q.stem)}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="p-2 rounded-lg" style="background:var(--surface);border:1px solid var(--border);">
+                <span class="font-semibold" style="color:${x.isCorrect ? 'var(--emerald)' : 'var(--rose)'};">你的作答：</span>${esc(x.selectedText)}
+              </div>
+              <div class="p-2 rounded-lg" style="background:var(--surface);border:1px solid var(--border);">
+                <span class="font-semibold" style="color:var(--emerald);">正解：</span>${esc(x.correctText)}
+              </div>
+            </div>
+            <div class="text-xs leading-relaxed pt-1" style="color:var(--ink-secondary);">
+              <strong style="color:var(--amber);">雙胞胎對比：</strong>${esc(x.q.twinComparison)}<br>
+              <strong style="color:var(--rose);">陷阱提醒：</strong>${esc(x.q.examTrap)}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== Markdown 報告匯出 ====================
+    function generateReportMarkdown() {
+      const data = buildReportData();
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const acc = data.answered > 0 ? Math.round((data.correct / data.answered) * 100) : 0;
+      const priorityItems = data.items.filter(x => !x.isCorrect || x.isGuessCorrect);
+
+      let md = `---\ntags: [教檢, 錯題診斷, 選擇題]\ndate: ${dateStr}\naccuracy: ${acc}%\n---\n\n`;
+      md += `# 教檢診斷報告（${dateStr}）\n\n`;
+      md += `- **範圍**：${state.roundLabel || '自選回合'}\n`;
+      md += `- **作答進度**：${data.answered} / ${data.total} 題\n`;
+      md += `- **正確率**：${acc}%（對 ${data.correct}／錯 ${data.wrong}）\n`;
+      md += `- **高風險（錯且確定）**：${data.confidentWrong} 題\n`;
+      md += `- **假性精熟（答對但猶豫／用猜的）**：${data.guessCorrect} 題\n\n`;
+
+      md += `## 單元優先級分析\n\n| 科目 | 單元 | 正確率 | 錯題 | 假性精熟 |\n| :--- | :--- | :---: | :---: | :---: |\n`;
+      data.domains.forEach(d => {
+        md += `| ${d.subjBadge} | ${d.domain} | ${d.acc}% (${d.correct}/${d.total}) | ${d.wrong} | ${d.guessCorrect} |\n`;
+      });
+
+      md += `\n## 重點複習清單（錯題與假性精熟）\n\n`;
+      if (priorityItems.length === 0) {
+        md += `全數答對且信心穩定，目前沒有待補強題目。\n`;
       } else {
-        summary.classList.add('hidden');
+        priorityItems.forEach(x => {
+          const status = x.isConfidentWrong ? '高風險：錯且確定' : (!x.isCorrect ? '答錯' : '假性精熟');
+          md += `### [${x.q.id}] ${x.q.concept}（${status}）\n`;
+          md += `- **科目／單元**：${SUBJECT_MAP[x.q.subject]?.badge || x.q.subject} · ${x.q.domain}\n`;
+          md += `- **題幹**：${x.q.stem.replace(/\n/g, ' ')}\n`;
+          md += `- **你的作答**：${x.selectedText}\n`;
+          md += `- **正解**：${x.correctText}\n`;
+          md += `- **雙胞胎對比（${x.q.twinPair}）**：${x.q.twinComparison}\n`;
+          md += `- **考場陷阱**：${x.q.examTrap}\n\n`;
+        });
+      }
+      return md;
+    }
+
+    function copyReportMarkdown() {
+      const md = generateReportMarkdown();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(md)
+          .then(() => showToast('已複製 Markdown 報告，可直接貼進 Obsidian'))
+          .catch(() => fallbackCopy(md, '已複製 Markdown 報告'));
+      } else {
+        fallbackCopy(md, '已複製 Markdown 報告');
       }
     }
 
-    // ==================== 偵錯區 ====================
-    function toggleBugSection(forceState) {
-      state.bugExpanded = typeof forceState === 'boolean' ? forceState : !state.bugExpanded;
-      const body = document.getElementById('bug-report-body');
-      const label = document.getElementById('bug-toggle-label');
-      if (body) body.classList.toggle('hidden', !state.bugExpanded);
-      if (label) label.textContent = state.bugExpanded ? '收合 ▴' : '展開 ▾';
+    function downloadReportMarkdown() {
+      const md = generateReportMarkdown();
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `教檢診斷報告-${dateStr}.md`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('已下載 Markdown 報告');
     }
 
-    function openBugReportModal() {
+    // ==================== 學習紀錄備份匯出／匯入 ====================
+    function exportBackupJSON() {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        schema: 'tutor_exam_studio_backup_v2',
+        weakStats: state.weakStats,
+        questionHistory: state.questionHistory,
+        lastAnswerPos: state.lastAnswerPos,
+        bugReports: state.bugReports,
+        selectedDomains: state.selectedDomains
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `教檢學習紀錄備份-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('已匯出學習紀錄備份');
+    }
+
+    function triggerImportBackup() {
+      const input = document.getElementById('import-backup-input');
+      if (input) { input.value = ''; input.click(); }
+    }
+
+    function handleImportBackup(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || ''));
+          if (!parsed || typeof parsed !== 'object' || (!parsed.weakStats && !parsed.questionHistory)) {
+            throw new Error('檔案格式不符');
+          }
+          if (parsed.weakStats && typeof parsed.weakStats === 'object') state.weakStats = parsed.weakStats;
+          if (parsed.questionHistory && typeof parsed.questionHistory === 'object') state.questionHistory = parsed.questionHistory;
+          if (parsed.lastAnswerPos && typeof parsed.lastAnswerPos === 'object') state.lastAnswerPos = parsed.lastAnswerPos;
+          if (Array.isArray(parsed.bugReports)) state.bugReports = parsed.bugReports;
+          if (Array.isArray(parsed.selectedDomains)) state.selectedDomains = parsed.selectedDomains;
+          saveState();
+          renderSetupView();
+          showToast('學習紀錄備份已成功匯入');
+        } catch (err) {
+          showToast(`匯入失敗：${err.message}`);
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    function confirmResetHistory() {
+      if (!confirm('確定要清空所有弱點統計與單元歷史正確率嗎？（題庫檔案不會受影響）')) return;
+      state.weakStats = {};
+      state.questionHistory = {};
+      saveState();
+      renderSetupView();
+      showToast('已重設弱點統計紀錄');
+    }
+
+    // ==================== 題目回報（偵錯中心） ====================
+    function openBugModal() {
       const q = state.questions[state.currentIdx];
       if (!q) return;
-      const modal = document.getElementById('bug-modal');
-      const meta = document.getElementById('bug-modal-meta');
-      meta.textContent = `題號：第 ${state.currentIdx + 1} 題（${q.id}）｜科目：${q.subject}｜單元：${q.domain}｜敘述變體：V${q.variantNum}\n題幹：${q.stem}`;
-      document.querySelectorAll('.bug-tag-cb').forEach(cb => { cb.checked = false; });
-      document.getElementById('bug-note-input').value = '';
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      document.getElementById('bug-modal-meta').textContent = `${q.id}｜${q.domain}｜V${q.variantNum}\n${q.stem}`;
+      document.querySelectorAll('.bug-cb').forEach(cb => { cb.checked = false; });
+      document.getElementById('bug-note').value = '';
+      const m = document.getElementById('bug-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
     }
 
-    function closeBugReportModal() {
-      const modal = document.getElementById('bug-modal');
-      if (!modal) return;
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
+    function closeBugModal() {
+      const m = document.getElementById('bug-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
     }
 
     function submitBugReport() {
       const q = state.questions[state.currentIdx];
       if (!q) return;
-      const tags = Array.from(document.querySelectorAll('.bug-tag-cb:checked')).map(cb => cb.value);
-      const note = (document.getElementById('bug-note-input').value || '').trim();
+      const tags = Array.from(document.querySelectorAll('.bug-cb:checked')).map(cb => cb.value);
+      const note = document.getElementById('bug-note').value.trim();
       if (tags.length === 0 && !note) {
-        showToast('請至少勾選一個問題類型或填寫補充說明！');
+        showToast('請至少勾選一項問題類型或填寫說明');
         return;
       }
       state.bugReports.unshift({
         id: q.id,
-        qNum: state.currentIdx + 1,
-        subject: q.subject,
         domain: q.domain,
         variantNum: q.variantNum,
         stem: q.stem,
-        tags: tags.length > 0 ? tags : ['其他問題'],
-        note: note || '（無補充說明）',
+        tags: tags.length ? tags : ['其他問題'],
+        note: note || '（無補充）',
         time: new Date().toLocaleTimeString('zh-TW', { hour12: false })
       });
-      state.bugExpanded = true;
       saveState();
-      closeBugReportModal();
-      renderBugReports();
-      showToast('✅ 已記錄至下方偵錯區！');
+      closeBugModal();
+      const cnt = document.getElementById('setup-bug-count');
+      if (cnt) cnt.textContent = String(state.bugReports.length);
+      showToast('已記錄至題目回報中心');
     }
 
-    function renderBugReports() {
-      const badge = document.getElementById('bug-count-badge');
-      const list = document.getElementById('bug-report-list');
-      const body = document.getElementById('bug-report-body');
-      const label = document.getElementById('bug-toggle-label');
-      if (!badge || !list) return;
-      const reports = Array.isArray(state.bugReports) ? state.bugReports : [];
-      badge.textContent = `${reports.length} 筆`;
-      if (body) body.classList.toggle('hidden', !state.bugExpanded);
-      if (label) label.textContent = state.bugExpanded ? '收合 ▴' : '展開 ▾';
+    function toggleBugDrawer(force) {
+      const el = document.getElementById('bug-drawer');
+      const show = typeof force === 'boolean' ? force : el.classList.contains('hidden');
+      el.classList.toggle('hidden', !show);
+      el.classList.toggle('flex', show);
+      if (show) renderBugList();
+    }
 
-      if (reports.length === 0) {
-        list.innerHTML = `<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-400 text-center">目前尚無回報紀錄</div>`;
+    function renderBugList() {
+      const list = document.getElementById('bug-list');
+      if (!list) return;
+      if (state.bugReports.length === 0) {
+        list.innerHTML = `<div class="py-8 text-center" style="color:var(--ink-muted);">目前尚無回報紀錄</div>`;
         return;
       }
-      list.innerHTML = reports.map((r) => `
-        <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-950 flex flex-col gap-1">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="font-bold">[${escapeHtml(r.id)}｜V${r.variantNum}] ${escapeHtml(r.domain)}（第 ${r.qNum} 題）</span>
-            <span class="text-[11px] opacity-75">${escapeHtml(r.time)}</span>
+      list.innerHTML = state.bugReports.map(r => `
+        <div class="note-box note-box-rose space-y-1">
+          <div class="flex justify-between gap-2 font-semibold">
+            <span>[${esc(r.id)} · V${r.variantNum}] ${esc(r.domain)}</span>
+            <span style="color:var(--ink-muted);">${esc(r.time)}</span>
           </div>
-          <div class="flex flex-wrap gap-1">${r.tags.map(t => `<span class="px-2 py-0.5 rounded bg-white border border-rose-200 text-[11px] font-bold text-rose-700">${escapeHtml(t)}</span>`).join('')}</div>
-          <div class="text-[11px] opacity-90">補充：${escapeHtml(r.note)}</div>
+          <div class="flex flex-wrap gap-1">${r.tags.map(t => `<span class="badge-subtle badge-rose text-[10.5px]">${esc(t)}</span>`).join('')}</div>
+          <div style="color:var(--ink-secondary);">補充：${esc(r.note)}</div>
         </div>
       `).join('');
     }
 
     function copyBugReports() {
-      const reports = Array.isArray(state.bugReports) ? state.bugReports : [];
-      if (reports.length === 0) {
-        showToast('目前沒有偵錯紀錄可複製！');
-        return;
-      }
-      const text = `【互動診斷前測｜題目偵錯清單（共 ${reports.length} 筆）】\n` + reports.map((r, i) =>
-        `${i + 1}. [${r.id} | V${r.variantNum} | ${r.domain}]\n   - 問題類型：${r.tags.join('、')}\n   - 補充說明：${r.note}\n   - 題幹：${r.stem}`
+      if (state.bugReports.length === 0) { showToast('沒有可複製的紀錄'); return; }
+      const text = `【題目偵錯清單（共 ${state.bugReports.length} 筆）】\n` + state.bugReports.map((r, i) =>
+        `${i + 1}. [${r.id} | V${r.variantNum} | ${r.domain}]\n   - 類型：${r.tags.join('、')}\n   - 說明：${r.note}\n   - 題幹：${r.stem}`
       ).join('\n');
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text)
-          .then(() => showToast('📋 已複製完整除錯清單，可直接貼回對話修正！'))
-          .catch(() => fallbackCopy(text));
+          .then(() => showToast('已複製偵錯清單'))
+          .catch(() => fallbackCopy(text, '已複製偵錯清單'));
       } else {
-        fallbackCopy(text);
+        fallbackCopy(text, '已複製偵錯清單');
       }
     }
 
-    function fallbackCopy(text) {
+    function clearBugReports() {
+      state.bugReports = [];
+      saveState();
+      renderBugList();
+      const cnt = document.getElementById('setup-bug-count');
+      if (cnt) cnt.textContent = '0';
+      showToast('已清空回報紀錄');
+    }
+
+    function fallbackCopy(text, okMsg) {
       const ta = document.createElement('textarea');
       ta.value = text;
       document.body.appendChild(ta);
       ta.select();
       document.execCommand('copy');
       document.body.removeChild(ta);
-      showToast('📋 已複製完整除錯清單，可直接貼回對話修正！');
+      showToast(okMsg);
     }
 
-    function clearBugReports() {
-      state.bugReports = [];
-      state.bugExpanded = false;
-      saveState();
-      renderBugReports();
-      showToast('🗑️ 已清空偵錯紀錄並收合偵錯區');
-    }
-
+    // ==================== 鍵盤快捷鍵 ====================
     document.addEventListener('keydown', (e) => {
-      const bugModal = document.getElementById('bug-modal');
-      if (bugModal && !bugModal.classList.contains('hidden')) {
-        if (e.key === 'Escape') closeBugReportModal();
+      const tag = (e.target?.tagName || '').toUpperCase();
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (!document.getElementById('bug-modal').classList.contains('hidden')) {
+        if (e.key === 'Escape') closeBugModal();
         return;
       }
-      const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (!document.getElementById('jump-drawer').classList.contains('hidden')) {
+        if (e.key === 'Escape') toggleJumpDrawer(false);
+        return;
+      }
+      if (!document.getElementById('bug-drawer').classList.contains('hidden')) {
+        if (e.key === 'Escape') toggleBugDrawer(false);
+        return;
+      }
+      if (state.view !== 'QUIZ') return;
+
       const key = e.key.toUpperCase();
-      if (key === '1' || key === 'A') handleAnswerClick(0);
-      else if (key === '2' || key === 'B') handleAnswerClick(1);
-      else if (key === '3' || key === 'C') handleAnswerClick(2);
-      else if (key === '4' || key === 'D') handleAnswerClick(3);
-      else if (e.key === 'ArrowLeft') goPrevQuestion();
-      else if (e.key === 'ArrowRight') goNextQuestion();
-      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goNextQuestion(); }
+      if (key === '1' || key === 'A') handleAnswer(0);
+      else if (key === '2' || key === 'B') handleAnswer(1);
+      else if (key === '3' || key === 'C') handleAnswer(2);
+      else if (key === '4' || key === 'D') handleAnswer(3);
+      else if (key === 'Q') setConfidence('high');
+      else if (key === 'W') setConfidence('mid');
+      else if (key === 'E') setConfidence('low');
       else if (key === 'F') toggleFlagCurrent();
+      else if (e.key === 'ArrowLeft') goPrevQuestion();
+      else if (e.key === 'ArrowRight' || e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        goNextQuestion();
+      }
     });
 
+    // ==================== 初始化 ====================
     window.onload = async function () {
-      const loadedSaved = loadState();
-      const bankOk = await loadManifestAndBanks();
-      if (!bankOk) {
-        document.getElementById('q-stem').textContent = '目前沒有可用的題庫，請檢查上方錯誤訊息與 ./data/manifest.json。';
+      const hasSavedRound = loadState();
+      const ok = await loadManifestAndBanks();
+      if (!ok) {
+        switchView('SETUP');
         return;
       }
 
-      const validIds = new Set(RAW_BANK.map(r => r.id));
-      const savedMatchesBank = loadedSaved &&
-        state.questions.length > 0 &&
-        state.questions.every(q => validIds.has(q.id));
-
-      if (savedMatchesBank) {
-        if (state.subjectMode !== 'MIX' && (!SUBJECT_MAP[state.subjectMode] || !SUBJECT_MAP[state.subjectMode].enabled)) {
-          state.subjectMode = 'MIX';
-        }
-        renderSubjectTabs();
-        syncQuizModeUI();
-        renderAll();
-        showToast('💾 已恢復上次的作答進度與弱點紀錄');
-      } else {
-        state.roundNumber = 0;
-        startNewRound();
+      // 清理已失效的選取單元
+      const validDomainKeys = new Set();
+      Object.values(SUBJECT_MAP).forEach(m => {
+        if (!m.enabled) return;
+        m.domains.forEach(d => validDomainKeys.add(domainKey(m.id, d.name)));
+      });
+      state.selectedDomains = state.selectedDomains.filter(dk => validDomainKeys.has(dk));
+      if (state.selectedDomains.length === 0) {
+        state.selectedDomains = Array.from(validDomainKeys);
       }
+
+      // 檢查上次存檔回合是否仍符合當前題庫 ID
+      const validIds = new Set(RAW_BANK.map(r => r.id));
+      if (!hasSavedRound || !state.questions.every(q => validIds.has(q.id))) {
+        state.questions = [];
+        state.answers = {};
+      } else if (state.quizMode === 'EXAM' && !state.examSubmitted && state.timerMode !== 'OFF' && state.timerSecondsLeft > 0) {
+        startTimerLoop();
+      }
+
+      // 預設進入「組卷中心」降低首屏認知負荷
+      switchView('SETUP');
     };
   </script>
 </body>
