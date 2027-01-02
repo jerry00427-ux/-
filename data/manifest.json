@@ -1,6 +1,6 @@
 {
   "title": "教檢互動診斷前測（分科模組化）",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "subjects": [
     {
       "id": "PSY",
@@ -15,6 +15,13 @@
       "badge": "CUR 教原",
       "color": "amber",
       "path": "./data/teaching-principles.json"
+    },
+    {
+      "id": "SOC",
+      "label": "教育社會學",
+      "badge": "SOC 教社",
+      "color": "emerald",
+      "path": "./data/sociology.json"
     }
   ]
 }
